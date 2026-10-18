@@ -1,0 +1,54 @@
+import argparse
+import json
+import urllib.request
+from pathlib import Path
+
+API = "https://api.banidb.com/v2/banis/{}"
+OUT_DIR = Path(__file__).resolve().parent.parent / "data" / "banis"
+
+
+def fetch(bani_id):
+    req = urllib.request.Request(API.format(bani_id), headers={"User-Agent": "Boli-Bani-Buddy"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.load(resp)
+
+
+def convert(raw, slug):
+    info = raw["baniInfo"]
+    lines = []
+    for item in raw["verses"]:
+        v = item["verse"]
+        lines.append({
+            "id": v["verseId"],
+            "ang": v["pageNo"],
+            "pauri": item["paragraph"],
+            "header": item["header"],
+            "gurmukhi": v["verse"]["unicode"],
+            "larivaar": v["larivaar"]["unicode"],
+            "transliteration": v["transliteration"]["en"],
+            "translation": (v.get("translation") or {}).get("en", {}).get("bdb"),
+            "visraam": [{"word": p["p"], "type": p["t"]} for p in (v.get("visraam") or {}).get("sttm", [])],
+        })
+    return {
+        "slug": slug,
+        "bani_id": info["baniID"],
+        "name": {"gurmukhi": info["unicode"], "english": info["english"]},
+        "source": "BaniDB (https://banidb.com)",
+        "lines": lines,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("bani_id", type=int)
+    parser.add_argument("slug")
+    args = parser.parse_args()
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    data = convert(fetch(args.bani_id), args.slug)
+    out = OUT_DIR / f"{args.slug}.json"
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{out} ({len(data['lines'])} lines)")
+
+
+if __name__ == "__main__":
+    main()

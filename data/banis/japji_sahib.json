@@ -1,0 +1,6358 @@
+{
+ "slug": "japji_sahib",
+ "bani_id": 2,
+ "name": {
+  "gurmukhi": "ਜਪੁਜੀ ਸਾਹਿਬ",
+  "english": "japujee saahib"
+ },
+ "source": "BaniDB (https://banidb.com)",
+ "lines": [
+  {
+   "id": 12,
+   "ang": 1,
+   "pauri": 1,
+   "header": 1,
+   "gurmukhi": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
+   "larivaar": "ੴਸਤਿਨਾਮੁਕਰਤਾਪੁਰਖੁਨਿਰਭਉਨਿਰਵੈਰੁਅਕਾਲਮੂਰਤਿਅਜੂਨੀਸੈਭੰਗੁਰਪ੍ਰਸਾਦਿ॥",
+   "transliteration": "ikOankaar sat naam karataa purakh nirabhau niravair akaal moorat ajoonee saibha(n) gur prasaadh ||",
+   "translation": "One Universal Creator God. The Name Is Truth. Creative Being Personified. No Fear. No Hatred. Image Of The Undying, Beyond Birth, Self-Existent. By Guru's Grace ~",
+   "visraam": []
+  },
+  {
+   "id": 13,
+   "ang": 1,
+   "pauri": 2,
+   "header": 2,
+   "gurmukhi": "॥ ਜਪੁ ॥",
+   "larivaar": "॥ਜਪੁ॥",
+   "transliteration": "|| jap ||",
+   "translation": "Name of the Composition, \"Jup\". Chant And Meditate:",
+   "visraam": []
+  },
+  {
+   "id": 14,
+   "ang": 1,
+   "pauri": 3,
+   "header": 0,
+   "gurmukhi": "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥",
+   "larivaar": "ਆਦਿਸਚੁਜੁਗਾਦਿਸਚੁ॥",
+   "transliteration": "aadh sach jugaadh sach ||",
+   "translation": "True In The Primal Beginning. True Throughout The Ages.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "ang": 1,
+   "pauri": 3,
+   "header": 0,
+   "gurmukhi": "ਹੈ ਭੀ ਸਚੁ ਨਾਨਕ ਹੋਸੀ ਭੀ ਸਚੁ ॥੧॥",
+   "larivaar": "ਹੈਭੀਸਚੁਨਾਨਕਹੋਸੀਭੀਸਚੁ॥੧॥",
+   "transliteration": "hai bhee sach naanak hosee bhee sach ||1||",
+   "translation": "True Here And Now. O Nanak, Forever And Ever True. ||1||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "ang": 1,
+   "pauri": 4,
+   "header": 0,
+   "gurmukhi": "ਸੋਚੈ ਸੋਚਿ ਨ ਹੋਵਈ ਜੇ ਸੋਚੀ ਲਖ ਵਾਰ ॥",
+   "larivaar": "ਸੋਚੈਸੋਚਿਨਹੋਵਈਜੇਸੋਚੀਲਖਵਾਰ॥",
+   "transliteration": "sochai soch na hoviee je sochee lakh vaar ||",
+   "translation": "Even if one bathes hundreds of thousands of times, the mind does not become cleansed.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "ang": 1,
+   "pauri": 4,
+   "header": 0,
+   "gurmukhi": "ਚੁਪੈ ਚੁਪ ਨ ਹੋਵਈ ਜੇ ਲਾਇ ਰਹਾ ਲਿਵ ਤਾਰ ॥",
+   "larivaar": "ਚੁਪੈਚੁਪਨਹੋਵਈਜੇਲਾਇਰਹਾਲਿਵਤਾਰ॥",
+   "transliteration": "chupai chup na hoviee je lai rahaa liv taar ||",
+   "translation": "By remaining silent, inner silence is not obtained, even by remaining lovingly absorbed deep within.",
+   "visraam": [
+    {
+     "word": "3",
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "ang": 1,
+   "pauri": 4,
+   "header": 0,
+   "gurmukhi": "ਭੁਖਿਆ ਭੁਖ ਨ ਉਤਰੀ ਜੇ ਬੰਨਾ ਪੁਰੀਆ ਭਾਰ ॥",
+   "larivaar": "ਭੁਖਿਆਭੁਖਨਉਤਰੀਜੇਬੰਨਾਪੁਰੀਆਭਾਰ॥",
+   "transliteration": "bhukhiaa bhukh na utaree je ba(n)naa pureeaa bhaar ||",
+   "translation": "The hunger of the hungry is not appeased, even by piling up loads of worldly goods.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "ang": 1,
+   "pauri": 4,
+   "header": 0,
+   "gurmukhi": "ਸਹਸ ਸਿਆਣਪਾ ਲਖ ਹੋਹਿ ਤ ਇਕ ਨ ਚਲੈ ਨਾਲਿ ॥",
+   "larivaar": "ਸਹਸਸਿਆਣਪਾਲਖਹੋਹਿਤਇਕਨਚਲੈਨਾਲਿ॥",
+   "transliteration": "sahas siaanapaa lakh hoh ta ik na chalai naal ||",
+   "translation": "Hundreds of thousands of clever tricks, but not even one of them will go along with you in the end.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "ang": 1,
+   "pauri": 4,
+   "header": 0,
+   "gurmukhi": "ਕਿਵ ਸਚਿਆਰਾ ਹੋਈਐ ਕਿਵ ਕੂੜੈ ਤੁਟੈ ਪਾਲਿ ॥",
+   "larivaar": "ਕਿਵਸਚਿਆਰਾਹੋਈਐਕਿਵਕੂੜੈਤੁਟੈਪਾਲਿ॥",
+   "transliteration": "kiv sachiaaraa hoieeaai kiv kooRai tuTai paal ||",
+   "translation": "So how can you become truthful? And how can the veil of falsehood be torn away?",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    },
+    {
+     "word": 3,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "ang": 1,
+   "pauri": 4,
+   "header": 0,
+   "gurmukhi": "ਹੁਕਮਿ ਰਜਾਈ ਚਲਣਾ ਨਾਨਕ ਲਿਖਿਆ ਨਾਲਿ ॥੧॥",
+   "larivaar": "ਹੁਕਮਿਰਜਾਈਚਲਣਾਨਾਨਕਲਿਖਿਆਨਾਲਿ॥੧॥",
+   "transliteration": "hukam rajaiee chalanaa naanak likhiaa naal ||1||",
+   "translation": "O Nanak, it is written that you shall obey the Hukam of His Command, and walk in the Way of His Will. ||1||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 3,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "ang": 1,
+   "pauri": 5,
+   "header": 0,
+   "gurmukhi": "ਹੁਕਮੀ ਹੋਵਨਿ ਆਕਾਰ ਹੁਕਮੁ ਨ ਕਹਿਆ ਜਾਈ ॥",
+   "larivaar": "ਹੁਕਮੀਹੋਵਨਿਆਕਾਰਹੁਕਮੁਨਕਹਿਆਜਾਈ॥",
+   "transliteration": "hukamee hovan aakaar hukam na kahiaa jaiee ||",
+   "translation": "By His Command, bodies are created; His Command cannot be described.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "ang": 1,
+   "pauri": 5,
+   "header": 0,
+   "gurmukhi": "ਹੁਕਮੀ ਹੋਵਨਿ ਜੀਅ ਹੁਕਮਿ ਮਿਲੈ ਵਡਿਆਈ ॥",
+   "larivaar": "ਹੁਕਮੀਹੋਵਨਿਜੀਅਹੁਕਮਿਮਿਲੈਵਡਿਆਈ॥",
+   "transliteration": "hukamee hovan jeea hukam milai vaddiaaiee ||",
+   "translation": "By His Command, souls come into being; by His Command, glory and greatness are obtained.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "ang": 1,
+   "pauri": 5,
+   "header": 0,
+   "gurmukhi": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ ਹੁਕਮਿ ਲਿਖਿ ਦੁਖ ਸੁਖ ਪਾਈਅਹਿ ॥",
+   "larivaar": "ਹੁਕਮੀਉਤਮੁਨੀਚੁਹੁਕਮਿਲਿਖਿਦੁਖਸੁਖਪਾਈਅਹਿ॥",
+   "transliteration": "hukamee utam neech hukam likh dhukh sukh paie'eeh ||",
+   "translation": "By His Command, some are high and some are low; by His Written Command, pain and pleasure are obtained.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    },
+    {
+     "word": 4,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "ang": 1,
+   "pauri": 5,
+   "header": 0,
+   "gurmukhi": "ਇਕਨਾ ਹੁਕਮੀ ਬਖਸੀਸ ਇਕਿ ਹੁਕਮੀ ਸਦਾ ਭਵਾਈਅਹਿ ॥",
+   "larivaar": "ਇਕਨਾਹੁਕਮੀਬਖਸੀਸਇਕਿਹੁਕਮੀਸਦਾਭਵਾਈਅਹਿ॥",
+   "transliteration": "eikanaa hukamee bakhasees ik hukamee sadhaa bhavaie'eeh ||",
+   "translation": "Some, by His Command, are blessed and forgiven; others, by His Command, wander aimlessly forever.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "ang": 1,
+   "pauri": 5,
+   "header": 0,
+   "gurmukhi": "ਹੁਕਮੈ ਅੰਦਰਿ ਸਭੁ ਕੋ ਬਾਹਰਿ ਹੁਕਮ ਨ ਕੋਇ ॥",
+   "larivaar": "ਹੁਕਮੈਅੰਦਰਿਸਭੁਕੋਬਾਹਰਿਹੁਕਮਨਕੋਇ॥",
+   "transliteration": "hukamai a(n)dhar sabh ko baahar hukam na koi ||",
+   "translation": "Everyone is subject to His Command; no one is beyond His Command.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "ang": 1,
+   "pauri": 5,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਹੁਕਮੈ ਜੇ ਬੁਝੈ ਤ ਹਉਮੈ ਕਹੈ ਨ ਕੋਇ ॥੨॥",
+   "larivaar": "ਨਾਨਕਹੁਕਮੈਜੇਬੁਝੈਤਹਉਮੈਕਹੈਨਕੋਇ॥੨॥",
+   "transliteration": "naanak hukamai je bujhai ta haumai kahai na koi ||2||",
+   "translation": "O Nanak, one who understands His Command, does not speak in ego. ||2||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "ang": 1,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਤਾਣੁ ਹੋਵੈ ਕਿਸੈ ਤਾਣੁ ॥",
+   "larivaar": "ਗਾਵੈਕੋਤਾਣੁਹੋਵੈਕਿਸੈਤਾਣੁ॥",
+   "transliteration": "gaavai ko taan hovai kisai taan ||",
+   "translation": "Some sing of His Power-who has that Power?",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "ang": 1,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਦਾਤਿ ਜਾਣੈ ਨੀਸਾਣੁ ॥",
+   "larivaar": "ਗਾਵੈਕੋਦਾਤਿਜਾਣੈਨੀਸਾਣੁ॥",
+   "transliteration": "gaavai ko dhaat jaanai neesaan ||",
+   "translation": "Some sing of His Gifts, and know His Sign and Insignia.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "ang": 1,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਗੁਣ ਵਡਿਆਈਆ ਚਾਰ ॥",
+   "larivaar": "ਗਾਵੈਕੋਗੁਣਵਡਿਆਈਆਚਾਰ॥",
+   "transliteration": "gaavai ko gun vaddiaaieeaa chaar ||",
+   "translation": "Some sing of His Glorious Virtues, Greatness and Beauty.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "ang": 1,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਵਿਦਿਆ ਵਿਖਮੁ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਗਾਵੈਕੋਵਿਦਿਆਵਿਖਮੁਵੀਚਾਰੁ॥",
+   "transliteration": "gaavai ko vidhiaa vikham veechaar ||",
+   "translation": "Some sing of knowledge obtained of Him, through difficult philosophical studies.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "ang": 1,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਸਾਜਿ ਕਰੇ ਤਨੁ ਖੇਹ ॥",
+   "larivaar": "ਗਾਵੈਕੋਸਾਜਿਕਰੇਤਨੁਖੇਹ॥",
+   "transliteration": "gaavai ko saaj kare tan kheh ||",
+   "translation": "Some sing that He fashions the body, and then again reduces it to dust.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "ang": 1,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਜੀਅ ਲੈ ਫਿਰਿ ਦੇਹ ॥",
+   "larivaar": "ਗਾਵੈਕੋਜੀਅਲੈਫਿਰਿਦੇਹ॥",
+   "transliteration": "gaavai ko jeea lai fir dheh ||",
+   "translation": "Some sing that He takes life away, and then again restores it.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "ang": 1,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਜਾਪੈ ਦਿਸੈ ਦੂਰਿ ॥",
+   "larivaar": "ਗਾਵੈਕੋਜਾਪੈਦਿਸੈਦੂਰਿ॥",
+   "transliteration": "gaavai ko jaapai dhisai dhoor ||",
+   "translation": "Some sing that He seems so very far away.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "ang": 2,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ ॥",
+   "larivaar": "ਗਾਵੈਕੋਵੇਖੈਹਾਦਰਾਹਦੂਰਿ॥",
+   "transliteration": "gaavai ko vekhai haadharaa hadhoor ||",
+   "translation": "Some sing that He watches over us, face to face, ever-present.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "ang": 2,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਕਥਨਾ ਕਥੀ ਨ ਆਵੈ ਤੋਟਿ ॥",
+   "larivaar": "ਕਥਨਾਕਥੀਨਆਵੈਤੋਟਿ॥",
+   "transliteration": "kathanaa kathee na aavai toT ||",
+   "translation": "There is no shortage of those who preach and teach.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "ang": 2,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਕਥਿ ਕਥਿ ਕਥੀ ਕੋਟੀ ਕੋਟਿ ਕੋਟਿ ॥",
+   "larivaar": "ਕਥਿਕਥਿਕਥੀਕੋਟੀਕੋਟਿਕੋਟਿ॥",
+   "transliteration": "kath kath kathee koTee koT koT ||",
+   "translation": "Millions upon millions offer millions of sermons and stories.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "ang": 2,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਦੇਦਾ ਦੇ ਲੈਦੇ ਥਕਿ ਪਾਹਿ ॥",
+   "larivaar": "ਦੇਦਾਦੇਲੈਦੇਥਕਿਪਾਹਿ॥",
+   "transliteration": "dhedhaa dhe laidhe thak paeh ||",
+   "translation": "The Great Giver keeps on giving, while those who receive grow weary of receiving.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "ang": 2,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਜੁਗਾ ਜੁਗੰਤਰਿ ਖਾਹੀ ਖਾਹਿ ॥",
+   "larivaar": "ਜੁਗਾਜੁਗੰਤਰਿਖਾਹੀਖਾਹਿ॥",
+   "transliteration": "jugaa juga(n)tar khaahee khaeh ||",
+   "translation": "Throughout the ages, consumers consume.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "ang": 2,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਹੁਕਮੀ ਹੁਕਮੁ ਚਲਾਏ ਰਾਹੁ ॥",
+   "larivaar": "ਹੁਕਮੀਹੁਕਮੁਚਲਾਏਰਾਹੁ॥",
+   "transliteration": "hukamee hukam chalaae raahu ||",
+   "translation": "The Commander, by His Command, leads us to walk on the Path.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "ang": 2,
+   "pauri": 6,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਵਿਗਸੈ ਵੇਪਰਵਾਹੁ ॥੩॥",
+   "larivaar": "ਨਾਨਕਵਿਗਸੈਵੇਪਰਵਾਹੁ॥੩॥",
+   "transliteration": "naanak vigasai veparavaahu ||3||",
+   "translation": "O Nanak, He blossoms forth, Carefree and Untroubled. ||3||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "ang": 2,
+   "pauri": 7,
+   "header": 0,
+   "gurmukhi": "ਸਾਚਾ ਸਾਹਿਬੁ ਸਾਚੁ ਨਾਇ ਭਾਖਿਆ ਭਾਉ ਅਪਾਰੁ ॥",
+   "larivaar": "ਸਾਚਾਸਾਹਿਬੁਸਾਚੁਨਾਇਭਾਖਿਆਭਾਉਅਪਾਰੁ॥",
+   "transliteration": "saachaa saahib saach nai bhaakhiaa bhaau apaar ||",
+   "translation": "True is the Master, True is His Name-speak it with infinite love.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "ang": 2,
+   "pauri": 7,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਮੰਗਹਿ ਦੇਹਿ ਦੇਹਿ ਦਾਤਿ ਕਰੇ ਦਾਤਾਰੁ ॥",
+   "larivaar": "ਆਖਹਿਮੰਗਹਿਦੇਹਿਦੇਹਿਦਾਤਿਕਰੇਦਾਤਾਰੁ॥",
+   "transliteration": "aakheh ma(n)geh dheh dheh dhaat kare dhaataar ||",
+   "translation": "People beg and pray, \"\"Give to us, give to us\"\", and the Great Giver gives His Gifts.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "ang": 2,
+   "pauri": 7,
+   "header": 0,
+   "gurmukhi": "ਫੇਰਿ ਕਿ ਅਗੈ ਰਖੀਐ ਜਿਤੁ ਦਿਸੈ ਦਰਬਾਰੁ ॥",
+   "larivaar": "ਫੇਰਿਕਿਅਗੈਰਖੀਐਜਿਤੁਦਿਸੈਦਰਬਾਰੁ॥",
+   "transliteration": "fer k agai rakheeaai jit dhisai dharabaar ||",
+   "translation": "So what offering can we place before Him, by which we might see the Darbaar of His Court?",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "ang": 2,
+   "pauri": 7,
+   "header": 0,
+   "gurmukhi": "ਮੁਹੌ ਕਿ ਬੋਲਣੁ ਬੋਲੀਐ ਜਿਤੁ ਸੁਣਿ ਧਰੇ ਪਿਆਰੁ ॥",
+   "larivaar": "ਮੁਹੌਕਿਬੋਲਣੁਬੋਲੀਐਜਿਤੁਸੁਣਿਧਰੇਪਿਆਰੁ॥",
+   "transliteration": "muhau k bolan boleeaai jit sun dhare piaar ||",
+   "translation": "What words can we speak to evoke His Love?",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "ang": 2,
+   "pauri": 7,
+   "header": 0,
+   "gurmukhi": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ ਵਡਿਆਈ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਅੰਮ੍ਰਿਤਵੇਲਾਸਚੁਨਾਉਵਡਿਆਈਵੀਚਾਰੁ॥",
+   "transliteration": "a(n)mirat velaa sach naau vaddiaaiee veechaar ||",
+   "translation": "In the Amrit Vaylaa, the ambrosial hours before dawn, chant the True Name, and contemplate His Glorious Greatness.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "ang": 2,
+   "pauri": 7,
+   "header": 0,
+   "gurmukhi": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ ॥",
+   "larivaar": "ਕਰਮੀਆਵੈਕਪੜਾਨਦਰੀਮੋਖੁਦੁਆਰੁ॥",
+   "transliteration": "karamee aavai kapaRaa nadharee mokh dhuaar ||",
+   "translation": "By the karma of past actions, the robe of this physical body is obtained. By His Grace, the Gate of Liberation is found.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "ang": 2,
+   "pauri": 7,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਏਵੈ ਜਾਣੀਐ ਸਭੁ ਆਪੇ ਸਚਿਆਰੁ ॥੪॥",
+   "larivaar": "ਨਾਨਕਏਵੈਜਾਣੀਐਸਭੁਆਪੇਸਚਿਆਰੁ॥੪॥",
+   "transliteration": "naanak evai jaaneeaai sabh aape sachiaar ||4||",
+   "translation": "O Nanak, know this well: the True One Himself is All. ||4||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਥਾਪਿਆ ਨ ਜਾਇ ਕੀਤਾ ਨ ਹੋਇ ॥",
+   "larivaar": "ਥਾਪਿਆਨਜਾਇਕੀਤਾਨਹੋਇ॥",
+   "transliteration": "thaapiaa na jai keetaa na hoi ||",
+   "translation": "He cannot be established, He cannot be created.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਆਪੇ ਆਪਿ ਨਿਰੰਜਨੁ ਸੋਇ ॥",
+   "larivaar": "ਆਪੇਆਪਿਨਿਰੰਜਨੁਸੋਇ॥",
+   "transliteration": "aape aap nira(n)jan soi ||",
+   "translation": "He Himself is Immaculate and Pure.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਜਿਨਿ ਸੇਵਿਆ ਤਿਨਿ ਪਾਇਆ ਮਾਨੁ ॥",
+   "larivaar": "ਜਿਨਿਸੇਵਿਆਤਿਨਿਪਾਇਆਮਾਨੁ॥",
+   "transliteration": "jin seviaa tin paiaa maan ||",
+   "translation": "Those who serve Him are honored.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਗਾਵੀਐ ਗੁਣੀ ਨਿਧਾਨੁ ॥",
+   "larivaar": "ਨਾਨਕਗਾਵੀਐਗੁਣੀਨਿਧਾਨੁ॥",
+   "transliteration": "naanak gaaveeaai gunee nidhaan ||",
+   "translation": "O Nanak, sing of the Lord, the Treasure of Excellence.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਗਾਵੀਐ ਸੁਣੀਐ ਮਨਿ ਰਖੀਐ ਭਾਉ ॥",
+   "larivaar": "ਗਾਵੀਐਸੁਣੀਐਮਨਿਰਖੀਐਭਾਉ॥",
+   "transliteration": "gaaveeaai suneeaai man rakheeaai bhaau ||",
+   "translation": "Sing, and listen, and let your mind be filled with love.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    },
+    {
+     "word": "0",
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਦੁਖੁ ਪਰਹਰਿ ਸੁਖੁ ਘਰਿ ਲੈ ਜਾਇ ॥",
+   "larivaar": "ਦੁਖੁਪਰਹਰਿਸੁਖੁਘਰਿਲੈਜਾਇ॥",
+   "transliteration": "dhukh parahar sukh ghar lai jai ||",
+   "translation": "Your pain shall be sent far away, and peace shall come to your home.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਗੁਰਮੁਖਿ ਨਾਦੰ ਗੁਰਮੁਖਿ ਵੇਦੰ ਗੁਰਮੁਖਿ ਰਹਿਆ ਸਮਾਈ ॥",
+   "larivaar": "ਗੁਰਮੁਖਿਨਾਦੰਗੁਰਮੁਖਿਵੇਦੰਗੁਰਮੁਖਿਰਹਿਆਸਮਾਈ॥",
+   "transliteration": "gurmukh naadha(n) gurmukh vedha(n) gurmukh rahiaa samaiee ||",
+   "translation": "The Guru's Word is the Sound-current of the Naad; the Guru's Word is the Wisdom of the Vedas; the Guru's Word is all-pervading.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਗੁਰੁ ਈਸਰੁ ਗੁਰੁ ਗੋਰਖੁ ਬਰਮਾ ਗੁਰੁ ਪਾਰਬਤੀ ਮਾਈ ॥",
+   "larivaar": "ਗੁਰੁਈਸਰੁਗੁਰੁਗੋਰਖੁਬਰਮਾਗੁਰੁਪਾਰਬਤੀਮਾਈ॥",
+   "transliteration": "gur ieesar gur gorakh baramaa gur paarabatee maiee ||",
+   "translation": "The Guru is Shiva, the Guru is Vishnu and Brahma; the Guru is Paarvati and Lakhshmi.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "y"
+    },
+    {
+     "word": "4",
+     "type": "v"
+    },
+    {
+     "word": "3",
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਹਉ ਜਾਣਾ ਆਖਾ ਨਾਹੀ ਕਹਣਾ ਕਥਨੁ ਨ ਜਾਈ ॥",
+   "larivaar": "ਜੇਹਉਜਾਣਾਆਖਾਨਾਹੀਕਹਣਾਕਥਨੁਨਜਾਈ॥",
+   "transliteration": "je hau jaanaa aakhaa naahee kahanaa kathan na jaiee ||",
+   "translation": "Even knowing God, I cannot describe Him; He cannot be described in words.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ ॥",
+   "larivaar": "ਗੁਰਾਇਕਦੇਹਿਬੁਝਾਈ॥",
+   "transliteration": "guraa ik dheh bujhaiee ||",
+   "translation": "The Guru has given me this one understanding:",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "ang": 2,
+   "pauri": 8,
+   "header": 0,
+   "gurmukhi": "ਸਭਨਾ ਜੀਆ ਕਾ ਇਕੁ ਦਾਤਾ ਸੋ ਮੈ ਵਿਸਰਿ ਨ ਜਾਈ ॥੫॥",
+   "larivaar": "ਸਭਨਾਜੀਆਕਾਇਕੁਦਾਤਾਸੋਮੈਵਿਸਰਿਨਜਾਈ॥੫॥",
+   "transliteration": "sabhanaa jeeaa kaa ik dhaataa so mai visar na jaiee ||5||",
+   "translation": "there is only the One, the Giver of all souls. May I never forget Him! ||5||",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 6,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "ang": 2,
+   "pauri": 9,
+   "header": 0,
+   "gurmukhi": "ਤੀਰਥਿ ਨਾਵਾ ਜੇ ਤਿਸੁ ਭਾਵਾ ਵਿਣੁ ਭਾਣੇ ਕਿ ਨਾਇ ਕਰੀ ॥",
+   "larivaar": "ਤੀਰਥਿਨਾਵਾਜੇਤਿਸੁਭਾਵਾਵਿਣੁਭਾਣੇਕਿਨਾਇਕਰੀ॥",
+   "transliteration": "teerath naavaa je tis bhaavaa vin bhaane k nai karee ||",
+   "translation": "If I am pleasing to Him, then that is my pilgrimage and cleansing bath. Without pleasing Him, what good are ritual cleansings?",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    },
+    {
+     "word": 6,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "ang": 2,
+   "pauri": 9,
+   "header": 0,
+   "gurmukhi": "ਜੇਤੀ ਸਿਰਠਿ ਉਪਾਈ ਵੇਖਾ ਵਿਣੁ ਕਰਮਾ ਕਿ ਮਿਲੈ ਲਈ ॥",
+   "larivaar": "ਜੇਤੀਸਿਰਠਿਉਪਾਈਵੇਖਾਵਿਣੁਕਰਮਾਕਿਮਿਲੈਲਈ॥",
+   "transliteration": "jetee siraTh upaiee vekhaa vin karamaa k milai liee ||",
+   "translation": "I gaze upon all the created beings: without the karma of good actions, what are they given to receive?",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 5,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "ang": 2,
+   "pauri": 9,
+   "header": 0,
+   "gurmukhi": "ਮਤਿ ਵਿਚਿ ਰਤਨ ਜਵਾਹਰ ਮਾਣਿਕ ਜੇ ਇਕ ਗੁਰ ਕੀ ਸਿਖ ਸੁਣੀ ॥",
+   "larivaar": "ਮਤਿਵਿਚਿਰਤਨਜਵਾਹਰਮਾਣਿਕਜੇਇਕਗੁਰਕੀਸਿਖਸੁਣੀ॥",
+   "transliteration": "mat vich ratan javaahar maanik je ik gur kee sikh sunee ||",
+   "translation": "Within the mind are gems, jewels and rubies, if you listen to the Guru's Teachings, even once.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 6,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "ang": 2,
+   "pauri": 9,
+   "header": 0,
+   "gurmukhi": "ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ ॥",
+   "larivaar": "ਗੁਰਾਇਕਦੇਹਿਬੁਝਾਈ॥",
+   "transliteration": "guraa ik dheh bujhaiee ||",
+   "translation": "The Guru has given me this one understanding:",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "ang": 2,
+   "pauri": 9,
+   "header": 0,
+   "gurmukhi": "ਸਭਨਾ ਜੀਆ ਕਾ ਇਕੁ ਦਾਤਾ ਸੋ ਮੈ ਵਿਸਰਿ ਨ ਜਾਈ ॥੬॥",
+   "larivaar": "ਸਭਨਾਜੀਆਕਾਇਕੁਦਾਤਾਸੋਮੈਵਿਸਰਿਨਜਾਈ॥੬॥",
+   "transliteration": "sabhanaa jeeaa kaa ik dhaataa so mai visar na jaiee ||6||",
+   "translation": "there is only the One, the Giver of all souls. May I never forget Him! ||6||",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 6,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "ang": 2,
+   "pauri": 10,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਜੁਗ ਚਾਰੇ ਆਰਜਾ ਹੋਰ ਦਸੂਣੀ ਹੋਇ ॥",
+   "larivaar": "ਜੇਜੁਗਚਾਰੇਆਰਜਾਹੋਰਦਸੂਣੀਹੋਇ॥",
+   "transliteration": "je jug chaare aarajaa hor dhasoonee hoi ||",
+   "translation": "Even if you could live throughout the four ages, or even ten times more,",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "ang": 2,
+   "pauri": 10,
+   "header": 0,
+   "gurmukhi": "ਨਵਾ ਖੰਡਾ ਵਿਚਿ ਜਾਣੀਐ ਨਾਲਿ ਚਲੈ ਸਭੁ ਕੋਇ ॥",
+   "larivaar": "ਨਵਾਖੰਡਾਵਿਚਿਜਾਣੀਐਨਾਲਿਚਲੈਸਭੁਕੋਇ॥",
+   "transliteration": "navaa kha(n)ddaa vich jaaneeaai naal chalai sabh koi ||",
+   "translation": "and even if you were known throughout the nine continents and followed by all,",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "ang": 2,
+   "pauri": 10,
+   "header": 0,
+   "gurmukhi": "ਚੰਗਾ ਨਾਉ ਰਖਾਇ ਕੈ ਜਸੁ ਕੀਰਤਿ ਜਗਿ ਲੇਇ ॥",
+   "larivaar": "ਚੰਗਾਨਾਉਰਖਾਇਕੈਜਸੁਕੀਰਤਿਜਗਿਲੇਇ॥",
+   "transliteration": "cha(n)gaa naau rakhai kai jas keerat jag lei ||",
+   "translation": "with a good name and reputation, with praise and fame throughout the world-",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "ang": 2,
+   "pauri": 10,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਤਿਸੁ ਨਦਰਿ ਨ ਆਵਈ ਤ ਵਾਤ ਨ ਪੁਛੈ ਕੇ ॥",
+   "larivaar": "ਜੇਤਿਸੁਨਦਰਿਨਆਵਈਤਵਾਤਨਪੁਛੈਕੇ॥",
+   "transliteration": "je tis nadhar na aaviee ta vaat na puchhai ke ||",
+   "translation": "still, if the Lord does not bless you with His Glance of Grace, then who cares? What is the use?",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "ang": 2,
+   "pauri": 10,
+   "header": 0,
+   "gurmukhi": "ਕੀਟਾ ਅੰਦਰਿ ਕੀਟੁ ਕਰਿ ਦੋਸੀ ਦੋਸੁ ਧਰੇ ॥",
+   "larivaar": "ਕੀਟਾਅੰਦਰਿਕੀਟੁਕਰਿਦੋਸੀਦੋਸੁਧਰੇ॥",
+   "transliteration": "keeTaa a(n)dhar keeT kar dhosee dhos dhare ||",
+   "translation": "Among worms, you would be considered a lowly worm, and even contemptible sinners would hold you in contempt.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "ang": 2,
+   "pauri": 10,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਨਿਰਗੁਣਿ ਗੁਣੁ ਕਰੇ ਗੁਣਵੰਤਿਆ ਗੁਣੁ ਦੇ ॥",
+   "larivaar": "ਨਾਨਕਨਿਰਗੁਣਿਗੁਣੁਕਰੇਗੁਣਵੰਤਿਆਗੁਣੁਦੇ॥",
+   "transliteration": "naanak niragun gun kare gunava(n)tiaa gun dhe ||",
+   "translation": "O Nanak, God blesses the unworthy with virtue, and bestows virtue on the virtuous.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "ang": 2,
+   "pauri": 10,
+   "header": 0,
+   "gurmukhi": "ਤੇਹਾ ਕੋਇ ਨ ਸੁਝਈ ਜਿ ਤਿਸੁ ਗੁਣੁ ਕੋਇ ਕਰੇ ॥੭॥",
+   "larivaar": "ਤੇਹਾਕੋਇਨਸੁਝਈਜਿਤਿਸੁਗੁਣੁਕੋਇਕਰੇ॥੭॥",
+   "transliteration": "tehaa koi na sujhiee j tis gun koi kare ||7||",
+   "translation": "No one can even imagine anyone who can bestow virtue upon Him. ||7||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "ang": 2,
+   "pauri": 11,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਸਿਧ ਪੀਰ ਸੁਰਿ ਨਾਥ ॥",
+   "larivaar": "ਸੁਣਿਐਸਿਧਪੀਰਸੁਰਿਨਾਥ॥",
+   "transliteration": "suniaai sidh peer sur naath ||",
+   "translation": "Listening-the Siddhas, the spiritual teachers, the heroic warriors, the yogic masters.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "ang": 2,
+   "pauri": 11,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਧਰਤਿ ਧਵਲ ਆਕਾਸ ॥",
+   "larivaar": "ਸੁਣਿਐਧਰਤਿਧਵਲਆਕਾਸ॥",
+   "transliteration": "suniaai dharat dhaval aakaas ||",
+   "translation": "Listening-the earth, its support and the Akaashic ethers.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "ang": 2,
+   "pauri": 11,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਦੀਪ ਲੋਅ ਪਾਤਾਲ ॥",
+   "larivaar": "ਸੁਣਿਐਦੀਪਲੋਅਪਾਤਾਲ॥",
+   "transliteration": "suniaai dheep loa paataal ||",
+   "translation": "Listening-the oceans, the lands of the world and the nether regions of the underworld.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "ang": 2,
+   "pauri": 11,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਪੋਹਿ ਨ ਸਕੈ ਕਾਲੁ ॥",
+   "larivaar": "ਸੁਣਿਐਪੋਹਿਨਸਕੈਕਾਲੁ॥",
+   "transliteration": "suniaai poh na sakai kaal ||",
+   "translation": "Listening-Death cannot even touch you.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "ang": 2,
+   "pauri": 11,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥",
+   "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
+   "transliteration": "naanak bhagataa sadhaa vigaas ||",
+   "translation": "O Nanak, the devotees are forever in bliss.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "ang": 2,
+   "pauri": 11,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੮॥",
+   "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੮॥",
+   "transliteration": "suniaai dhookh paap kaa naas ||8||",
+   "translation": "Listening-pain and sin are erased. ||8||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "ang": 2,
+   "pauri": 12,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਈਸਰੁ ਬਰਮਾ ਇੰਦੁ ॥",
+   "larivaar": "ਸੁਣਿਐਈਸਰੁਬਰਮਾਇੰਦੁ॥",
+   "transliteration": "suniaai ieesar baramaa i(n)dh ||",
+   "translation": "Listening-Shiva, Brahma and Indra.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "ang": 2,
+   "pauri": 12,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਮੁਖਿ ਸਾਲਾਹਣ ਮੰਦੁ ॥",
+   "larivaar": "ਸੁਣਿਐਮੁਖਿਸਾਲਾਹਣਮੰਦੁ॥",
+   "transliteration": "suniaai mukh saalaahan ma(n)dh ||",
+   "translation": "Listening-even foul-mouthed people praise Him.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "ang": 2,
+   "pauri": 12,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਜੋਗ ਜੁਗਤਿ ਤਨਿ ਭੇਦ ॥",
+   "larivaar": "ਸੁਣਿਐਜੋਗਜੁਗਤਿਤਨਿਭੇਦ॥",
+   "transliteration": "suniaai jog jugat tan bhedh ||",
+   "translation": "Listening-the technology of Yoga and the secrets of the body.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "ang": 2,
+   "pauri": 12,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਸਾਸਤ ਸਿਮ੍ਰਿਤਿ ਵੇਦ ॥",
+   "larivaar": "ਸੁਣਿਐਸਾਸਤਸਿਮ੍ਰਿਤਿਵੇਦ॥",
+   "transliteration": "suniaai saasat simirat vedh ||",
+   "translation": "Listening-the Shaastras, the Simritees and the Vedas.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "ang": 2,
+   "pauri": 12,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥",
+   "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
+   "transliteration": "naanak bhagataa sadhaa vigaas ||",
+   "translation": "O Nanak, the devotees are forever in bliss.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "ang": 3,
+   "pauri": 12,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੯॥",
+   "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੯॥",
+   "transliteration": "suniaai dhookh paap kaa naas ||9||",
+   "translation": "Listening-pain and sin are erased. ||9||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "ang": 3,
+   "pauri": 13,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਸਤੁ ਸੰਤੋਖੁ ਗਿਆਨੁ ॥",
+   "larivaar": "ਸੁਣਿਐਸਤੁਸੰਤੋਖੁਗਿਆਨੁ॥",
+   "transliteration": "suniaai sat sa(n)tokh giaan ||",
+   "translation": "Listening-truth, contentment and spiritual wisdom.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "ang": 3,
+   "pauri": 13,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ ॥",
+   "larivaar": "ਸੁਣਿਐਅਠਸਠਿਕਾਇਸਨਾਨੁ॥",
+   "transliteration": "suniaai aThasaTh kaa isanaan ||",
+   "translation": "Listening-take your cleansing bath at the sixty-eight places of pilgrimage.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "ang": 3,
+   "pauri": 13,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਪੜਿ ਪੜਿ ਪਾਵਹਿ ਮਾਨੁ ॥",
+   "larivaar": "ਸੁਣਿਐਪੜਿਪੜਿਪਾਵਹਿਮਾਨੁ॥",
+   "transliteration": "suniaai paR paR paaveh maan ||",
+   "translation": "Listening-reading and reciting, honor is obtained.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "ang": 3,
+   "pauri": 13,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਲਾਗੈ ਸਹਜਿ ਧਿਆਨੁ ॥",
+   "larivaar": "ਸੁਣਿਐਲਾਗੈਸਹਜਿਧਿਆਨੁ॥",
+   "transliteration": "suniaai laagai sahaj dhiaan ||",
+   "translation": "Listening-intuitively grasp the essence of meditation.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "ang": 3,
+   "pauri": 13,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥",
+   "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
+   "transliteration": "naanak bhagataa sadhaa vigaas ||",
+   "translation": "O Nanak, the devotees are forever in bliss.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "ang": 3,
+   "pauri": 13,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੧੦॥",
+   "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੧੦॥",
+   "transliteration": "suniaai dhookh paap kaa naas ||10||",
+   "translation": "Listening-pain and sin are erased. ||10||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "ang": 3,
+   "pauri": 14,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਸਰਾ ਗੁਣਾ ਕੇ ਗਾਹ ॥",
+   "larivaar": "ਸੁਣਿਐਸਰਾਗੁਣਾਕੇਗਾਹ॥",
+   "transliteration": "suniaai saraa gunaa ke gaeh ||",
+   "translation": "Listening-dive deep into the ocean of virtue.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "ang": 3,
+   "pauri": 14,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਸੇਖ ਪੀਰ ਪਾਤਿਸਾਹ ॥",
+   "larivaar": "ਸੁਣਿਐਸੇਖਪੀਰਪਾਤਿਸਾਹ॥",
+   "transliteration": "suniaai sekh peer paatisaeh ||",
+   "translation": "Listening-the Shaykhs, religious scholars, spiritual teachers and emperors.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "ang": 3,
+   "pauri": 14,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਅੰਧੇ ਪਾਵਹਿ ਰਾਹੁ ॥",
+   "larivaar": "ਸੁਣਿਐਅੰਧੇਪਾਵਹਿਰਾਹੁ॥",
+   "transliteration": "suniaai a(n)dhe paaveh raahu ||",
+   "translation": "Listening-even the blind find the Path.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "ang": 3,
+   "pauri": 14,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਹਾਥ ਹੋਵੈ ਅਸਗਾਹੁ ॥",
+   "larivaar": "ਸੁਣਿਐਹਾਥਹੋਵੈਅਸਗਾਹੁ॥",
+   "transliteration": "suniaai haath hovai asagaahu ||",
+   "translation": "Listening-the Unreachable comes within your grasp.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "ang": 3,
+   "pauri": 14,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥",
+   "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
+   "transliteration": "naanak bhagataa sadhaa vigaas ||",
+   "translation": "O Nanak, the devotees are forever in bliss.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "ang": 3,
+   "pauri": 14,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੧੧॥",
+   "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੧੧॥",
+   "transliteration": "suniaai dhookh paap kaa naas ||11||",
+   "translation": "Listening-pain and sin are erased. ||11||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "ang": 3,
+   "pauri": 15,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੇ ਕੀ ਗਤਿ ਕਹੀ ਨ ਜਾਇ ॥",
+   "larivaar": "ਮੰਨੇਕੀਗਤਿਕਹੀਨਜਾਇ॥",
+   "transliteration": "ma(n)ne kee gat kahee na jai ||",
+   "translation": "The state of the faithful cannot be described.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "ang": 3,
+   "pauri": 15,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਕਹੈ ਪਿਛੈ ਪਛੁਤਾਇ ॥",
+   "larivaar": "ਜੇਕੋਕਹੈਪਿਛੈਪਛੁਤਾਇ॥",
+   "transliteration": "je ko kahai pichhai pachhutai ||",
+   "translation": "One who tries to describe this shall regret the attempt.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "ang": 3,
+   "pauri": 15,
+   "header": 0,
+   "gurmukhi": "ਕਾਗਦਿ ਕਲਮ ਨ ਲਿਖਣਹਾਰੁ ॥",
+   "larivaar": "ਕਾਗਦਿਕਲਮਨਲਿਖਣਹਾਰੁ॥",
+   "transliteration": "kaagadh kalam na likhanahaar ||",
+   "translation": "No paper, no pen, no scribe",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "ang": 3,
+   "pauri": 15,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੇ ਕਾ ਬਹਿ ਕਰਨਿ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਮੰਨੇਕਾਬਹਿਕਰਨਿਵੀਚਾਰੁ॥",
+   "transliteration": "ma(n)ne kaa beh karan veechaar ||",
+   "translation": "can record the state of the faithful.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "ang": 3,
+   "pauri": 15,
+   "header": 0,
+   "gurmukhi": "ਐਸਾ ਨਾਮੁ ਨਿਰੰਜਨੁ ਹੋਇ ॥",
+   "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
+   "transliteration": "aaisaa naam nira(n)jan hoi ||",
+   "translation": "Such is the Name of the Immaculate Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "ang": 3,
+   "pauri": 15,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ ॥੧੨॥",
+   "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੨॥",
+   "transliteration": "je ko ma(n)n jaanai man koi ||12||",
+   "translation": "Only one who has faith comes to know such a state of mind. ||12||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "ang": 3,
+   "pauri": 16,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਸੁਰਤਿ ਹੋਵੈ ਮਨਿ ਬੁਧਿ ॥",
+   "larivaar": "ਮੰਨੈਸੁਰਤਿਹੋਵੈਮਨਿਬੁਧਿ॥",
+   "transliteration": "ma(n)nai surat hovai man budh ||",
+   "translation": "The faithful have intuitive awareness and intelligence.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "ang": 3,
+   "pauri": 16,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਸਗਲ ਭਵਣ ਕੀ ਸੁਧਿ ॥",
+   "larivaar": "ਮੰਨੈਸਗਲਭਵਣਕੀਸੁਧਿ॥",
+   "transliteration": "ma(n)nai sagal bhavan kee sudh ||",
+   "translation": "The faithful know about all worlds and realms.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "ang": 3,
+   "pauri": 16,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਮੁਹਿ ਚੋਟਾ ਨਾ ਖਾਇ ॥",
+   "larivaar": "ਮੰਨੈਮੁਹਿਚੋਟਾਨਾਖਾਇ॥",
+   "transliteration": "ma(n)nai muh choTaa naa khai ||",
+   "translation": "The faithful shall never be struck across the face.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "ang": 3,
+   "pauri": 16,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਜਮ ਕੈ ਸਾਥਿ ਨ ਜਾਇ ॥",
+   "larivaar": "ਮੰਨੈਜਮਕੈਸਾਥਿਨਜਾਇ॥",
+   "transliteration": "ma(n)nai jam kai saath na jai ||",
+   "translation": "The faithful do not have to go with the Messenger of Death.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "ang": 3,
+   "pauri": 16,
+   "header": 0,
+   "gurmukhi": "ਐਸਾ ਨਾਮੁ ਨਿਰੰਜਨੁ ਹੋਇ ॥",
+   "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
+   "transliteration": "aaisaa naam nira(n)jan hoi ||",
+   "translation": "Such is the Name of the Immaculate Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "ang": 3,
+   "pauri": 16,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ ॥੧੩॥",
+   "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੩॥",
+   "transliteration": "je ko ma(n)n jaanai man koi ||13||",
+   "translation": "Only one who has faith comes to know such a state of mind. ||13||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "ang": 3,
+   "pauri": 17,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਮਾਰਗਿ ਠਾਕ ਨ ਪਾਇ ॥",
+   "larivaar": "ਮੰਨੈਮਾਰਗਿਠਾਕਨਪਾਇ॥",
+   "transliteration": "ma(n)nai maarag Thaak na pai ||",
+   "translation": "The path of the faithful shall never be blocked.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "ang": 3,
+   "pauri": 17,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਪਤਿ ਸਿਉ ਪਰਗਟੁ ਜਾਇ ॥",
+   "larivaar": "ਮੰਨੈਪਤਿਸਿਉਪਰਗਟੁਜਾਇ॥",
+   "transliteration": "ma(n)nai pat siau paragaT jai ||",
+   "translation": "The faithful shall depart with honor and fame.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "ang": 3,
+   "pauri": 17,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ ॥",
+   "larivaar": "ਮੰਨੈਮਗੁਨਚਲੈਪੰਥੁ॥",
+   "transliteration": "ma(n)nai mag na chalai pa(n)th ||",
+   "translation": "The faithful do not follow empty religious rituals.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "ang": 3,
+   "pauri": 17,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਧਰਮ ਸੇਤੀ ਸਨਬੰਧੁ ॥",
+   "larivaar": "ਮੰਨੈਧਰਮਸੇਤੀਸਨਬੰਧੁ॥",
+   "transliteration": "ma(n)nai dharam setee sanaba(n)dh ||",
+   "translation": "The faithful are firmly bound to the Dharma.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "ang": 3,
+   "pauri": 17,
+   "header": 0,
+   "gurmukhi": "ਐਸਾ ਨਾਮੁ ਨਿਰੰਜਨੁ ਹੋਇ ॥",
+   "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
+   "transliteration": "aaisaa naam nira(n)jan hoi ||",
+   "translation": "Such is the Name of the Immaculate Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "ang": 3,
+   "pauri": 17,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ ॥੧੪॥",
+   "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੪॥",
+   "transliteration": "je ko ma(n)n jaanai man koi ||14||",
+   "translation": "Only one who has faith comes to know such a state of mind. ||14||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "ang": 3,
+   "pauri": 18,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਪਾਵਹਿ ਮੋਖੁ ਦੁਆਰੁ ॥",
+   "larivaar": "ਮੰਨੈਪਾਵਹਿਮੋਖੁਦੁਆਰੁ॥",
+   "transliteration": "ma(n)nai paaveh mokh dhuaar ||",
+   "translation": "The faithful find the Door of Liberation.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "ang": 3,
+   "pauri": 18,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਪਰਵਾਰੈ ਸਾਧਾਰੁ ॥",
+   "larivaar": "ਮੰਨੈਪਰਵਾਰੈਸਾਧਾਰੁ॥",
+   "transliteration": "ma(n)nai paravaarai saadhaar ||",
+   "translation": "The faithful uplift and redeem their family and relations.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "ang": 3,
+   "pauri": 18,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਤਰੈ ਤਾਰੇ ਗੁਰੁ ਸਿਖ ॥",
+   "larivaar": "ਮੰਨੈਤਰੈਤਾਰੇਗੁਰੁਸਿਖ॥",
+   "transliteration": "ma(n)nai tarai taare gur sikh ||",
+   "translation": "The faithful are saved, and carried across with the Sikhs of the Guru.",
+   "visraam": []
+  },
+  {
+   "id": 117,
+   "ang": 3,
+   "pauri": 18,
+   "header": 0,
+   "gurmukhi": "ਮੰਨੈ ਨਾਨਕ ਭਵਹਿ ਨ ਭਿਖ ॥",
+   "larivaar": "ਮੰਨੈਨਾਨਕਭਵਹਿਨਭਿਖ॥",
+   "transliteration": "ma(n)nai naanak bhaveh na bhikh ||",
+   "translation": "The faithful, O Nanak, do not wander around begging.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "ang": 3,
+   "pauri": 18,
+   "header": 0,
+   "gurmukhi": "ਐਸਾ ਨਾਮੁ ਨਿਰੰਜਨੁ ਹੋਇ ॥",
+   "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
+   "transliteration": "aaisaa naam nira(n)jan hoi ||",
+   "translation": "Such is the Name of the Immaculate Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "ang": 3,
+   "pauri": 18,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ ॥੧੫॥",
+   "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੫॥",
+   "transliteration": "je ko ma(n)n jaanai man koi ||15||",
+   "translation": "Only one who has faith comes to know such a state of mind. ||15||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਪੰਚ ਪਰਵਾਣ ਪੰਚ ਪਰਧਾਨੁ ॥",
+   "larivaar": "ਪੰਚਪਰਵਾਣਪੰਚਪਰਧਾਨੁ॥",
+   "transliteration": "pa(n)ch paravaan pa(n)ch paradhaan ||",
+   "translation": "The chosen ones, the self-elect, are accepted and approved.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਪੰਚੇ ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ ॥",
+   "larivaar": "ਪੰਚੇਪਾਵਹਿਦਰਗਹਿਮਾਨੁ॥",
+   "transliteration": "pa(n)che paaveh dharageh maan ||",
+   "translation": "The chosen ones are honored in the Court of the Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਪੰਚੇ ਸੋਹਹਿ ਦਰਿ ਰਾਜਾਨੁ ॥",
+   "larivaar": "ਪੰਚੇਸੋਹਹਿਦਰਿਰਾਜਾਨੁ॥",
+   "transliteration": "pa(n)che soheh dhar raajaan ||",
+   "translation": "The chosen ones look beautiful in the courts of kings.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਪੰਚਾ ਕਾ ਗੁਰੁ ਏਕੁ ਧਿਆਨੁ ॥",
+   "larivaar": "ਪੰਚਾਕਾਗੁਰੁਏਕੁਧਿਆਨੁ॥",
+   "transliteration": "pa(n)chaa kaa gur ek dhiaan ||",
+   "translation": "The chosen ones meditate single-mindedly on the Guru.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਕਹੈ ਕਰੈ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਜੇਕੋਕਹੈਕਰੈਵੀਚਾਰੁ॥",
+   "transliteration": "je ko kahai karai veechaar ||",
+   "translation": "No matter how much anyone tries to explain and describe them,",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਕਰਤੇ ਕੈ ਕਰਣੈ ਨਾਹੀ ਸੁਮਾਰੁ ॥",
+   "larivaar": "ਕਰਤੇਕੈਕਰਣੈਨਾਹੀਸੁਮਾਰੁ॥",
+   "transliteration": "karate kai karanai naahee sumaar ||",
+   "translation": "the actions of the Creator cannot be counted.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਧੌਲੁ ਧਰਮੁ ਦਇਆ ਕਾ ਪੂਤੁ ॥",
+   "larivaar": "ਧੌਲੁਧਰਮੁਦਇਆਕਾਪੂਤੁ॥",
+   "transliteration": "dhaual dharam dhiaa kaa poot ||",
+   "translation": "The mythical bull is Dharma, the son of compassion;",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਸੰਤੋਖੁ ਥਾਪਿ ਰਖਿਆ ਜਿਨਿ ਸੂਤਿ ॥",
+   "larivaar": "ਸੰਤੋਖੁਥਾਪਿਰਖਿਆਜਿਨਿਸੂਤਿ॥",
+   "transliteration": "sa(n)tokh thaap rakhiaa jin soot ||",
+   "translation": "this is what patiently holds the earth in its place.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਬੁਝੈ ਹੋਵੈ ਸਚਿਆਰੁ ॥",
+   "larivaar": "ਜੇਕੋਬੁਝੈਹੋਵੈਸਚਿਆਰੁ॥",
+   "transliteration": "je ko bujhai hovai sachiaar ||",
+   "translation": "One who understands this becomes truthful.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਧਵਲੈ ਉਪਰਿ ਕੇਤਾ ਭਾਰੁ ॥",
+   "larivaar": "ਧਵਲੈਉਪਰਿਕੇਤਾਭਾਰੁ॥",
+   "transliteration": "dhavalai upar ketaa bhaar ||",
+   "translation": "What a great load there is on the bull!",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਧਰਤੀ ਹੋਰੁ ਪਰੈ ਹੋਰੁ ਹੋਰੁ ॥",
+   "larivaar": "ਧਰਤੀਹੋਰੁਪਰੈਹੋਰੁਹੋਰੁ॥",
+   "transliteration": "dharatee hor parai hor hor ||",
+   "translation": "So many worlds beyond this world-so very many!",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਤਿਸ ਤੇ ਭਾਰੁ ਤਲੈ ਕਵਣੁ ਜੋਰੁ ॥",
+   "larivaar": "ਤਿਸਤੇਭਾਰੁਤਲੈਕਵਣੁਜੋਰੁ॥",
+   "transliteration": "tis te bhaar talai kavan jor ||",
+   "translation": "What power holds them, and supports their weight?",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਜੀਅ ਜਾਤਿ ਰੰਗਾ ਕੇ ਨਾਵ ॥",
+   "larivaar": "ਜੀਅਜਾਤਿਰੰਗਾਕੇਨਾਵ॥",
+   "transliteration": "jeea jaat ra(n)gaa ke naav ||",
+   "translation": "The names and the colors of the assorted species of beings",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਸਭਨਾ ਲਿਖਿਆ ਵੁੜੀ ਕਲਾਮ ॥",
+   "larivaar": "ਸਭਨਾਲਿਖਿਆਵੁੜੀਕਲਾਮ॥",
+   "transliteration": "sabhanaa likhiaa vuRee kalaam ||",
+   "translation": "were all inscribed by the Ever-flowing Pen of God.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਏਹੁ ਲੇਖਾ ਲਿਖਿ ਜਾਣੈ ਕੋਇ ॥",
+   "larivaar": "ਏਹੁਲੇਖਾਲਿਖਿਜਾਣੈਕੋਇ॥",
+   "transliteration": "eh lekhaa likh jaanai koi ||",
+   "translation": "Who knows how to write this account?",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਲੇਖਾ ਲਿਖਿਆ ਕੇਤਾ ਹੋਇ ॥",
+   "larivaar": "ਲੇਖਾਲਿਖਿਆਕੇਤਾਹੋਇ॥",
+   "transliteration": "lekhaa likhiaa ketaa hoi ||",
+   "translation": "Just imagine what a huge scroll it would take!",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਕੇਤਾ ਤਾਣੁ ਸੁਆਲਿਹੁ ਰੂਪੁ ॥",
+   "larivaar": "ਕੇਤਾਤਾਣੁਸੁਆਲਿਹੁਰੂਪੁ॥",
+   "transliteration": "ketaa taan suaalih roop ||",
+   "translation": "What power! What fascinating beauty!",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੀ ਦਾਤਿ ਜਾਣੈ ਕੌਣੁ ਕੂਤੁ ॥",
+   "larivaar": "ਕੇਤੀਦਾਤਿਜਾਣੈਕੌਣੁਕੂਤੁ॥",
+   "transliteration": "ketee dhaat jaanai kauan koot ||",
+   "translation": "And what gifts! Who can know their extent?",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਕੀਤਾ ਪਸਾਉ ਏਕੋ ਕਵਾਉ ॥",
+   "larivaar": "ਕੀਤਾਪਸਾਉਏਕੋਕਵਾਉ॥",
+   "transliteration": "keetaa pasaau eko kavaau ||",
+   "translation": "You created the vast expanse of the Universe with One Word!",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਤਿਸ ਤੇ ਹੋਏ ਲਖ ਦਰੀਆਉ ॥",
+   "larivaar": "ਤਿਸਤੇਹੋਏਲਖਦਰੀਆਉ॥",
+   "transliteration": "tis te hoe lakh dhareeaau ||",
+   "translation": "Hundreds of thousands of rivers began to flow.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਕੁਦਰਤਿ ਕਵਣ ਕਹਾ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਕੁਦਰਤਿਕਵਣਕਹਾਵੀਚਾਰੁ॥",
+   "transliteration": "kudharat kavan kahaa veechaar ||",
+   "translation": "How can Your Creative Potency be described?",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਵਾਰਿਆ ਨ ਜਾਵਾ ਏਕ ਵਾਰ ॥",
+   "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
+   "transliteration": "vaariaa na jaavaa ek vaar ||",
+   "translation": "I cannot even once be a sacrifice to You.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਜੋ ਤੁਧੁ ਭਾਵੈ ਸਾਈ ਭਲੀ ਕਾਰ ॥",
+   "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
+   "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
+   "translation": "Whatever pleases You is the only good done,",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "ang": 3,
+   "pauri": 19,
+   "header": 0,
+   "gurmukhi": "ਤੂ ਸਦਾ ਸਲਾਮਤਿ ਨਿਰੰਕਾਰ ॥੧੬॥",
+   "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੬॥",
+   "transliteration": "too sadhaa salaamat nira(n)kaar ||16||",
+   "translation": "You, Eternal and Formless One! ||16||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "ang": 3,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਜਪ ਅਸੰਖ ਭਾਉ ॥",
+   "larivaar": "ਅਸੰਖਜਪਅਸੰਖਭਾਉ॥",
+   "transliteration": "asa(n)kh jap asa(n)kh bhaau ||",
+   "translation": "Countless meditations, countless loves.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "ang": 3,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਪੂਜਾ ਅਸੰਖ ਤਪ ਤਾਉ ॥",
+   "larivaar": "ਅਸੰਖਪੂਜਾਅਸੰਖਤਪਤਾਉ॥",
+   "transliteration": "asa(n)kh poojaa asa(n)kh tap taau ||",
+   "translation": "Countless worship services, countless austere disciplines.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "ang": 3,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਗਰੰਥ ਮੁਖਿ ਵੇਦ ਪਾਠ ॥",
+   "larivaar": "ਅਸੰਖਗਰੰਥਮੁਖਿਵੇਦਪਾਠ॥",
+   "transliteration": "asa(n)kh gara(n)th mukh vedh paaTh ||",
+   "translation": "Countless scriptures, and ritual recitations of the Vedas.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "ang": 3,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਜੋਗ ਮਨਿ ਰਹਹਿ ਉਦਾਸ ॥",
+   "larivaar": "ਅਸੰਖਜੋਗਮਨਿਰਹਹਿਉਦਾਸ॥",
+   "transliteration": "asa(n)kh jog man raheh udhaas ||",
+   "translation": "Countless Yogis, whose minds remain detached from the world.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਭਗਤ ਗੁਣ ਗਿਆਨ ਵੀਚਾਰ ॥",
+   "larivaar": "ਅਸੰਖਭਗਤਗੁਣਗਿਆਨਵੀਚਾਰ॥",
+   "transliteration": "asa(n)kh bhagat gun giaan veechaar ||",
+   "translation": "Countless devotees contemplate the Wisdom and Virtues of the Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਸਤੀ ਅਸੰਖ ਦਾਤਾਰ ॥",
+   "larivaar": "ਅਸੰਖਸਤੀਅਸੰਖਦਾਤਾਰ॥",
+   "transliteration": "asa(n)kh satee asa(n)kh dhaataar ||",
+   "translation": "Countless the holy, countless the givers.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਸੂਰ ਮੁਹ ਭਖ ਸਾਰ ॥",
+   "larivaar": "ਅਸੰਖਸੂਰਮੁਹਭਖਸਾਰ॥",
+   "transliteration": "asa(n)kh soor muh bhakh saar ||",
+   "translation": "Countless heroic spiritual warriors, who bear the brunt of the attack in battle (who with their mouths eat steel).",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਮੋਨਿ ਲਿਵ ਲਾਇ ਤਾਰ ॥",
+   "larivaar": "ਅਸੰਖਮੋਨਿਲਿਵਲਾਇਤਾਰ॥",
+   "transliteration": "asa(n)kh mon liv lai taar ||",
+   "translation": "Countless silent sages, vibrating the String of His Love.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਕੁਦਰਤਿ ਕਵਣ ਕਹਾ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਕੁਦਰਤਿਕਵਣਕਹਾਵੀਚਾਰੁ॥",
+   "transliteration": "kudharat kavan kahaa veechaar ||",
+   "translation": "How can Your Creative Potency be described?",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਵਾਰਿਆ ਨ ਜਾਵਾ ਏਕ ਵਾਰ ॥",
+   "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
+   "transliteration": "vaariaa na jaavaa ek vaar ||",
+   "translation": "I cannot even once be a sacrifice to You.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਜੋ ਤੁਧੁ ਭਾਵੈ ਸਾਈ ਭਲੀ ਕਾਰ ॥",
+   "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
+   "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
+   "translation": "Whatever pleases You is the only good done,",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "ang": 4,
+   "pauri": 20,
+   "header": 0,
+   "gurmukhi": "ਤੂ ਸਦਾ ਸਲਾਮਤਿ ਨਿਰੰਕਾਰ ॥੧੭॥",
+   "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੭॥",
+   "transliteration": "too sadhaa salaamat nira(n)kaar ||17||",
+   "translation": "You, Eternal and Formless One. ||17||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਮੂਰਖ ਅੰਧ ਘੋਰ ॥",
+   "larivaar": "ਅਸੰਖਮੂਰਖਅੰਧਘੋਰ॥",
+   "transliteration": "asa(n)kh moorakh a(n)dh ghor ||",
+   "translation": "Countless fools, blinded by ignorance.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਚੋਰ ਹਰਾਮਖੋਰ ॥",
+   "larivaar": "ਅਸੰਖਚੋਰਹਰਾਮਖੋਰ॥",
+   "transliteration": "asa(n)kh chor haraamakhor ||",
+   "translation": "Countless thieves and embezzlers.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਅਮਰ ਕਰਿ ਜਾਹਿ ਜੋਰ ॥",
+   "larivaar": "ਅਸੰਖਅਮਰਕਰਿਜਾਹਿਜੋਰ॥",
+   "transliteration": "asa(n)kh amar kar jaeh jor ||",
+   "translation": "Countless impose their will by force.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਗਲਵਢ ਹਤਿਆ ਕਮਾਹਿ ॥",
+   "larivaar": "ਅਸੰਖਗਲਵਢਹਤਿਆਕਮਾਹਿ॥",
+   "transliteration": "asa(n)kh galavadd hatiaa kamaeh ||",
+   "translation": "Countless cut-throats and ruthless killers.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਪਾਪੀ ਪਾਪੁ ਕਰਿ ਜਾਹਿ ॥",
+   "larivaar": "ਅਸੰਖਪਾਪੀਪਾਪੁਕਰਿਜਾਹਿ॥",
+   "transliteration": "asa(n)kh paapee paap kar jaeh ||",
+   "translation": "Countless sinners who keep on sinning.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਕੂੜਿਆਰ ਕੂੜੇ ਫਿਰਾਹਿ ॥",
+   "larivaar": "ਅਸੰਖਕੂੜਿਆਰਕੂੜੇਫਿਰਾਹਿ॥",
+   "transliteration": "asa(n)kh kooRiaar kooRe firaeh ||",
+   "translation": "Countless liars, wandering lost in their lies.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਮਲੇਛ ਮਲੁ ਭਖਿ ਖਾਹਿ ॥",
+   "larivaar": "ਅਸੰਖਮਲੇਛਮਲੁਭਖਿਖਾਹਿ॥",
+   "transliteration": "asa(n)kh malechh mal bhakh khaeh ||",
+   "translation": "Countless wretches, eating filth as their ration.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਨਿੰਦਕ ਸਿਰਿ ਕਰਹਿ ਭਾਰੁ ॥",
+   "larivaar": "ਅਸੰਖਨਿੰਦਕਸਿਰਿਕਰਹਿਭਾਰੁ॥",
+   "transliteration": "asa(n)kh ni(n)dhak sir kareh bhaar ||",
+   "translation": "Countless slanderers, carrying the weight of their stupid mistakes on their heads.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕੁ ਨੀਚੁ ਕਹੈ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਨਾਨਕੁਨੀਚੁਕਹੈਵੀਚਾਰੁ॥",
+   "transliteration": "naanak neech kahai veechaar ||",
+   "translation": "Nanak describes the state of the lowly.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਵਾਰਿਆ ਨ ਜਾਵਾ ਏਕ ਵਾਰ ॥",
+   "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
+   "transliteration": "vaariaa na jaavaa ek vaar ||",
+   "translation": "I cannot even once be a sacrifice to You.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਜੋ ਤੁਧੁ ਭਾਵੈ ਸਾਈ ਭਲੀ ਕਾਰ ॥",
+   "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
+   "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
+   "translation": "Whatever pleases You is the only good done,",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "ang": 4,
+   "pauri": 21,
+   "header": 0,
+   "gurmukhi": "ਤੂ ਸਦਾ ਸਲਾਮਤਿ ਨਿਰੰਕਾਰ ॥੧੮॥",
+   "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੮॥",
+   "transliteration": "too sadhaa salaamat nira(n)kaar ||18||",
+   "translation": "You, Eternal and Formless One. ||18||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਨਾਵ ਅਸੰਖ ਥਾਵ ॥",
+   "larivaar": "ਅਸੰਖਨਾਵਅਸੰਖਥਾਵ॥",
+   "transliteration": "asa(n)kh naav asa(n)kh thaav ||",
+   "translation": "Countless names, countless places.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਅਗੰਮ ਅਗੰਮ ਅਸੰਖ ਲੋਅ ॥",
+   "larivaar": "ਅਗੰਮਅਗੰਮਅਸੰਖਲੋਅ॥",
+   "transliteration": "aga(n)m aga(n)m asa(n)kh loa ||",
+   "translation": "Inaccessible, unapproachable, countless celestial realms.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਅਸੰਖ ਕਹਹਿ ਸਿਰਿ ਭਾਰੁ ਹੋਇ ॥",
+   "larivaar": "ਅਸੰਖਕਹਹਿਸਿਰਿਭਾਰੁਹੋਇ॥",
+   "transliteration": "asa(n)kh kaheh sir bhaar hoi ||",
+   "translation": "Even to call them countless is to carry the weight on your head.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਅਖਰੀ ਨਾਮੁ ਅਖਰੀ ਸਾਲਾਹ ॥",
+   "larivaar": "ਅਖਰੀਨਾਮੁਅਖਰੀਸਾਲਾਹ॥",
+   "transliteration": "akharee naam akharee saalaeh ||",
+   "translation": "From the Word, comes the Naam; from the Word, comes Your Praise.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਅਖਰੀ ਗਿਆਨੁ ਗੀਤ ਗੁਣ ਗਾਹ ॥",
+   "larivaar": "ਅਖਰੀਗਿਆਨੁਗੀਤਗੁਣਗਾਹ॥",
+   "transliteration": "akharee giaan geet gun gaeh ||",
+   "translation": "From the Word, comes spiritual wisdom, singing the Songs of Your Glory.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਅਖਰੀ ਲਿਖਣੁ ਬੋਲਣੁ ਬਾਣਿ ॥",
+   "larivaar": "ਅਖਰੀਲਿਖਣੁਬੋਲਣੁਬਾਣਿ॥",
+   "transliteration": "akharee likhan bolan baan ||",
+   "translation": "From the Word, come the written and spoken words and hymns.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਅਖਰਾ ਸਿਰਿ ਸੰਜੋਗੁ ਵਖਾਣਿ ॥",
+   "larivaar": "ਅਖਰਾਸਿਰਿਸੰਜੋਗੁਵਖਾਣਿ॥",
+   "transliteration": "akharaa sir sa(n)jog vakhaan ||",
+   "translation": "From the Word, comes destiny, written on one's forehead.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਜਿਨਿ ਏਹਿ ਲਿਖੇ ਤਿਸੁ ਸਿਰਿ ਨਾਹਿ ॥",
+   "larivaar": "ਜਿਨਿਏਹਿਲਿਖੇਤਿਸੁਸਿਰਿਨਾਹਿ॥",
+   "transliteration": "jin eh likhe tis sir naeh ||",
+   "translation": "But the One who wrote these Words of Destiny-no words are written on His Forehead.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਜਿਵ ਫੁਰਮਾਏ ਤਿਵ ਤਿਵ ਪਾਹਿ ॥",
+   "larivaar": "ਜਿਵਫੁਰਮਾਏਤਿਵਤਿਵਪਾਹਿ॥",
+   "transliteration": "jiv furamaae tiv tiv paeh ||",
+   "translation": "As He ordains, so do we receive.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਜੇਤਾ ਕੀਤਾ ਤੇਤਾ ਨਾਉ ॥",
+   "larivaar": "ਜੇਤਾਕੀਤਾਤੇਤਾਨਾਉ॥",
+   "transliteration": "jetaa keetaa tetaa naau ||",
+   "translation": "The created universe is the manifestation of Your Name.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਵਿਣੁ ਨਾਵੈ ਨਾਹੀ ਕੋ ਥਾਉ ॥",
+   "larivaar": "ਵਿਣੁਨਾਵੈਨਾਹੀਕੋਥਾਉ॥",
+   "transliteration": "vin naavai naahee ko thaau ||",
+   "translation": "Without Your Name, there is no place at all.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਕੁਦਰਤਿ ਕਵਣ ਕਹਾ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਕੁਦਰਤਿਕਵਣਕਹਾਵੀਚਾਰੁ॥",
+   "transliteration": "kudharat kavan kahaa veechaar ||",
+   "translation": "How can I describe Your Creative Power?",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਵਾਰਿਆ ਨ ਜਾਵਾ ਏਕ ਵਾਰ ॥",
+   "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
+   "transliteration": "vaariaa na jaavaa ek vaar ||",
+   "translation": "I cannot even once be a sacrifice to You.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਜੋ ਤੁਧੁ ਭਾਵੈ ਸਾਈ ਭਲੀ ਕਾਰ ॥",
+   "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
+   "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
+   "translation": "Whatever pleases You is the only good done,",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "ang": 4,
+   "pauri": 22,
+   "header": 0,
+   "gurmukhi": "ਤੂ ਸਦਾ ਸਲਾਮਤਿ ਨਿਰੰਕਾਰ ॥੧੯॥",
+   "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੯॥",
+   "transliteration": "too sadhaa salaamat nira(n)kaar ||19||",
+   "translation": "You, Eternal and Formless One. ||19||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਭਰੀਐ ਹਥੁ ਪੈਰੁ ਤਨੁ ਦੇਹ ॥",
+   "larivaar": "ਭਰੀਐਹਥੁਪੈਰੁਤਨੁਦੇਹ॥",
+   "transliteration": "bhareeaai hath pair tan dheh ||",
+   "translation": "When the hands and the feet and the body are dirty,",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਪਾਣੀ ਧੋਤੈ ਉਤਰਸੁ ਖੇਹ ॥",
+   "larivaar": "ਪਾਣੀਧੋਤੈਉਤਰਸੁਖੇਹ॥",
+   "transliteration": "paanee dhotai utaras kheh ||",
+   "translation": "water can wash away the dirt.",
+   "visraam": []
+  },
+  {
+   "id": 185,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਮੂਤ ਪਲੀਤੀ ਕਪੜੁ ਹੋਇ ॥",
+   "larivaar": "ਮੂਤਪਲੀਤੀਕਪੜੁਹੋਇ॥",
+   "transliteration": "moot paleetee kapaR hoi ||",
+   "translation": "When the clothes are soiled and stained by urine,",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਦੇ ਸਾਬੂਣੁ ਲਈਐ ਓਹੁ ਧੋਇ ॥",
+   "larivaar": "ਦੇਸਾਬੂਣੁਲਈਐਓਹੁਧੋਇ॥",
+   "transliteration": "dhe saaboon lieeaai oh dhoi ||",
+   "translation": "soap can wash them clean.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਭਰੀਐ ਮਤਿ ਪਾਪਾ ਕੈ ਸੰਗਿ ॥",
+   "larivaar": "ਭਰੀਐਮਤਿਪਾਪਾਕੈਸੰਗਿ॥",
+   "transliteration": "bhareeaai mat paapaa kai sa(n)g ||",
+   "translation": "But when the intellect is stained and polluted by sin,",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਓਹੁ ਧੋਪੈ ਨਾਵੈ ਕੈ ਰੰਗਿ ॥",
+   "larivaar": "ਓਹੁਧੋਪੈਨਾਵੈਕੈਰੰਗਿ॥",
+   "transliteration": "oh dhopai naavai kai ra(n)g ||",
+   "translation": "it can only be cleansed by the Love of the Name.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਪੁੰਨੀ ਪਾਪੀ ਆਖਣੁ ਨਾਹਿ ॥",
+   "larivaar": "ਪੁੰਨੀਪਾਪੀਆਖਣੁਨਾਹਿ॥",
+   "transliteration": "pu(n)nee paapee aakhan naeh ||",
+   "translation": "Virtue and vice do not come by mere words;",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਕਰਿ ਕਰਿ ਕਰਣਾ ਲਿਖਿ ਲੈ ਜਾਹੁ ॥",
+   "larivaar": "ਕਰਿਕਰਿਕਰਣਾਲਿਖਿਲੈਜਾਹੁ॥",
+   "transliteration": "kar kar karanaa likh lai jaahu ||",
+   "translation": "actions repeated, over and over again, are engraved on the soul.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਆਪੇ ਬੀਜਿ ਆਪੇ ਹੀ ਖਾਹੁ ॥",
+   "larivaar": "ਆਪੇਬੀਜਿਆਪੇਹੀਖਾਹੁ॥",
+   "transliteration": "aape beej aape hee khaahu ||",
+   "translation": "You shall harvest what you plant.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "ang": 4,
+   "pauri": 23,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਹੁਕਮੀ ਆਵਹੁ ਜਾਹੁ ॥੨੦॥",
+   "larivaar": "ਨਾਨਕਹੁਕਮੀਆਵਹੁਜਾਹੁ॥੨੦॥",
+   "transliteration": "naanak hukamee aavahu jaahu ||20||",
+   "translation": "O Nanak, by the Hukam of God's Command, we come and go in reincarnation. ||20||",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਤੀਰਥੁ ਤਪੁ ਦਇਆ ਦਤੁ ਦਾਨੁ ॥",
+   "larivaar": "ਤੀਰਥੁਤਪੁਦਇਆਦਤੁਦਾਨੁ॥",
+   "transliteration": "teerath tap dhiaa dhat dhaan ||",
+   "translation": "Pilgrimages, austere discipline, compassion and charity",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਪਾਵੈ ਤਿਲ ਕਾ ਮਾਨੁ ॥",
+   "larivaar": "ਜੇਕੋਪਾਵੈਤਿਲਕਾਮਾਨੁ॥",
+   "transliteration": "je ko paavai til kaa maan ||",
+   "translation": "these, by themselves, bring only an iota of merit.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿਆ ਮੰਨਿਆ ਮਨਿ ਕੀਤਾ ਭਾਉ ॥",
+   "larivaar": "ਸੁਣਿਆਮੰਨਿਆਮਨਿਕੀਤਾਭਾਉ॥",
+   "transliteration": "suniaa ma(n)niaa man keetaa bhaau ||",
+   "translation": "Listening and believing with love and humility in your mind,",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥",
+   "larivaar": "ਅੰਤਰਗਤਿਤੀਰਥਿਮਲਿਨਾਉ॥",
+   "transliteration": "a(n)taragat teerath mal naau ||",
+   "translation": "cleanse yourself with the Name, at the sacred shrine deep within.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਸਭਿ ਗੁਣ ਤੇਰੇ ਮੈ ਨਾਹੀ ਕੋਇ ॥",
+   "larivaar": "ਸਭਿਗੁਣਤੇਰੇਮੈਨਾਹੀਕੋਇ॥",
+   "transliteration": "sabh gun tere mai naahee koi ||",
+   "translation": "All virtues are Yours, Lord, I have none at all.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਵਿਣੁ ਗੁਣ ਕੀਤੇ ਭਗਤਿ ਨ ਹੋਇ ॥",
+   "larivaar": "ਵਿਣੁਗੁਣਕੀਤੇਭਗਤਿਨਹੋਇ॥",
+   "transliteration": "vin gun keete bhagat na hoi ||",
+   "translation": "Without virtue, there is no devotional worship.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਸੁਅਸਤਿ ਆਥਿ ਬਾਣੀ ਬਰਮਾਉ ॥",
+   "larivaar": "ਸੁਅਸਤਿਆਥਿਬਾਣੀਬਰਮਾਉ॥",
+   "transliteration": "suasat aath baanee baramaau ||",
+   "translation": "I bow to the Lord of the World, to His Word, to Brahma the Creator.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਸਤਿ ਸੁਹਾਣੁ ਸਦਾ ਮਨਿ ਚਾਉ ॥",
+   "larivaar": "ਸਤਿਸੁਹਾਣੁਸਦਾਮਨਿਚਾਉ॥",
+   "transliteration": "sat suhaan sadhaa man chaau ||",
+   "translation": "He is Beautiful, True and Eternally Joyful.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਕਵਣੁ ਸੁ ਵੇਲਾ ਵਖਤੁ ਕਵਣੁ ਕਵਣ ਥਿਤਿ ਕਵਣੁ ਵਾਰੁ ॥",
+   "larivaar": "ਕਵਣੁਸੁਵੇਲਾਵਖਤੁਕਵਣੁਕਵਣਥਿਤਿਕਵਣੁਵਾਰੁ॥",
+   "transliteration": "kavanu su velaa vakhat kavan kavan thit kavan vaar ||",
+   "translation": "What was that time, and what was that moment? What was that day, and what was that date?",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    },
+    {
+     "word": 6,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਕਵਣਿ ਸਿ ਰੁਤੀ ਮਾਹੁ ਕਵਣੁ ਜਿਤੁ ਹੋਆ ਆਕਾਰੁ ॥",
+   "larivaar": "ਕਵਣਿਸਿਰੁਤੀਮਾਹੁਕਵਣੁਜਿਤੁਹੋਆਆਕਾਰੁ॥",
+   "transliteration": "kavan s rutee maahu kavan jit hoaa aakaar ||",
+   "translation": "What was that season, and what was that month, when the Universe was created?",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 4,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਵੇਲ ਨ ਪਾਈਆ ਪੰਡਤੀ ਜਿ ਹੋਵੈ ਲੇਖੁ ਪੁਰਾਣੁ ॥",
+   "larivaar": "ਵੇਲਨਪਾਈਆਪੰਡਤੀਜਿਹੋਵੈਲੇਖੁਪੁਰਾਣੁ॥",
+   "transliteration": "vel na paieeaa pa(n)ddatee j hovai lekh puraan ||",
+   "translation": "The Pandits, the religious scholars, cannot find that time, even if it is written in the Puraanas.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਵਖਤੁ ਨ ਪਾਇਓ ਕਾਦੀਆ ਜਿ ਲਿਖਨਿ ਲੇਖੁ ਕੁਰਾਣੁ ॥",
+   "larivaar": "ਵਖਤੁਨਪਾਇਓਕਾਦੀਆਜਿਲਿਖਨਿਲੇਖੁਕੁਰਾਣੁ॥",
+   "transliteration": "vakhat na paio kaadheeaa j likhan lekh kuraan ||",
+   "translation": "That time is not known to the Qazis, who study the Koran.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਥਿਤਿ ਵਾਰੁ ਨਾ ਜੋਗੀ ਜਾਣੈ ਰੁਤਿ ਮਾਹੁ ਨਾ ਕੋਈ ॥",
+   "larivaar": "ਥਿਤਿਵਾਰੁਨਾਜੋਗੀਜਾਣੈਰੁਤਿਮਾਹੁਨਾਕੋਈ॥",
+   "transliteration": "thit vaar naa jogee jaanai rut maahu naa koiee ||",
+   "translation": "The day and the date are not known to the Yogis, nor is the month or the season.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਜਾ ਕਰਤਾ ਸਿਰਠੀ ਕਉ ਸਾਜੇ ਆਪੇ ਜਾਣੈ ਸੋਈ ॥",
+   "larivaar": "ਜਾਕਰਤਾਸਿਰਠੀਕਉਸਾਜੇਆਪੇਜਾਣੈਸੋਈ॥",
+   "transliteration": "jaa karataa siraThee kau saaje aape jaanai soiee ||",
+   "translation": "The Creator who created this creation-only He Himself knows.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 207,
+   "ang": 4,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਕਿਵ ਕਰਿ ਆਖਾ ਕਿਵ ਸਾਲਾਹੀ ਕਿਉ ਵਰਨੀ ਕਿਵ ਜਾਣਾ ॥",
+   "larivaar": "ਕਿਵਕਰਿਆਖਾਕਿਵਸਾਲਾਹੀਕਿਉਵਰਨੀਕਿਵਜਾਣਾ॥",
+   "transliteration": "kiv kar aakhaa kiv saalaahee kiau varanee kiv jaanaa ||",
+   "translation": "How can we speak of Him? How can we praise Him? How can we describe Him? How can we know Him?",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    },
+    {
+     "word": 6,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 208,
+   "ang": 5,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਆਖਣਿ ਸਭੁ ਕੋ ਆਖੈ ਇਕ ਦੂ ਇਕੁ ਸਿਆਣਾ ॥",
+   "larivaar": "ਨਾਨਕਆਖਣਿਸਭੁਕੋਆਖੈਇਕਦੂਇਕੁਸਿਆਣਾ॥",
+   "transliteration": "naanak aakhan sabh ko aakhai ik dhoo ik siaanaa ||",
+   "translation": "O Nanak, everyone speaks of Him, each one wiser than the rest.",
+   "visraam": []
+  },
+  {
+   "id": 209,
+   "ang": 5,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਵਡਾ ਸਾਹਿਬੁ ਵਡੀ ਨਾਈ ਕੀਤਾ ਜਾ ਕਾ ਹੋਵੈ ॥",
+   "larivaar": "ਵਡਾਸਾਹਿਬੁਵਡੀਨਾਈਕੀਤਾਜਾਕਾਹੋਵੈ॥",
+   "transliteration": "vaddaa saahib vaddee naiee keetaa jaa kaa hovai ||",
+   "translation": "Great is the Master, Great is His Name. Whatever happens is according to His Will.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "ang": 5,
+   "pauri": 24,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਜੇ ਕੋ ਆਪੌ ਜਾਣੈ ਅਗੈ ਗਇਆ ਨ ਸੋਹੈ ॥੨੧॥",
+   "larivaar": "ਨਾਨਕਜੇਕੋਆਪੌਜਾਣੈਅਗੈਗਇਆਨਸੋਹੈ॥੨੧॥",
+   "transliteration": "naanak je ko aapau jaanai agai giaa na sohai ||21||",
+   "translation": "O Nanak, one who claims to know everything shall not be decorated in the world hereafter. ||21||",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "ang": 5,
+   "pauri": 25,
+   "header": 0,
+   "gurmukhi": "ਪਾਤਾਲਾ ਪਾਤਾਲ ਲਖ ਆਗਾਸਾ ਆਗਾਸ ॥",
+   "larivaar": "ਪਾਤਾਲਾਪਾਤਾਲਲਖਆਗਾਸਾਆਗਾਸ॥",
+   "transliteration": "paataalaa paataal lakh aagaasaa aagaas ||",
+   "translation": "There are nether worlds beneath nether worlds, and hundreds of thousands of heavenly worlds above.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "ang": 5,
+   "pauri": 25,
+   "header": 0,
+   "gurmukhi": "ਓੜਕ ਓੜਕ ਭਾਲਿ ਥਕੇ ਵੇਦ ਕਹਨਿ ਇਕ ਵਾਤ ॥",
+   "larivaar": "ਓੜਕਓੜਕਭਾਲਿਥਕੇਵੇਦਕਹਨਿਇਕਵਾਤ॥",
+   "transliteration": "oRak oRak bhaal thake vedh kahan ik vaat ||",
+   "translation": "The Vedas say that you can search and search for them all, until you grow weary.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "ang": 5,
+   "pauri": 25,
+   "header": 0,
+   "gurmukhi": "ਸਹਸ ਅਠਾਰਹ ਕਹਨਿ ਕਤੇਬਾ ਅਸੁਲੂ ਇਕੁ ਧਾਤੁ ॥",
+   "larivaar": "ਸਹਸਅਠਾਰਹਕਹਨਿਕਤੇਬਾਅਸੁਲੂਇਕੁਧਾਤੁ॥",
+   "transliteration": "sahas aThaareh kahan katebaa asuloo ik dhaat ||",
+   "translation": "The scriptures say that there are 18,000 worlds, but in reality, there is only One Universe.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 5,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "ang": 5,
+   "pauri": 25,
+   "header": 0,
+   "gurmukhi": "ਲੇਖਾ ਹੋਇ ਤ ਲਿਖੀਐ ਲੇਖੈ ਹੋਇ ਵਿਣਾਸੁ ॥",
+   "larivaar": "ਲੇਖਾਹੋਇਤਲਿਖੀਐਲੇਖੈਹੋਇਵਿਣਾਸੁ॥",
+   "transliteration": "lekhaa hoi ta likheeaai lekhai hoi vinaas ||",
+   "translation": "If you try to write an account of this, you will surely finish yourself before you finish writing it.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "ang": 5,
+   "pauri": 25,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਵਡਾ ਆਖੀਐ ਆਪੇ ਜਾਣੈ ਆਪੁ ॥੨੨॥",
+   "larivaar": "ਨਾਨਕਵਡਾਆਖੀਐਆਪੇਜਾਣੈਆਪੁ॥੨੨॥",
+   "transliteration": "naanak vaddaa aakheeaai aape jaanai aap ||22||",
+   "translation": "O Nanak, call Him Great! He Himself knows Himself. ||22||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "ang": 5,
+   "pauri": 26,
+   "header": 0,
+   "gurmukhi": "ਸਾਲਾਹੀ ਸਾਲਾਹਿ ਏਤੀ ਸੁਰਤਿ ਨ ਪਾਈਆ ॥",
+   "larivaar": "ਸਾਲਾਹੀਸਾਲਾਹਿਏਤੀਸੁਰਤਿਨਪਾਈਆ॥",
+   "transliteration": "saalaahee saalaeh etee surat na paieeaa ||",
+   "translation": "The praisers praise the Lord, but they do not obtain intuitive understanding",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "ang": 5,
+   "pauri": 26,
+   "header": 0,
+   "gurmukhi": "ਨਦੀਆ ਅਤੈ ਵਾਹ ਪਵਹਿ ਸਮੁੰਦਿ ਨ ਜਾਣੀਅਹਿ ॥",
+   "larivaar": "ਨਦੀਆਅਤੈਵਾਹਪਵਹਿਸਮੁੰਦਿਨਜਾਣੀਅਹਿ॥",
+   "transliteration": "nadheeaa atai vaeh paveh samu(n)dh na jaane'eeh ||",
+   "translation": "the streams and rivers flowing into the ocean do not know its vastness.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 4,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "ang": 5,
+   "pauri": 26,
+   "header": 0,
+   "gurmukhi": "ਸਮੁੰਦ ਸਾਹ ਸੁਲਤਾਨ ਗਿਰਹਾ ਸੇਤੀ ਮਾਲੁ ਧਨੁ ॥",
+   "larivaar": "ਸਮੁੰਦਸਾਹਸੁਲਤਾਨਗਿਰਹਾਸੇਤੀਮਾਲੁਧਨੁ॥",
+   "transliteration": "samu(n)dh saeh sulataan girahaa setee maal dhan ||",
+   "translation": "Even kings and emperors, with mountains of property and oceans of wealth",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "ang": 5,
+   "pauri": 26,
+   "header": 0,
+   "gurmukhi": "ਕੀੜੀ ਤੁਲਿ ਨ ਹੋਵਨੀ ਜੇ ਤਿਸੁ ਮਨਹੁ ਨ ਵੀਸਰਹਿ ॥੨੩॥",
+   "larivaar": "ਕੀੜੀਤੁਲਿਨਹੋਵਨੀਜੇਤਿਸੁਮਨਹੁਨਵੀਸਰਹਿ॥੨੩॥",
+   "transliteration": "keeRee tul na hovanee je tis manahu na veesareh ||23||",
+   "translation": "-these are not even equal to an ant, who does not forget God. ||23||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਅੰਤੁ ਨ ਸਿਫਤੀ ਕਹਣਿ ਨ ਅੰਤੁ ॥",
+   "larivaar": "ਅੰਤੁਨਸਿਫਤੀਕਹਣਿਨਅੰਤੁ॥",
+   "transliteration": "a(n)t na sifatee kahan na a(n)t ||",
+   "translation": "Endless are His Praises, endless are those who speak them.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਅੰਤੁ ਨ ਕਰਣੈ ਦੇਣਿ ਨ ਅੰਤੁ ॥",
+   "larivaar": "ਅੰਤੁਨਕਰਣੈਦੇਣਿਨਅੰਤੁ॥",
+   "transliteration": "a(n)t na karanai dhen na a(n)t ||",
+   "translation": "Endless are His Actions, endless are His Gifts.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਅੰਤੁ ਨ ਵੇਖਣਿ ਸੁਣਣਿ ਨ ਅੰਤੁ ॥",
+   "larivaar": "ਅੰਤੁਨਵੇਖਣਿਸੁਣਣਿਨਅੰਤੁ॥",
+   "transliteration": "a(n)t na vekhan sunan na a(n)t ||",
+   "translation": "Endless is His Vision, endless is His Hearing.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਅੰਤੁ ਨ ਜਾਪੈ ਕਿਆ ਮਨਿ ਮੰਤੁ ॥",
+   "larivaar": "ਅੰਤੁਨਜਾਪੈਕਿਆਮਨਿਮੰਤੁ॥",
+   "transliteration": "a(n)t na jaapai kiaa man ma(n)t ||",
+   "translation": "His limits cannot be perceived. What is the Mystery of His Mind?",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਅੰਤੁ ਨ ਜਾਪੈ ਕੀਤਾ ਆਕਾਰੁ ॥",
+   "larivaar": "ਅੰਤੁਨਜਾਪੈਕੀਤਾਆਕਾਰੁ॥",
+   "transliteration": "a(n)t na jaapai keetaa aakaar ||",
+   "translation": "The limits of the created universe cannot be perceived.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਅੰਤੁ ਨ ਜਾਪੈ ਪਾਰਾਵਾਰੁ ॥",
+   "larivaar": "ਅੰਤੁਨਜਾਪੈਪਾਰਾਵਾਰੁ॥",
+   "transliteration": "a(n)t na jaapai paaraavaar ||",
+   "translation": "Its limits here and beyond cannot be perceived.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਅੰਤ ਕਾਰਣਿ ਕੇਤੇ ਬਿਲਲਾਹਿ ॥",
+   "larivaar": "ਅੰਤਕਾਰਣਿਕੇਤੇਬਿਲਲਾਹਿ॥",
+   "transliteration": "a(n)t kaaran kete bilalaeh ||",
+   "translation": "Many struggle to know His limits,",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਤਾ ਕੇ ਅੰਤ ਨ ਪਾਏ ਜਾਹਿ ॥",
+   "larivaar": "ਤਾਕੇਅੰਤਨਪਾਏਜਾਹਿ॥",
+   "transliteration": "taa ke a(n)t na paae jaeh ||",
+   "translation": "but His limits cannot be found.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਏਹੁ ਅੰਤੁ ਨ ਜਾਣੈ ਕੋਇ ॥",
+   "larivaar": "ਏਹੁਅੰਤੁਨਜਾਣੈਕੋਇ॥",
+   "transliteration": "eh a(n)t na jaanai koi ||",
+   "translation": "No one can know these limits.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 229,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਬਹੁਤਾ ਕਹੀਐ ਬਹੁਤਾ ਹੋਇ ॥",
+   "larivaar": "ਬਹੁਤਾਕਹੀਐਬਹੁਤਾਹੋਇ॥",
+   "transliteration": "bahutaa kaheeaai bahutaa hoi ||",
+   "translation": "The more you say about them, the more there still remains to be said.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਵਡਾ ਸਾਹਿਬੁ ਊਚਾ ਥਾਉ ॥",
+   "larivaar": "ਵਡਾਸਾਹਿਬੁਊਚਾਥਾਉ॥",
+   "transliteration": "vaddaa saahib uoochaa thaau ||",
+   "translation": "Great is the Master, High is His Heavenly Home.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਊਚੇ ਉਪਰਿ ਊਚਾ ਨਾਉ ॥",
+   "larivaar": "ਊਚੇਉਪਰਿਊਚਾਨਾਉ॥",
+   "transliteration": "uooche upar uoochaa naau ||",
+   "translation": "Highest of the High, above all is His Name.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਏਵਡੁ ਊਚਾ ਹੋਵੈ ਕੋਇ ॥",
+   "larivaar": "ਏਵਡੁਊਚਾਹੋਵੈਕੋਇ॥",
+   "transliteration": "evadd uoochaa hovai koi ||",
+   "translation": "Only one as Great and as High as God",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਤਿਸੁ ਊਚੇ ਕਉ ਜਾਣੈ ਸੋਇ ॥",
+   "larivaar": "ਤਿਸੁਊਚੇਕਉਜਾਣੈਸੋਇ॥",
+   "transliteration": "tis uooche kau jaanai soi ||",
+   "translation": "can know His Lofty and Exalted State.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਜੇਵਡੁ ਆਪਿ ਜਾਣੈ ਆਪਿ ਆਪਿ ॥",
+   "larivaar": "ਜੇਵਡੁਆਪਿਜਾਣੈਆਪਿਆਪਿ॥",
+   "transliteration": "jevadd aap jaanai aap aap ||",
+   "translation": "Only He Himself is that Great. He Himself knows Himself.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "ang": 5,
+   "pauri": 27,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ ॥੨੪॥",
+   "larivaar": "ਨਾਨਕਨਦਰੀਕਰਮੀਦਾਤਿ॥੨੪॥",
+   "transliteration": "naanak nadharee karamee dhaat ||24||",
+   "translation": "O Nanak, by His Glance of Grace, He bestows His Blessings. ||24||",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਬਹੁਤਾ ਕਰਮੁ ਲਿਖਿਆ ਨਾ ਜਾਇ ॥",
+   "larivaar": "ਬਹੁਤਾਕਰਮੁਲਿਖਿਆਨਾਜਾਇ॥",
+   "transliteration": "bahutaa karam likhiaa naa jai ||",
+   "translation": "His Blessings are so abundant that there can be no written account of them.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਵਡਾ ਦਾਤਾ ਤਿਲੁ ਨ ਤਮਾਇ ॥",
+   "larivaar": "ਵਡਾਦਾਤਾਤਿਲੁਨਤਮਾਇ॥",
+   "transliteration": "vaddaa dhaataa til na tamai ||",
+   "translation": "The Great Giver does not hold back anything.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 238,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਮੰਗਹਿ ਜੋਧ ਅਪਾਰ ॥",
+   "larivaar": "ਕੇਤੇਮੰਗਹਿਜੋਧਅਪਾਰ॥",
+   "transliteration": "kete ma(n)geh jodh apaar ||",
+   "translation": "There are so many great, heroic warriors begging at the Door of the Infinite Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 239,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਕੇਤਿਆ ਗਣਤ ਨਹੀ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਕੇਤਿਆਗਣਤਨਹੀਵੀਚਾਰੁ॥",
+   "transliteration": "ketiaa ganat nahee veechaar ||",
+   "translation": "So many contemplate and dwell upon Him, that they cannot be counted.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਖਪਿ ਤੁਟਹਿ ਵੇਕਾਰ ॥",
+   "larivaar": "ਕੇਤੇਖਪਿਤੁਟਹਿਵੇਕਾਰ॥",
+   "transliteration": "kete khap tuTeh vekaar ||",
+   "translation": "So many waste away to death engaged in corruption.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਲੈ ਲੈ ਮੁਕਰੁ ਪਾਹਿ ॥",
+   "larivaar": "ਕੇਤੇਲੈਲੈਮੁਕਰੁਪਾਹਿ॥",
+   "transliteration": "kete lai lai mukar paeh ||",
+   "translation": "So many take and take again, and then deny receiving.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਮੂਰਖ ਖਾਹੀ ਖਾਹਿ ॥",
+   "larivaar": "ਕੇਤੇਮੂਰਖਖਾਹੀਖਾਹਿ॥",
+   "transliteration": "kete moorakh khaahee khaeh ||",
+   "translation": "So many foolish consumers keep on consuming.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਕੇਤਿਆ ਦੂਖ ਭੂਖ ਸਦ ਮਾਰ ॥",
+   "larivaar": "ਕੇਤਿਆਦੂਖਭੂਖਸਦਮਾਰ॥",
+   "transliteration": "ketiaa dhookh bhookh sadh maar ||",
+   "translation": "So many endure distress, deprivation and constant abuse.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਏਹਿ ਭਿ ਦਾਤਿ ਤੇਰੀ ਦਾਤਾਰ ॥",
+   "larivaar": "ਏਹਿਭਿਦਾਤਿਤੇਰੀਦਾਤਾਰ॥",
+   "transliteration": "eh bh dhaat teree dhaataar ||",
+   "translation": "Even these are Your Gifts, O Great Giver!",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਬੰਦਿ ਖਲਾਸੀ ਭਾਣੈ ਹੋਇ ॥",
+   "larivaar": "ਬੰਦਿਖਲਾਸੀਭਾਣੈਹੋਇ॥",
+   "transliteration": "ba(n)dh khalaasee bhaanai hoi ||",
+   "translation": "Liberation from bondage comes only by Your Will.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਹੋਰੁ ਆਖਿ ਨ ਸਕੈ ਕੋਇ ॥",
+   "larivaar": "ਹੋਰੁਆਖਿਨਸਕੈਕੋਇ॥",
+   "transliteration": "hor aakh na sakai koi ||",
+   "translation": "No one else has any say in this.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਖਾਇਕੁ ਆਖਣਿ ਪਾਇ ॥",
+   "larivaar": "ਜੇਕੋਖਾਇਕੁਆਖਣਿਪਾਇ॥",
+   "transliteration": "je ko khaik aakhan pai ||",
+   "translation": "If some fool should presume to say that he does,",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਓਹੁ ਜਾਣੈ ਜੇਤੀਆ ਮੁਹਿ ਖਾਇ ॥",
+   "larivaar": "ਓਹੁਜਾਣੈਜੇਤੀਆਮੁਹਿਖਾਇ॥",
+   "transliteration": "oh jaanai jeteeaa muh khai ||",
+   "translation": "he shall learn, and feel the effects of his folly.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਆਪੇ ਜਾਣੈ ਆਪੇ ਦੇਇ ॥",
+   "larivaar": "ਆਪੇਜਾਣੈਆਪੇਦੇਇ॥",
+   "transliteration": "aape jaanai aape dhei ||",
+   "translation": "He Himself knows, He Himself gives.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 250,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਸਿ ਭਿ ਕੇਈ ਕੇਇ ॥",
+   "larivaar": "ਆਖਹਿਸਿਭਿਕੇਈਕੇਇ॥",
+   "transliteration": "aakheh s bh keiee kei ||",
+   "translation": "Few, very few are those who acknowledge this.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 251,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਜਿਸ ਨੋ ਬਖਸੇ ਸਿਫਤਿ ਸਾਲਾਹ ॥",
+   "larivaar": "ਜਿਸਨੋਬਖਸੇਸਿਫਤਿਸਾਲਾਹ॥",
+   "transliteration": "jis no bakhase sifat saalaeh ||",
+   "translation": "One who is blessed to sing the Praises of the Lord,",
+   "visraam": []
+  },
+  {
+   "id": 252,
+   "ang": 5,
+   "pauri": 28,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਪਾਤਿਸਾਹੀ ਪਾਤਿਸਾਹੁ ॥੨੫॥",
+   "larivaar": "ਨਾਨਕਪਾਤਿਸਾਹੀਪਾਤਿਸਾਹੁ॥੨੫॥",
+   "transliteration": "naanak paatisaahee paatisaahu ||25||",
+   "translation": "O Nanak, is the king of kings. ||25||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 253,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲ ਗੁਣ ਅਮੁਲ ਵਾਪਾਰ ॥",
+   "larivaar": "ਅਮੁਲਗੁਣਅਮੁਲਵਾਪਾਰ॥",
+   "transliteration": "amul gun amul vaapaar ||",
+   "translation": "Priceless are His Virtues, Priceless are His Dealings.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 254,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲ ਵਾਪਾਰੀਏ ਅਮੁਲ ਭੰਡਾਰ ॥",
+   "larivaar": "ਅਮੁਲਵਾਪਾਰੀਏਅਮੁਲਭੰਡਾਰ॥",
+   "transliteration": "amul vaapaare'e amul bha(n)ddaar ||",
+   "translation": "Priceless are His Dealers, Priceless are His Treasures.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 255,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲ ਆਵਹਿ ਅਮੁਲ ਲੈ ਜਾਹਿ ॥",
+   "larivaar": "ਅਮੁਲਆਵਹਿਅਮੁਲਲੈਜਾਹਿ॥",
+   "transliteration": "amul aaveh amul lai jaeh ||",
+   "translation": "Priceless are those who come to Him, Priceless are those who buy from Him.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 256,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲ ਭਾਇ ਅਮੁਲਾ ਸਮਾਹਿ ॥",
+   "larivaar": "ਅਮੁਲਭਾਇਅਮੁਲਾਸਮਾਹਿ॥",
+   "transliteration": "amul bhai amulaa samaeh ||",
+   "translation": "Priceless is Love for Him, Priceless is absorption into Him.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 257,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲੁ ਧਰਮੁ ਅਮੁਲੁ ਦੀਬਾਣੁ ॥",
+   "larivaar": "ਅਮੁਲੁਧਰਮੁਅਮੁਲੁਦੀਬਾਣੁ॥",
+   "transliteration": "amul dharam amul dheebaan ||",
+   "translation": "Priceless is the Divine Law of Dharma, Priceless is the Divine Court of Justice.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 258,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲੁ ਤੁਲੁ ਅਮੁਲੁ ਪਰਵਾਣੁ ॥",
+   "larivaar": "ਅਮੁਲੁਤੁਲੁਅਮੁਲੁਪਰਵਾਣੁ॥",
+   "transliteration": "amul tul amul paravaan ||",
+   "translation": "Priceless are the scales, priceless are the weights.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲੁ ਬਖਸੀਸ ਅਮੁਲੁ ਨੀਸਾਣੁ ॥",
+   "larivaar": "ਅਮੁਲੁਬਖਸੀਸਅਮੁਲੁਨੀਸਾਣੁ॥",
+   "transliteration": "amul bakhasees amul neesaan ||",
+   "translation": "Priceless are His Blessings, Priceless is His Banner and Insignia.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲੁ ਕਰਮੁ ਅਮੁਲੁ ਫੁਰਮਾਣੁ ॥",
+   "larivaar": "ਅਮੁਲੁਕਰਮੁਅਮੁਲੁਫੁਰਮਾਣੁ॥",
+   "transliteration": "amul karam amul furamaan ||",
+   "translation": "Priceless is His Mercy, Priceless is His Royal Command.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 261,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਅਮੁਲੋ ਅਮੁਲੁ ਆਖਿਆ ਨ ਜਾਇ ॥",
+   "larivaar": "ਅਮੁਲੋਅਮੁਲੁਆਖਿਆਨਜਾਇ॥",
+   "transliteration": "amulo amul aakhiaa na jai ||",
+   "translation": "Priceless, O Priceless beyond expression!",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 262,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਿ ਆਖਿ ਰਹੇ ਲਿਵ ਲਾਇ ॥",
+   "larivaar": "ਆਖਿਆਖਿਰਹੇਲਿਵਲਾਇ॥",
+   "transliteration": "aakh aakh rahe liv lai ||",
+   "translation": "Speak of Him continually, and remain absorbed in His Love.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 263,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਵੇਦ ਪਾਠ ਪੁਰਾਣ ॥",
+   "larivaar": "ਆਖਹਿਵੇਦਪਾਠਪੁਰਾਣ॥",
+   "transliteration": "aakheh vedh paaTh puraan ||",
+   "translation": "The Vedas and the Puraanas speak.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 264,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਪੜੇ ਕਰਹਿ ਵਖਿਆਣ ॥",
+   "larivaar": "ਆਖਹਿਪੜੇਕਰਹਿਵਖਿਆਣ॥",
+   "transliteration": "aakheh paRe kareh vakhiaan ||",
+   "translation": "The scholars speak and lecture.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 265,
+   "ang": 5,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਬਰਮੇ ਆਖਹਿ ਇੰਦ ॥",
+   "larivaar": "ਆਖਹਿਬਰਮੇਆਖਹਿਇੰਦ॥",
+   "transliteration": "aakheh barame aakheh i(n)dh ||",
+   "translation": "Brahma speaks, Indra speaks.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਗੋਪੀ ਤੈ ਗੋਵਿੰਦ ॥",
+   "larivaar": "ਆਖਹਿਗੋਪੀਤੈਗੋਵਿੰਦ॥",
+   "transliteration": "aakheh gopee tai govi(n)dh ||",
+   "translation": "The Gopis and Krishna speak.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 267,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਈਸਰ ਆਖਹਿ ਸਿਧ ॥",
+   "larivaar": "ਆਖਹਿਈਸਰਆਖਹਿਸਿਧ॥",
+   "transliteration": "aakheh ieesar aakheh sidh ||",
+   "translation": "Shiva speaks, the Siddhas speak.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 268,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਕੇਤੇ ਕੀਤੇ ਬੁਧ ॥",
+   "larivaar": "ਆਖਹਿਕੇਤੇਕੀਤੇਬੁਧ॥",
+   "transliteration": "aakheh kete keete budh ||",
+   "translation": "The many created Buddhas speak.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 269,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਦਾਨਵ ਆਖਹਿ ਦੇਵ ॥",
+   "larivaar": "ਆਖਹਿਦਾਨਵਆਖਹਿਦੇਵ॥",
+   "transliteration": "aakheh dhaanav aakheh dhev ||",
+   "translation": "The demons speak, the demi-gods speak.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 270,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਆਖਹਿ ਸੁਰਿ ਨਰ ਮੁਨਿ ਜਨ ਸੇਵ ॥",
+   "larivaar": "ਆਖਹਿਸੁਰਿਨਰਮੁਨਿਜਨਸੇਵ॥",
+   "transliteration": "aakheh sur nar mun jan sev ||",
+   "translation": "The spiritual warriors, the heavenly beings, the silent sages, the humble and serviceful speak.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 271,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਆਖਹਿ ਆਖਣਿ ਪਾਹਿ ॥",
+   "larivaar": "ਕੇਤੇਆਖਹਿਆਖਣਿਪਾਹਿ॥",
+   "transliteration": "kete aakheh aakhan paeh ||",
+   "translation": "Many speak and try to describe Him.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 272,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਕਹਿ ਕਹਿ ਉਠਿ ਉਠਿ ਜਾਹਿ ॥",
+   "larivaar": "ਕੇਤੇਕਹਿਕਹਿਉਠਿਉਠਿਜਾਹਿ॥",
+   "transliteration": "kete keh keh uTh uTh jaeh ||",
+   "translation": "Many have spoken of Him over and over again, and have then arisen and departed.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਏਤੇ ਕੀਤੇ ਹੋਰਿ ਕਰੇਹਿ ॥",
+   "larivaar": "ਏਤੇਕੀਤੇਹੋਰਿਕਰੇਹਿ॥",
+   "transliteration": "ete keete hor kareh ||",
+   "translation": "If He were to create as many again as there already are,",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 274,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਤਾ ਆਖਿ ਨ ਸਕਹਿ ਕੇਈ ਕੇਇ ॥",
+   "larivaar": "ਤਾਆਖਿਨਸਕਹਿਕੇਈਕੇਇ॥",
+   "transliteration": "taa aakh na sakeh keiee kei ||",
+   "translation": "even then, they could not describe Him.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 275,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਜੇਵਡੁ ਭਾਵੈ ਤੇਵਡੁ ਹੋਇ ॥",
+   "larivaar": "ਜੇਵਡੁਭਾਵੈਤੇਵਡੁਹੋਇ॥",
+   "transliteration": "jevadd bhaavai tevadd hoi ||",
+   "translation": "He is as Great as He wishes to be.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 276,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਜਾਣੈ ਸਾਚਾ ਸੋਇ ॥",
+   "larivaar": "ਨਾਨਕਜਾਣੈਸਾਚਾਸੋਇ॥",
+   "transliteration": "naanak jaanai saachaa soi ||",
+   "translation": "O Nanak, the True Lord knows.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 277,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਆਖੈ ਬੋਲੁਵਿਗਾੜੁ ॥",
+   "larivaar": "ਜੇਕੋਆਖੈਬੋਲੁਵਿਗਾੜੁ॥",
+   "transliteration": "je ko aakhai boluvigaaR ||",
+   "translation": "If anyone presumes to describe God,",
+   "visraam": []
+  },
+  {
+   "id": 278,
+   "ang": 6,
+   "pauri": 29,
+   "header": 0,
+   "gurmukhi": "ਤਾ ਲਿਖੀਐ ਸਿਰਿ ਗਾਵਾਰਾ ਗਾਵਾਰੁ ॥੨੬॥",
+   "larivaar": "ਤਾਲਿਖੀਐਸਿਰਿਗਾਵਾਰਾਗਾਵਾਰੁ॥੨੬॥",
+   "transliteration": "taa likheeaai sir gaavaaraa gaavaar ||26||",
+   "translation": "he shall be known as the greatest fool of fools! ||26||",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 279,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਸੋ ਦਰੁ ਕੇਹਾ ਸੋ ਘਰੁ ਕੇਹਾ ਜਿਤੁ ਬਹਿ ਸਰਬ ਸਮਾਲੇ ॥",
+   "larivaar": "ਸੋਦਰੁਕੇਹਾਸੋਘਰੁਕੇਹਾਜਿਤੁਬਹਿਸਰਬਸਮਾਲੇ॥",
+   "transliteration": "so dhar kehaa so ghar kehaa jit beh sarab samaale ||",
+   "translation": "Where is that Gate, and where is that Dwelling, in which You sit and take care of all?",
+   "visraam": [
+    {
+     "word": 5,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    },
+    {
+     "word": 7,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 280,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਵਾਜੇ ਨਾਦ ਅਨੇਕ ਅਸੰਖਾ ਕੇਤੇ ਵਾਵਣਹਾਰੇ ॥",
+   "larivaar": "ਵਾਜੇਨਾਦਅਨੇਕਅਸੰਖਾਕੇਤੇਵਾਵਣਹਾਰੇ॥",
+   "transliteration": "vaaje naadh anek asa(n)khaa kete vaavanahaare ||",
+   "translation": "The Sound-current of the Naad vibrates there, and countless musicians play on all sorts of instruments there.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 281,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਰਾਗ ਪਰੀ ਸਿਉ ਕਹੀਅਨਿ ਕੇਤੇ ਗਾਵਣਹਾਰੇ ॥",
+   "larivaar": "ਕੇਤੇਰਾਗਪਰੀਸਿਉਕਹੀਅਨਿਕੇਤੇਗਾਵਣਹਾਰੇ॥",
+   "transliteration": "kete raag paree siau kaheean kete gaavanahaare ||",
+   "translation": "So many Ragas, so many musicians singing there.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 282,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਤੁਹਨੋ ਪਉਣੁ ਪਾਣੀ ਬੈਸੰਤਰੁ ਗਾਵੈ ਰਾਜਾ ਧਰਮੁ ਦੁਆਰੇ ॥",
+   "larivaar": "ਗਾਵਹਿਤੁਹਨੋਪਉਣੁਪਾਣੀਬੈਸੰਤਰੁਗਾਵੈਰਾਜਾਧਰਮੁਦੁਆਰੇ॥",
+   "transliteration": "gaaveh tuhano paun paanee baisa(n)tar gaavai raajaa dharam dhuaare ||",
+   "translation": "The praanic wind, water and fire sing; the Righteous Judge of Dharma sings at Your Door.",
+   "visraam": []
+  },
+  {
+   "id": 283,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਚਿਤੁ ਗੁਪਤੁ ਲਿਖਿ ਜਾਣਹਿ ਲਿਖਿ ਲਿਖਿ ਧਰਮੁ ਵੀਚਾਰੇ ॥",
+   "larivaar": "ਗਾਵਹਿਚਿਤੁਗੁਪਤੁਲਿਖਿਜਾਣਹਿਲਿਖਿਲਿਖਿਧਰਮੁਵੀਚਾਰੇ॥",
+   "transliteration": "gaaveh chit gupat likh jaaneh likh likh dharam veechaare ||",
+   "translation": "Chitr and Gupt, the angels of the conscious and the subconscious who record actions, and the Righteous Judge of Dharma who judges this record sing.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 284,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਈਸਰੁ ਬਰਮਾ ਦੇਵੀ ਸੋਹਨਿ ਸਦਾ ਸਵਾਰੇ ॥",
+   "larivaar": "ਗਾਵਹਿਈਸਰੁਬਰਮਾਦੇਵੀਸੋਹਨਿਸਦਾਸਵਾਰੇ॥",
+   "transliteration": "gaaveh ieesar baramaa dhevee sohan sadhaa savaare ||",
+   "translation": "Shiva, Brahma and the Goddess of Beauty, ever adorned, sing.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 285,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਇੰਦ ਇਦਾਸਣਿ ਬੈਠੇ ਦੇਵਤਿਆ ਦਰਿ ਨਾਲੇ ॥",
+   "larivaar": "ਗਾਵਹਿਇੰਦਇਦਾਸਣਿਬੈਠੇਦੇਵਤਿਆਦਰਿਨਾਲੇ॥",
+   "transliteration": "gaaveh i(n)dh idhaasan baiThe dhevatiaa dhar naale ||",
+   "translation": "Indra, seated upon His Throne, sings with the deities at Your Door.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 286,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਸਿਧ ਸਮਾਧੀ ਅੰਦਰਿ ਗਾਵਨਿ ਸਾਧ ਵਿਚਾਰੇ ॥",
+   "larivaar": "ਗਾਵਹਿਸਿਧਸਮਾਧੀਅੰਦਰਿਗਾਵਨਿਸਾਧਵਿਚਾਰੇ॥",
+   "transliteration": "gaaveh sidh samaadhee a(n)dhar gaavan saadh vichaare ||",
+   "translation": "The Siddhas in Samaadhi sing; the Saadhus sing in contemplation.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 287,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਨਿ ਜਤੀ ਸਤੀ ਸੰਤੋਖੀ ਗਾਵਹਿ ਵੀਰ ਕਰਾਰੇ ॥",
+   "larivaar": "ਗਾਵਨਿਜਤੀਸਤੀਸੰਤੋਖੀਗਾਵਹਿਵੀਰਕਰਾਰੇ॥",
+   "transliteration": "gaavan jatee satee sa(n)tokhee gaaveh veer karaare ||",
+   "translation": "The celibates, the fanatics, the peacefully accepting and the fearless warriors sing.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 288,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਨਿ ਪੰਡਿਤ ਪੜਨਿ ਰਖੀਸਰ ਜੁਗੁ ਜੁਗੁ ਵੇਦਾ ਨਾਲੇ ॥",
+   "larivaar": "ਗਾਵਨਿਪੰਡਿਤਪੜਨਿਰਖੀਸਰਜੁਗੁਜੁਗੁਵੇਦਾਨਾਲੇ॥",
+   "transliteration": "gaavan pa(n)ddit paRan rakheesar jug jug vedhaa naale ||",
+   "translation": "The Pandits, the religious scholars who recite the Vedas, with the supreme sages of all the ages, sing.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 289,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਮੋਹਣੀਆ ਮਨੁ ਮੋਹਨਿ ਸੁਰਗਾ ਮਛ ਪਇਆਲੇ ॥",
+   "larivaar": "ਗਾਵਹਿਮੋਹਣੀਆਮਨੁਮੋਹਨਿਸੁਰਗਾਮਛਪਇਆਲੇ॥",
+   "transliteration": "gaaveh mohaneeaa man mohan suragaa machh piaale ||",
+   "translation": "The Mohinis, the enchanting heavenly beauties who entice hearts in this world, in paradise, and in the underworld of the subconscious sing.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 290,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਨਿ ਰਤਨ ਉਪਾਏ ਤੇਰੇ ਅਠਸਠਿ ਤੀਰਥ ਨਾਲੇ ॥",
+   "larivaar": "ਗਾਵਨਿਰਤਨਉਪਾਏਤੇਰੇਅਠਸਠਿਤੀਰਥਨਾਲੇ॥",
+   "transliteration": "gaavan ratan upaae tere aThasaTh teerath naale ||",
+   "translation": "The celestial jewels created by You, and the sixty-eight holy places of pilgrimage sing.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 291,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਜੋਧ ਮਹਾਬਲ ਸੂਰਾ ਗਾਵਹਿ ਖਾਣੀ ਚਾਰੇ ॥",
+   "larivaar": "ਗਾਵਹਿਜੋਧਮਹਾਬਲਸੂਰਾਗਾਵਹਿਖਾਣੀਚਾਰੇ॥",
+   "transliteration": "gaaveh jodh mahaabal sooraa gaaveh khaanee chaare ||",
+   "translation": "The brave and mighty warriors sing; the spiritual heroes and the four sources of creation sing.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 292,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਗਾਵਹਿ ਖੰਡ ਮੰਡਲ ਵਰਭੰਡਾ ਕਰਿ ਕਰਿ ਰਖੇ ਧਾਰੇ ॥",
+   "larivaar": "ਗਾਵਹਿਖੰਡਮੰਡਲਵਰਭੰਡਾਕਰਿਕਰਿਰਖੇਧਾਰੇ॥",
+   "transliteration": "gaaveh kha(n)dd ma(n)ddal varabha(n)ddaa kar kar rakhe dhaare ||",
+   "translation": "The planets, solar systems and galaxies, created and arranged by Your Hand, sing.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 293,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਸੇਈ ਤੁਧੁਨੋ ਗਾਵਹਿ ਜੋ ਤੁਧੁ ਭਾਵਨਿ ਰਤੇ ਤੇਰੇ ਭਗਤ ਰਸਾਲੇ ॥",
+   "larivaar": "ਸੇਈਤੁਧੁਨੋਗਾਵਹਿਜੋਤੁਧੁਭਾਵਨਿਰਤੇਤੇਰੇਭਗਤਰਸਾਲੇ॥",
+   "transliteration": "seiee tudhuno gaaveh jo tudh bhaavan rate tere bhagat rasaale ||",
+   "translation": "They alone sing, who are pleasing to Your Will. Your devotees are imbued with the Nectar of Your Essence.",
+   "visraam": [
+    {
+     "word": 5,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 294,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਹੋਰਿ ਕੇਤੇ ਗਾਵਨਿ ਸੇ ਮੈ ਚਿਤਿ ਨ ਆਵਨਿ ਨਾਨਕੁ ਕਿਆ ਵੀਚਾਰੇ ॥",
+   "larivaar": "ਹੋਰਿਕੇਤੇਗਾਵਨਿਸੇਮੈਚਿਤਿਨਆਵਨਿਨਾਨਕੁਕਿਆਵੀਚਾਰੇ॥",
+   "transliteration": "hor kete gaavan se mai chit na aavan naanak kiaa veechaare ||",
+   "translation": "So many others sing, they do not come to mind. O Nanak, how can I consider them all?",
+   "visraam": [
+    {
+     "word": 7,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 295,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਸੋਈ ਸੋਈ ਸਦਾ ਸਚੁ ਸਾਹਿਬੁ ਸਾਚਾ ਸਾਚੀ ਨਾਈ ॥",
+   "larivaar": "ਸੋਈਸੋਈਸਦਾਸਚੁਸਾਹਿਬੁਸਾਚਾਸਾਚੀਨਾਈ॥",
+   "transliteration": "soiee soiee sadhaa sach saahib saachaa saachee naiee ||",
+   "translation": "That True Lord is True, Forever True, and True is His Name.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 296,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਹੈ ਭੀ ਹੋਸੀ ਜਾਇ ਨ ਜਾਸੀ ਰਚਨਾ ਜਿਨਿ ਰਚਾਈ ॥",
+   "larivaar": "ਹੈਭੀਹੋਸੀਜਾਇਨਜਾਸੀਰਚਨਾਜਿਨਿਰਚਾਈ॥",
+   "transliteration": "hai bhee hosee jai na jaasee rachanaa jin rachaiee ||",
+   "translation": "He is, and shall always be. He shall not depart, even when this Universe which He has created departs.",
+   "visraam": [
+    {
+     "word": 5,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 297,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਰੰਗੀ ਰੰਗੀ ਭਾਤੀ ਕਰਿ ਕਰਿ ਜਿਨਸੀ ਮਾਇਆ ਜਿਨਿ ਉਪਾਈ ॥",
+   "larivaar": "ਰੰਗੀਰੰਗੀਭਾਤੀਕਰਿਕਰਿਜਿਨਸੀਮਾਇਆਜਿਨਿਉਪਾਈ॥",
+   "transliteration": "ra(n)gee ra(n)gee bhaatee kar kar jinasee maiaa jin upaiee ||",
+   "translation": "He created the world, with its various colors, species of beings, and the variety of Maya.",
+   "visraam": [
+    {
+     "word": 5,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 298,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਕਰਿ ਕਰਿ ਵੇਖੈ ਕੀਤਾ ਆਪਣਾ ਜਿਵ ਤਿਸ ਦੀ ਵਡਿਆਈ ॥",
+   "larivaar": "ਕਰਿਕਰਿਵੇਖੈਕੀਤਾਆਪਣਾਜਿਵਤਿਸਦੀਵਡਿਆਈ॥",
+   "transliteration": "kar kar vekhai keetaa aapanaa jiv tis dhee vaddiaaiee ||",
+   "translation": "Having created the creation, He watches over it Himself, by His Greatness.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 299,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਜੋ ਤਿਸੁ ਭਾਵੈ ਸੋਈ ਕਰਸੀ ਹੁਕਮੁ ਨ ਕਰਣਾ ਜਾਈ ॥",
+   "larivaar": "ਜੋਤਿਸੁਭਾਵੈਸੋਈਕਰਸੀਹੁਕਮੁਨਕਰਣਾਜਾਈ॥",
+   "transliteration": "jo tis bhaavai soiee karasee hukam na karanaa jaiee ||",
+   "translation": "He does whatever He pleases. No order can be issued to Him.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 300,
+   "ang": 6,
+   "pauri": 30,
+   "header": 0,
+   "gurmukhi": "ਸੋ ਪਾਤਿਸਾਹੁ ਸਾਹਾ ਪਾਤਿਸਾਹਿਬੁ ਨਾਨਕ ਰਹਣੁ ਰਜਾਈ ॥੨੭॥",
+   "larivaar": "ਸੋਪਾਤਿਸਾਹੁਸਾਹਾਪਾਤਿਸਾਹਿਬੁਨਾਨਕਰਹਣੁਰਜਾਈ॥੨੭॥",
+   "transliteration": "so paatisaahu saahaa paatisaahib naanak rahan rajaiee ||27||",
+   "translation": "He is the King, the King of kings, the Supreme Lord and Master of kings. Nanak remains subject to His Will. ||27||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 301,
+   "ang": 6,
+   "pauri": 31,
+   "header": 0,
+   "gurmukhi": "ਮੁੰਦਾ ਸੰਤੋਖੁ ਸਰਮੁ ਪਤੁ ਝੋਲੀ ਧਿਆਨ ਕੀ ਕਰਹਿ ਬਿਭੂਤਿ ॥",
+   "larivaar": "ਮੁੰਦਾਸੰਤੋਖੁਸਰਮੁਪਤੁਝੋਲੀਧਿਆਨਕੀਕਰਹਿਬਿਭੂਤਿ॥",
+   "transliteration": "mu(n)dhaa sa(n)tokh saram pat jholee dhiaan kee kareh bibhoot ||",
+   "translation": "Make contentment your ear-rings, humility your begging bowl, and meditation the ashes you apply to your body.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 302,
+   "ang": 6,
+   "pauri": 31,
+   "header": 0,
+   "gurmukhi": "ਖਿੰਥਾ ਕਾਲੁ ਕੁਆਰੀ ਕਾਇਆ ਜੁਗਤਿ ਡੰਡਾ ਪਰਤੀਤਿ ॥",
+   "larivaar": "ਖਿੰਥਾਕਾਲੁਕੁਆਰੀਕਾਇਆਜੁਗਤਿਡੰਡਾਪਰਤੀਤਿ॥",
+   "transliteration": "khi(n)thaa kaal kuaaree kaiaa jugat dda(n)ddaa parateet ||",
+   "translation": "Let the remembrance of death be the patched coat you wear, let the purity of virginity be your way in the world, and let faith in the Lord be your walking stick.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 303,
+   "ang": 6,
+   "pauri": 31,
+   "header": 0,
+   "gurmukhi": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ ॥",
+   "larivaar": "ਆਈਪੰਥੀਸਗਲਜਮਾਤੀਮਨਿਜੀਤੈਜਗੁਜੀਤੁ॥",
+   "transliteration": "aaiee pa(n)thee sagal jamaatee man jeetai jag jeet ||",
+   "translation": "See the brotherhood of all mankind as the highest order of Yogis; conquer your own mind, and conquer the world.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 304,
+   "ang": 6,
+   "pauri": 31,
+   "header": 0,
+   "gurmukhi": "ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥",
+   "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
+   "transliteration": "aadhes tisai aadhes ||",
+   "translation": "I bow to Him, I humbly bow.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 305,
+   "ang": 6,
+   "pauri": 31,
+   "header": 0,
+   "gurmukhi": "ਆਦਿ ਅਨੀਲੁ ਅਨਾਦਿ ਅਨਾਹਤਿ ਜੁਗੁ ਜੁਗੁ ਏਕੋ ਵੇਸੁ ॥੨੮॥",
+   "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੨੮॥",
+   "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||28||",
+   "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||28||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 306,
+   "ang": 6,
+   "pauri": 32,
+   "header": 0,
+   "gurmukhi": "ਭੁਗਤਿ ਗਿਆਨੁ ਦਇਆ ਭੰਡਾਰਣਿ ਘਟਿ ਘਟਿ ਵਾਜਹਿ ਨਾਦ ॥",
+   "larivaar": "ਭੁਗਤਿਗਿਆਨੁਦਇਆਭੰਡਾਰਣਿਘਟਿਘਟਿਵਾਜਹਿਨਾਦ॥",
+   "transliteration": "bhugat giaan dhiaa bha(n)ddaaran ghaT ghaT vaajeh naadh ||",
+   "translation": "Let spiritual wisdom be your food, and compassion your attendant. The Sound-current of the Naad vibrates in each and every heart.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 307,
+   "ang": 6,
+   "pauri": 32,
+   "header": 0,
+   "gurmukhi": "ਆਪਿ ਨਾਥੁ ਨਾਥੀ ਸਭ ਜਾ ਕੀ ਰਿਧਿ ਸਿਧਿ ਅਵਰਾ ਸਾਦ ॥",
+   "larivaar": "ਆਪਿਨਾਥੁਨਾਥੀਸਭਜਾਕੀਰਿਧਿਸਿਧਿਅਵਰਾਸਾਦ॥",
+   "transliteration": "aap naath naathee sabh jaa kee ridh sidh avaraa saadh ||",
+   "translation": "He Himself is the Supreme Master of all; wealth and miraculous spiritual powers, and all other external tastes and pleasures, are all like beads on a string.",
+   "visraam": [
+    {
+     "word": 5,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 308,
+   "ang": 6,
+   "pauri": 32,
+   "header": 0,
+   "gurmukhi": "ਸੰਜੋਗੁ ਵਿਜੋਗੁ ਦੁਇ ਕਾਰ ਚਲਾਵਹਿ ਲੇਖੇ ਆਵਹਿ ਭਾਗ ॥",
+   "larivaar": "ਸੰਜੋਗੁਵਿਜੋਗੁਦੁਇਕਾਰਚਲਾਵਹਿਲੇਖੇਆਵਹਿਭਾਗ॥",
+   "transliteration": "sa(n)jog vijog dhui kaar chalaaveh lekhe aaveh bhaag ||",
+   "translation": "Union with Him, and separation from Him, come by His Will. We come to receive what is written in our destiny.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 309,
+   "ang": 7,
+   "pauri": 32,
+   "header": 0,
+   "gurmukhi": "ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥",
+   "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
+   "transliteration": "aadhes tisai aadhes ||",
+   "translation": "I bow to Him, I humbly bow.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 310,
+   "ang": 7,
+   "pauri": 32,
+   "header": 0,
+   "gurmukhi": "ਆਦਿ ਅਨੀਲੁ ਅਨਾਦਿ ਅਨਾਹਤਿ ਜੁਗੁ ਜੁਗੁ ਏਕੋ ਵੇਸੁ ॥੨੯॥",
+   "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੨੯॥",
+   "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||29||",
+   "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||29||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 311,
+   "ang": 7,
+   "pauri": 33,
+   "header": 0,
+   "gurmukhi": "ਏਕਾ ਮਾਈ ਜੁਗਤਿ ਵਿਆਈ ਤਿਨਿ ਚੇਲੇ ਪਰਵਾਣੁ ॥",
+   "larivaar": "ਏਕਾਮਾਈਜੁਗਤਿਵਿਆਈਤਿਨਿਚੇਲੇਪਰਵਾਣੁ॥",
+   "transliteration": "ekaa maiee jugat viaaiee tin chele paravaan ||",
+   "translation": "The One Divine Mother conceived and gave birth to the three deities.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 312,
+   "ang": 7,
+   "pauri": 33,
+   "header": 0,
+   "gurmukhi": "ਇਕੁ ਸੰਸਾਰੀ ਇਕੁ ਭੰਡਾਰੀ ਇਕੁ ਲਾਏ ਦੀਬਾਣੁ ॥",
+   "larivaar": "ਇਕੁਸੰਸਾਰੀਇਕੁਭੰਡਾਰੀਇਕੁਲਾਏਦੀਬਾਣੁ॥",
+   "transliteration": "eik sa(n)saaree ik bha(n)ddaaree ik laae dheebaan ||",
+   "translation": "One, the Creator of the World; One, the Sustainer; and One, the Destroyer.",
+   "visraam": []
+  },
+  {
+   "id": 313,
+   "ang": 7,
+   "pauri": 33,
+   "header": 0,
+   "gurmukhi": "ਜਿਵ ਤਿਸੁ ਭਾਵੈ ਤਿਵੈ ਚਲਾਵੈ ਜਿਵ ਹੋਵੈ ਫੁਰਮਾਣੁ ॥",
+   "larivaar": "ਜਿਵਤਿਸੁਭਾਵੈਤਿਵੈਚਲਾਵੈਜਿਵਹੋਵੈਫੁਰਮਾਣੁ॥",
+   "transliteration": "jiv tis bhaavai tivai chalaavai jiv hovai furamaan ||",
+   "translation": "He makes things happen according to the Pleasure of His Will. Such is His Celestial Order.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 314,
+   "ang": 7,
+   "pauri": 33,
+   "header": 0,
+   "gurmukhi": "ਓਹੁ ਵੇਖੈ ਓਨਾ ਨਦਰਿ ਨ ਆਵੈ ਬਹੁਤਾ ਏਹੁ ਵਿਡਾਣੁ ॥",
+   "larivaar": "ਓਹੁਵੇਖੈਓਨਾਨਦਰਿਨਆਵੈਬਹੁਤਾਏਹੁਵਿਡਾਣੁ॥",
+   "transliteration": "oh vekhai onaa nadhar na aavai bahutaa eh viddaan ||",
+   "translation": "He watches over all, but none see Him. How wonderful this is!",
+   "visraam": [
+    {
+     "word": 5,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 315,
+   "ang": 7,
+   "pauri": 33,
+   "header": 0,
+   "gurmukhi": "ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥",
+   "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
+   "transliteration": "aadhes tisai aadhes ||",
+   "translation": "I bow to Him, I humbly bow.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 316,
+   "ang": 7,
+   "pauri": 33,
+   "header": 0,
+   "gurmukhi": "ਆਦਿ ਅਨੀਲੁ ਅਨਾਦਿ ਅਨਾਹਤਿ ਜੁਗੁ ਜੁਗੁ ਏਕੋ ਵੇਸੁ ॥੩੦॥",
+   "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੩੦॥",
+   "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||30||",
+   "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||30||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 317,
+   "ang": 7,
+   "pauri": 34,
+   "header": 0,
+   "gurmukhi": "ਆਸਣੁ ਲੋਇ ਲੋਇ ਭੰਡਾਰ ॥",
+   "larivaar": "ਆਸਣੁਲੋਇਲੋਇਭੰਡਾਰ॥",
+   "transliteration": "aasan loi loi bha(n)ddaar ||",
+   "translation": "On world after world are His Seats of Authority and His Storehouses.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 318,
+   "ang": 7,
+   "pauri": 34,
+   "header": 0,
+   "gurmukhi": "ਜੋ ਕਿਛੁ ਪਾਇਆ ਸੁ ਏਕਾ ਵਾਰ ॥",
+   "larivaar": "ਜੋਕਿਛੁਪਾਇਆਸੁਏਕਾਵਾਰ॥",
+   "transliteration": "jo kichh paiaa su ekaa vaar ||",
+   "translation": "Whatever was put into them, was put there once and for all.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 319,
+   "ang": 7,
+   "pauri": 34,
+   "header": 0,
+   "gurmukhi": "ਕਰਿ ਕਰਿ ਵੇਖੈ ਸਿਰਜਣਹਾਰੁ ॥",
+   "larivaar": "ਕਰਿਕਰਿਵੇਖੈਸਿਰਜਣਹਾਰੁ॥",
+   "transliteration": "kar kar vekhai sirajanahaar ||",
+   "translation": "Having created the creation, the Creator Lord watches over it.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 320,
+   "ang": 7,
+   "pauri": 34,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਸਚੇ ਕੀ ਸਾਚੀ ਕਾਰ ॥",
+   "larivaar": "ਨਾਨਕਸਚੇਕੀਸਾਚੀਕਾਰ॥",
+   "transliteration": "naanak sache kee saachee kaar ||",
+   "translation": "O Nanak, True is the Creation of the True Lord.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 321,
+   "ang": 7,
+   "pauri": 34,
+   "header": 0,
+   "gurmukhi": "ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥",
+   "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
+   "transliteration": "aadhes tisai aadhes ||",
+   "translation": "I bow to Him, I humbly bow.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 322,
+   "ang": 7,
+   "pauri": 34,
+   "header": 0,
+   "gurmukhi": "ਆਦਿ ਅਨੀਲੁ ਅਨਾਦਿ ਅਨਾਹਤਿ ਜੁਗੁ ਜੁਗੁ ਏਕੋ ਵੇਸੁ ॥੩੧॥",
+   "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੩੧॥",
+   "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||31||",
+   "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||31||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 323,
+   "ang": 7,
+   "pauri": 35,
+   "header": 0,
+   "gurmukhi": "ਇਕ ਦੂ ਜੀਭੌ ਲਖ ਹੋਹਿ ਲਖ ਹੋਵਹਿ ਲਖ ਵੀਸ ॥",
+   "larivaar": "ਇਕਦੂਜੀਭੌਲਖਹੋਹਿਲਖਹੋਵਹਿਲਖਵੀਸ॥",
+   "transliteration": "eik dhoo jeebhau lakh hoh lakh hoveh lakh vees ||",
+   "translation": "If I had 100,000 tongues, and these were then multiplied twenty times more, with each tongue,",
+   "visraam": []
+  },
+  {
+   "id": 324,
+   "ang": 7,
+   "pauri": 35,
+   "header": 0,
+   "gurmukhi": "ਲਖੁ ਲਖੁ ਗੇੜਾ ਆਖੀਅਹਿ ਏਕੁ ਨਾਮੁ ਜਗਦੀਸ ॥",
+   "larivaar": "ਲਖੁਲਖੁਗੇੜਾਆਖੀਅਹਿਏਕੁਨਾਮੁਜਗਦੀਸ॥",
+   "transliteration": "lakh lakh geRaa aakhe'eeh ek naam jagadhees ||",
+   "translation": "I would repeat, hundreds of thousands of times, the Name of the One, the Lord of the Universe.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 325,
+   "ang": 7,
+   "pauri": 35,
+   "header": 0,
+   "gurmukhi": "ਏਤੁ ਰਾਹਿ ਪਤਿ ਪਵੜੀਆ ਚੜੀਐ ਹੋਇ ਇਕੀਸ ॥",
+   "larivaar": "ਏਤੁਰਾਹਿਪਤਿਪਵੜੀਆਚੜੀਐਹੋਇਇਕੀਸ॥",
+   "transliteration": "et raeh pat pavaReeaa chaReeaai hoi ikees ||",
+   "translation": "Along this path to our Husband Lord, we climb the steps of the ladder, and come to merge with Him.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 326,
+   "ang": 7,
+   "pauri": 35,
+   "header": 0,
+   "gurmukhi": "ਸੁਣਿ ਗਲਾ ਆਕਾਸ ਕੀ ਕੀਟਾ ਆਈ ਰੀਸ ॥",
+   "larivaar": "ਸੁਣਿਗਲਾਆਕਾਸਕੀਕੀਟਾਆਈਰੀਸ॥",
+   "transliteration": "sun galaa aakaas kee keeTaa aaiee rees ||",
+   "translation": "Hearing of the etheric realms, even worms long to come back home.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 327,
+   "ang": 7,
+   "pauri": 35,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਨਦਰੀ ਪਾਈਐ ਕੂੜੀ ਕੂੜੈ ਠੀਸ ॥੩੨॥",
+   "larivaar": "ਨਾਨਕਨਦਰੀਪਾਈਐਕੂੜੀਕੂੜੈਠੀਸ॥੩੨॥",
+   "transliteration": "naanak nadharee paieeaai kooRee kooRai Thees ||32||",
+   "translation": "O Nanak, by His Grace He is obtained. False are the boastings of the false. ||32||",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 3,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 328,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਆਖਣਿ ਜੋਰੁ ਚੁਪੈ ਨਹ ਜੋਰੁ ॥",
+   "larivaar": "ਆਖਣਿਜੋਰੁਚੁਪੈਨਹਜੋਰੁ॥",
+   "transliteration": "aakhan jor chupai neh jor ||",
+   "translation": "No power to speak, no power to keep silent.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 329,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਜੋਰੁ ਨ ਮੰਗਣਿ ਦੇਣਿ ਨ ਜੋਰੁ ॥",
+   "larivaar": "ਜੋਰੁਨਮੰਗਣਿਦੇਣਿਨਜੋਰੁ॥",
+   "transliteration": "jor na ma(n)gan dhen na jor ||",
+   "translation": "No power to beg, no power to give.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 330,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਜੋਰੁ ਨ ਜੀਵਣਿ ਮਰਣਿ ਨਹ ਜੋਰੁ ॥",
+   "larivaar": "ਜੋਰੁਨਜੀਵਣਿਮਰਣਿਨਹਜੋਰੁ॥",
+   "transliteration": "jor na jeevan maran neh jor ||",
+   "translation": "No power to live, no power to die.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 331,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਜੋਰੁ ਨ ਰਾਜਿ ਮਾਲਿ ਮਨਿ ਸੋਰੁ ॥",
+   "larivaar": "ਜੋਰੁਨਰਾਜਿਮਾਲਿਮਨਿਸੋਰੁ॥",
+   "transliteration": "jor na raaj maal man sor ||",
+   "translation": "No power to rule, with wealth and occult mental powers.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 332,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਜੋਰੁ ਨ ਸੁਰਤੀ ਗਿਆਨਿ ਵੀਚਾਰਿ ॥",
+   "larivaar": "ਜੋਰੁਨਸੁਰਤੀਗਿਆਨਿਵੀਚਾਰਿ॥",
+   "transliteration": "jor na suratee giaan veechaar ||",
+   "translation": "No power to gain intuitive understanding, spiritual wisdom and meditation.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 333,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ ॥",
+   "larivaar": "ਜੋਰੁਨਜੁਗਤੀਛੁਟੈਸੰਸਾਰੁ॥",
+   "transliteration": "jor na jugatee chhuTai sa(n)saar ||",
+   "translation": "No power to find the way to escape from the world.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 334,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ ॥",
+   "larivaar": "ਜਿਸੁਹਥਿਜੋਰੁਕਰਿਵੇਖੈਸੋਇ॥",
+   "transliteration": "jis hath jor kar vekhai soi ||",
+   "translation": "He alone has the Power in His Hands. He watches over all.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 335,
+   "ang": 7,
+   "pauri": 36,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ ॥੩੩॥",
+   "larivaar": "ਨਾਨਕਉਤਮੁਨੀਚੁਨਕੋਇ॥੩੩॥",
+   "transliteration": "naanak utam neech na koi ||33||",
+   "translation": "O Nanak, no one is high or low. ||33||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 336,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਰਾਤੀ ਰੁਤੀ ਥਿਤੀ ਵਾਰ ॥",
+   "larivaar": "ਰਾਤੀਰੁਤੀਥਿਤੀਵਾਰ॥",
+   "transliteration": "raatee rutee thitee vaar ||",
+   "translation": "Nights, days, weeks and seasons;",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 337,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਪਵਣ ਪਾਣੀ ਅਗਨੀ ਪਾਤਾਲ ॥",
+   "larivaar": "ਪਵਣਪਾਣੀਅਗਨੀਪਾਤਾਲ॥",
+   "transliteration": "pavan paanee aganee paataal ||",
+   "translation": "wind, water, fire and the nether regions",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 338,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਤਿਸੁ ਵਿਚਿ ਧਰਤੀ ਥਾਪਿ ਰਖੀ ਧਰਮ ਸਾਲ ॥",
+   "larivaar": "ਤਿਸੁਵਿਚਿਧਰਤੀਥਾਪਿਰਖੀਧਰਮਸਾਲ॥",
+   "transliteration": "tis vich dharatee thaap rakhee dharam saal ||",
+   "translation": "in the midst of these, He established the earth as a home for Dharma.",
+   "visraam": []
+  },
+  {
+   "id": 339,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਤਿਸੁ ਵਿਚਿ ਜੀਅ ਜੁਗਤਿ ਕੇ ਰੰਗ ॥",
+   "larivaar": "ਤਿਸੁਵਿਚਿਜੀਅਜੁਗਤਿਕੇਰੰਗ॥",
+   "transliteration": "tis vich jeea jugat ke ra(n)g ||",
+   "translation": "Upon it, He placed the various species of beings.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 340,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਤਿਨ ਕੇ ਨਾਮ ਅਨੇਕ ਅਨੰਤ ॥",
+   "larivaar": "ਤਿਨਕੇਨਾਮਅਨੇਕਅਨੰਤ॥",
+   "transliteration": "tin ke naam anek ana(n)t ||",
+   "translation": "Their names are uncounted and endless.",
+   "visraam": []
+  },
+  {
+   "id": 341,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਕਰਮੀਕਰਮੀਹੋਇਵੀਚਾਰੁ॥",
+   "transliteration": "karamee karamee hoi veechaar ||",
+   "translation": "By their deeds and their actions, they shall be judged.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 342,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਸਚਾ ਆਪਿ ਸਚਾ ਦਰਬਾਰੁ ॥",
+   "larivaar": "ਸਚਾਆਪਿਸਚਾਦਰਬਾਰੁ॥",
+   "transliteration": "sachaa aap sachaa dharabaar ||",
+   "translation": "God Himself is True, and True is His Court.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 343,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ ॥",
+   "larivaar": "ਤਿਥੈਸੋਹਨਿਪੰਚਪਰਵਾਣੁ॥",
+   "transliteration": "tithai sohan pa(n)ch paravaan ||",
+   "translation": "There, in perfect grace and ease, sit the self-elect, the self-realized Saints.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 344,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ ॥",
+   "larivaar": "ਨਦਰੀਕਰਮਿਪਵੈਨੀਸਾਣੁ॥",
+   "transliteration": "nadharee karam pavai neesaan ||",
+   "translation": "They receive the Mark of Grace from the Merciful Lord.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 345,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਕਚ ਪਕਾਈ ਓਥੈ ਪਾਇ ॥",
+   "larivaar": "ਕਚਪਕਾਈਓਥੈਪਾਇ॥",
+   "transliteration": "kach pakaiee othai pai ||",
+   "translation": "The ripe and the unripe, the good and the bad, shall there be judged.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 346,
+   "ang": 7,
+   "pauri": 37,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਗਇਆ ਜਾਪੈ ਜਾਇ ॥੩੪॥",
+   "larivaar": "ਨਾਨਕਗਇਆਜਾਪੈਜਾਇ॥੩੪॥",
+   "transliteration": "naanak giaa jaapai jai ||34||",
+   "translation": "O Nanak, when you go home, you will see this. ||34||",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 347,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਧਰਮ ਖੰਡ ਕਾ ਏਹੋ ਧਰਮੁ ॥",
+   "larivaar": "ਧਰਮਖੰਡਕਾਏਹੋਧਰਮੁ॥",
+   "transliteration": "dharam kha(n)dd kaa eho dharam ||",
+   "translation": "This is righteous living in the realm of Dharma.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 348,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਗਿਆਨ ਖੰਡ ਕਾ ਆਖਹੁ ਕਰਮੁ ॥",
+   "larivaar": "ਗਿਆਨਖੰਡਕਾਆਖਹੁਕਰਮੁ॥",
+   "transliteration": "giaan kha(n)dd kaa aakhahu karam ||",
+   "translation": "And now we speak of the realm of spiritual wisdom.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 349,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਪਵਣ ਪਾਣੀ ਵੈਸੰਤਰ ਕੇਤੇ ਕਾਨ ਮਹੇਸ ॥",
+   "larivaar": "ਕੇਤੇਪਵਣਪਾਣੀਵੈਸੰਤਰਕੇਤੇਕਾਨਮਹੇਸ॥",
+   "transliteration": "kete pavan paanee vaisa(n)tar kete kaan mahes ||",
+   "translation": "So many winds, waters and fires; so many Krishnas and Shivas.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 350,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਬਰਮੇ ਘਾੜਤਿ ਘੜੀਅਹਿ ਰੂਪ ਰੰਗ ਕੇ ਵੇਸ ॥",
+   "larivaar": "ਕੇਤੇਬਰਮੇਘਾੜਤਿਘੜੀਅਹਿਰੂਪਰੰਗਕੇਵੇਸ॥",
+   "transliteration": "kete barame ghaaRat ghaRe'eh roop ra(n)g ke ves ||",
+   "translation": "So many Brahmas, fashioning forms of great beauty, adorned and dressed in many colors.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 351,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੀਆ ਕਰਮ ਭੂਮੀ ਮੇਰ ਕੇਤੇ ਕੇਤੇ ਧੂ ਉਪਦੇਸ ॥",
+   "larivaar": "ਕੇਤੀਆਕਰਮਭੂਮੀਮੇਰਕੇਤੇਕੇਤੇਧੂਉਪਦੇਸ॥",
+   "transliteration": "keteeaa karam bhoomee mer kete kete dhoo upadhes ||",
+   "translation": "So many worlds and lands for working out karma. So very many lessons to be learned!",
+   "visraam": []
+  },
+  {
+   "id": 352,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਇੰਦ ਚੰਦ ਸੂਰ ਕੇਤੇ ਕੇਤੇ ਮੰਡਲ ਦੇਸ ॥",
+   "larivaar": "ਕੇਤੇਇੰਦਚੰਦਸੂਰਕੇਤੇਕੇਤੇਮੰਡਲਦੇਸ॥",
+   "transliteration": "kete i(n)dh cha(n)dh soor kete kete ma(n)ddal dhes ||",
+   "translation": "So many Indras, so many moons and suns, so many worlds and lands.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 353,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਸਿਧ ਬੁਧ ਨਾਥ ਕੇਤੇ ਕੇਤੇ ਦੇਵੀ ਵੇਸ ॥",
+   "larivaar": "ਕੇਤੇਸਿਧਬੁਧਨਾਥਕੇਤੇਕੇਤੇਦੇਵੀਵੇਸ॥",
+   "transliteration": "kete sidh budh naath kete kete dhevee ves ||",
+   "translation": "So many Siddhas and Buddhas, so many Yogic masters. So many goddesses of various kinds.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 354,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੇ ਦੇਵ ਦਾਨਵ ਮੁਨਿ ਕੇਤੇ ਕੇਤੇ ਰਤਨ ਸਮੁੰਦ ॥",
+   "larivaar": "ਕੇਤੇਦੇਵਦਾਨਵਮੁਨਿਕੇਤੇਕੇਤੇਰਤਨਸਮੁੰਦ॥",
+   "transliteration": "kete dhev dhaanav mun kete kete ratan samu(n)dh ||",
+   "translation": "So many demi-gods and demons, so many silent sages. So many oceans of jewels.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 355,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੀਆ ਖਾਣੀ ਕੇਤੀਆ ਬਾਣੀ ਕੇਤੇ ਪਾਤ ਨਰਿੰਦ ॥",
+   "larivaar": "ਕੇਤੀਆਖਾਣੀਕੇਤੀਆਬਾਣੀਕੇਤੇਪਾਤਨਰਿੰਦ॥",
+   "transliteration": "keteeaa khaanee keteeaa baanee kete paat nari(n)dh ||",
+   "translation": "So many ways of life, so many languages. So many dynasties of rulers.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 356,
+   "ang": 7,
+   "pauri": 38,
+   "header": 0,
+   "gurmukhi": "ਕੇਤੀਆ ਸੁਰਤੀ ਸੇਵਕ ਕੇਤੇ ਨਾਨਕ ਅੰਤੁ ਨ ਅੰਤੁ ॥੩੫॥",
+   "larivaar": "ਕੇਤੀਆਸੁਰਤੀਸੇਵਕਕੇਤੇਨਾਨਕਅੰਤੁਨਅੰਤੁ॥੩੫॥",
+   "transliteration": "keteeaa suratee sevak kete naanak a(n)t na a(n)t ||35||",
+   "translation": "So many intuitive people, so many selfless servants. O Nanak, His limit has no limit! ||35||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    },
+    {
+     "word": 4,
+     "type": "y"
+    },
+    {
+     "word": 6,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 357,
+   "ang": 7,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਗਿਆਨ ਖੰਡ ਮਹਿ ਗਿਆਨੁ ਪਰਚੰਡੁ ॥",
+   "larivaar": "ਗਿਆਨਖੰਡਮਹਿਗਿਆਨੁਪਰਚੰਡੁ॥",
+   "transliteration": "giaan kha(n)dd meh giaan paracha(n)dd ||",
+   "translation": "In the realm of wisdom, spiritual wisdom reigns supreme.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 358,
+   "ang": 7,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਨਾਦ ਬਿਨੋਦ ਕੋਡ ਅਨੰਦੁ ॥",
+   "larivaar": "ਤਿਥੈਨਾਦਬਿਨੋਦਕੋਡਅਨੰਦੁ॥",
+   "transliteration": "tithai naadh binodh kodd ana(n)dh ||",
+   "translation": "The Sound-current of the Naad vibrates there, amidst the sounds and the sights of bliss.",
+   "visraam": []
+  },
+  {
+   "id": 359,
+   "ang": 8,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਸਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਰੂਪੁ ॥",
+   "larivaar": "ਸਰਮਖੰਡਕੀਬਾਣੀਰੂਪੁ॥",
+   "transliteration": "saram kha(n)dd kee baanee roop ||",
+   "translation": "In the realm of humility, the Word is Beauty.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 360,
+   "ang": 8,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਘਾੜਤਿ ਘੜੀਐ ਬਹੁਤੁ ਅਨੂਪੁ ॥",
+   "larivaar": "ਤਿਥੈਘਾੜਤਿਘੜੀਐਬਹੁਤੁਅਨੂਪੁ॥",
+   "transliteration": "tithai ghaaRat ghaReeaai bahut anoop ||",
+   "translation": "Forms of incomparable beauty are fashioned there.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 361,
+   "ang": 8,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਤਾ ਕੀਆ ਗਲਾ ਕਥੀਆ ਨਾ ਜਾਹਿ ॥",
+   "larivaar": "ਤਾਕੀਆਗਲਾਕਥੀਆਨਾਜਾਹਿ॥",
+   "transliteration": "taa keeaa galaa katheeaa naa jaeh ||",
+   "translation": "These things cannot be described.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 362,
+   "ang": 8,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਕਹੈ ਪਿਛੈ ਪਛੁਤਾਇ ॥",
+   "larivaar": "ਜੇਕੋਕਹੈਪਿਛੈਪਛੁਤਾਇ॥",
+   "transliteration": "je ko kahai pichhai pachhutai ||",
+   "translation": "One who tries to speak of these shall regret the attempt.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 363,
+   "ang": 8,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਘੜੀਐ ਸੁਰਤਿ ਮਤਿ ਮਨਿ ਬੁਧਿ ॥",
+   "larivaar": "ਤਿਥੈਘੜੀਐਸੁਰਤਿਮਤਿਮਨਿਬੁਧਿ॥",
+   "transliteration": "tithai ghaReeaai surat mat man budh ||",
+   "translation": "The intuitive consciousness, intellect and understanding of the mind are shaped there.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 364,
+   "ang": 8,
+   "pauri": 39,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਘੜੀਐ ਸੁਰਾ ਸਿਧਾ ਕੀ ਸੁਧਿ ॥੩੬॥",
+   "larivaar": "ਤਿਥੈਘੜੀਐਸੁਰਾਸਿਧਾਕੀਸੁਧਿ॥੩੬॥",
+   "transliteration": "tithai ghaReeaai suraa sidhaa kee sudh ||36||",
+   "translation": "The consciousness of the spiritual warriors and the Siddhas, the beings of spiritual perfection, are shaped there. ||36||",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 365,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ ॥",
+   "larivaar": "ਕਰਮਖੰਡਕੀਬਾਣੀਜੋਰੁ॥",
+   "transliteration": "karam kha(n)dd kee baanee jor ||",
+   "translation": "In the realm of karma, the Word is Power.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 366,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਹੋਰੁ ਨ ਕੋਈ ਹੋਰੁ ॥",
+   "larivaar": "ਤਿਥੈਹੋਰੁਨਕੋਈਹੋਰੁ॥",
+   "transliteration": "tithai hor na koiee hor ||",
+   "translation": "No one else dwells there,",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 367,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਜੋਧ ਮਹਾਬਲ ਸੂਰ ॥",
+   "larivaar": "ਤਿਥੈਜੋਧਮਹਾਬਲਸੂਰ॥",
+   "transliteration": "tithai jodh mahaabal soor ||",
+   "translation": "except the warriors of great power, the spiritual heroes.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 368,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਿਨ ਮਹਿ ਰਾਮੁ ਰਹਿਆ ਭਰਪੂਰ ॥",
+   "larivaar": "ਤਿਨਮਹਿਰਾਮੁਰਹਿਆਭਰਪੂਰ॥",
+   "transliteration": "tin meh raam rahiaa bharapoor ||",
+   "translation": "They are totally fulfilled, imbued with the Lord's Essence.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 369,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਸੀਤੋ ਸੀਤਾ ਮਹਿਮਾ ਮਾਹਿ ॥",
+   "larivaar": "ਤਿਥੈਸੀਤੋਸੀਤਾਮਹਿਮਾਮਾਹਿ॥",
+   "transliteration": "tithai seeto seetaa mahimaa maeh ||",
+   "translation": "Myriads of Sitas are there, cool and calm in their majestic glory.",
+   "visraam": [
+    {
+     "word": 0,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 370,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਾ ਕੇ ਰੂਪ ਨ ਕਥਨੇ ਜਾਹਿ ॥",
+   "larivaar": "ਤਾਕੇਰੂਪਨਕਥਨੇਜਾਹਿ॥",
+   "transliteration": "taa ke roop na kathane jaeh ||",
+   "translation": "Their beauty cannot be described.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 371,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਨਾ ਓਹਿ ਮਰਹਿ ਨ ਠਾਗੇ ਜਾਹਿ ॥",
+   "larivaar": "ਨਾਓਹਿਮਰਹਿਨਠਾਗੇਜਾਹਿ॥",
+   "transliteration": "naa oh mareh na Thaage jaeh ||",
+   "translation": "Neither death nor deception comes to those,",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 372,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਜਿਨ ਕੈ ਰਾਮੁ ਵਸੈ ਮਨ ਮਾਹਿ ॥",
+   "larivaar": "ਜਿਨਕੈਰਾਮੁਵਸੈਮਨਮਾਹਿ॥",
+   "transliteration": "jin kai raam vasai man maeh ||",
+   "translation": "within whose minds the Lord abides.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 373,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਭਗਤ ਵਸਹਿ ਕੇ ਲੋਅ ॥",
+   "larivaar": "ਤਿਥੈਭਗਤਵਸਹਿਕੇਲੋਅ॥",
+   "transliteration": "tithai bhagat vaseh ke loa ||",
+   "translation": "The devotees of many worlds dwell there.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 374,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਕਰਹਿ ਅਨੰਦੁ ਸਚਾ ਮਨਿ ਸੋਇ ॥",
+   "larivaar": "ਕਰਹਿਅਨੰਦੁਸਚਾਮਨਿਸੋਇ॥",
+   "transliteration": "kareh ana(n)dh sachaa man soi ||",
+   "translation": "They celebrate; their minds are imbued with the True Lord.",
+   "visraam": []
+  },
+  {
+   "id": 375,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਸਚ ਖੰਡਿ ਵਸੈ ਨਿਰੰਕਾਰੁ ॥",
+   "larivaar": "ਸਚਖੰਡਿਵਸੈਨਿਰੰਕਾਰੁ॥",
+   "transliteration": "sach kha(n)dd vasai nira(n)kaar ||",
+   "translation": "In the realm of Truth, the Formless Lord abides.",
+   "visraam": []
+  },
+  {
+   "id": 376,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਕਰਿ ਕਰਿ ਵੇਖੈ ਨਦਰਿ ਨਿਹਾਲ ॥",
+   "larivaar": "ਕਰਿਕਰਿਵੇਖੈਨਦਰਿਨਿਹਾਲ॥",
+   "transliteration": "kar kar vekhai nadhar nihaal ||",
+   "translation": "Having created the creation, He watches over it. By His Glance of Grace, He bestows happiness.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 377,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਖੰਡ ਮੰਡਲ ਵਰਭੰਡ ॥",
+   "larivaar": "ਤਿਥੈਖੰਡਮੰਡਲਵਰਭੰਡ॥",
+   "transliteration": "tithai kha(n)dd ma(n)ddal varabha(n)dd ||",
+   "translation": "There are planets, solar systems and galaxies.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 378,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਜੇ ਕੋ ਕਥੈ ਤ ਅੰਤ ਨ ਅੰਤ ॥",
+   "larivaar": "ਜੇਕੋਕਥੈਤਅੰਤਨਅੰਤ॥",
+   "transliteration": "je ko kathai ta a(n)t na a(n)t ||",
+   "translation": "If one speaks of them, there is no limit, no end.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    },
+    {
+     "word": 5,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 379,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਤਿਥੈ ਲੋਅ ਲੋਅ ਆਕਾਰ ॥",
+   "larivaar": "ਤਿਥੈਲੋਅਲੋਅਆਕਾਰ॥",
+   "transliteration": "tithai loa loa aakaar ||",
+   "translation": "There are worlds upon worlds of His Creation.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 380,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਤਿਵੈ ਤਿਵ ਕਾਰ ॥",
+   "larivaar": "ਜਿਵਜਿਵਹੁਕਮੁਤਿਵੈਤਿਵਕਾਰ॥",
+   "transliteration": "jiv jiv hukam tivai tiv kaar ||",
+   "translation": "As He commands, so they exist.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 381,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਵੇਖੈ ਵਿਗਸੈ ਕਰਿ ਵੀਚਾਰੁ ॥",
+   "larivaar": "ਵੇਖੈਵਿਗਸੈਕਰਿਵੀਚਾਰੁ॥",
+   "transliteration": "vekhai vigasai kar veechaar ||",
+   "translation": "He watches over all, and contemplating the creation, He rejoices.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 382,
+   "ang": 8,
+   "pauri": 40,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਕਥਨਾ ਕਰੜਾ ਸਾਰੁ ॥੩੭॥",
+   "larivaar": "ਨਾਨਕਕਥਨਾਕਰੜਾਸਾਰੁ॥੩੭॥",
+   "transliteration": "naanak kathanaa karaRaa saar ||37||",
+   "translation": "O Nanak, to describe this is as hard as steel! ||37||",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 383,
+   "ang": 8,
+   "pauri": 41,
+   "header": 0,
+   "gurmukhi": "ਜਤੁ ਪਾਹਾਰਾ ਧੀਰਜੁ ਸੁਨਿਆਰੁ ॥",
+   "larivaar": "ਜਤੁਪਾਹਾਰਾਧੀਰਜੁਸੁਨਿਆਰੁ॥",
+   "transliteration": "jat paahaaraa dheeraj suniaar ||",
+   "translation": "Let self-control be the furnace, and patience the goldsmith.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 384,
+   "ang": 8,
+   "pauri": 41,
+   "header": 0,
+   "gurmukhi": "ਅਹਰਣਿ ਮਤਿ ਵੇਦੁ ਹਥੀਆਰੁ ॥",
+   "larivaar": "ਅਹਰਣਿਮਤਿਵੇਦੁਹਥੀਆਰੁ॥",
+   "transliteration": "aharan mat vedh hatheeaar ||",
+   "translation": "Let understanding be the anvil, and spiritual wisdom the tools.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 385,
+   "ang": 8,
+   "pauri": 41,
+   "header": 0,
+   "gurmukhi": "ਭਉ ਖਲਾ ਅਗਨਿ ਤਪ ਤਾਉ ॥",
+   "larivaar": "ਭਉਖਲਾਅਗਨਿਤਪਤਾਉ॥",
+   "transliteration": "bhau khalaa agan tap taau ||",
+   "translation": "With the Fear of God as the bellows, fan the flames of tapa, the body's inner heat.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 386,
+   "ang": 8,
+   "pauri": 41,
+   "header": 0,
+   "gurmukhi": "ਭਾਂਡਾ ਭਾਉ ਅੰਮ੍ਰਿਤੁ ਤਿਤੁ ਢਾਲਿ ॥",
+   "larivaar": "ਭਾਂਡਾਭਾਉਅੰਮ੍ਰਿਤੁਤਿਤੁਢਾਲਿ॥",
+   "transliteration": "bhaa(n)ddaa bhaau a(n)mrit tit ddaal ||",
+   "translation": "In the crucible of love, melt the Nectar of the Name,",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 387,
+   "ang": 8,
+   "pauri": 41,
+   "header": 0,
+   "gurmukhi": "ਘੜੀਐ ਸਬਦੁ ਸਚੀ ਟਕਸਾਲ ॥",
+   "larivaar": "ਘੜੀਐਸਬਦੁਸਚੀਟਕਸਾਲ॥",
+   "transliteration": "ghaReeaai sabadh sachee Takasaal ||",
+   "translation": "and mint the True Coin of the Shabad, the Word of God.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 388,
+   "ang": 8,
+   "pauri": 41,
+   "header": 0,
+   "gurmukhi": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥",
+   "larivaar": "ਜਿਨਕਉਨਦਰਿਕਰਮੁਤਿਨਕਾਰ॥",
+   "transliteration": "jin kau nadhar karam tin kaar ||",
+   "translation": "Such is the karma of those upon whom He has cast His Glance of Grace.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 389,
+   "ang": 8,
+   "pauri": 41,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਨਦਰੀ ਨਦਰਿ ਨਿਹਾਲ ॥੩੮॥",
+   "larivaar": "ਨਾਨਕਨਦਰੀਨਦਰਿਨਿਹਾਲ॥੩੮॥",
+   "transliteration": "naanak nadharee nadhar nihaal ||38||",
+   "translation": "O Nanak, the Merciful Lord, by His Grace, uplifts and exalts them. ||38||",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 390,
+   "ang": 8,
+   "pauri": 42,
+   "header": 2,
+   "gurmukhi": "ਸਲੋਕੁ ॥",
+   "larivaar": "ਸਲੋਕੁ॥",
+   "transliteration": "salok ||",
+   "translation": "Shalok:",
+   "visraam": []
+  },
+  {
+   "id": 391,
+   "ang": 8,
+   "pauri": 50,
+   "header": 0,
+   "gurmukhi": "ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ ਮਾਤਾ ਧਰਤਿ ਮਹਤੁ ॥",
+   "larivaar": "ਪਵਣੁਗੁਰੂਪਾਣੀਪਿਤਾਮਾਤਾਧਰਤਿਮਹਤੁ॥",
+   "transliteration": "pavan guroo paanee pitaa maataa dharat mahat ||",
+   "translation": "Air is the Guru, Water is the Father, and Earth is the Great Mother of all.",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 1,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 392,
+   "ang": 8,
+   "pauri": 50,
+   "header": 0,
+   "gurmukhi": "ਦਿਵਸੁ ਰਾਤਿ ਦੁਇ ਦਾਈ ਦਾਇਆ ਖੇਲੈ ਸਗਲ ਜਗਤੁ ॥",
+   "larivaar": "ਦਿਵਸੁਰਾਤਿਦੁਇਦਾਈਦਾਇਆਖੇਲੈਸਗਲਜਗਤੁ॥",
+   "transliteration": "dhivas raat dhui dhaiee dhaiaa khelai sagal jagat ||",
+   "translation": "Day and night are each like the nanny and her caregiving husband, in whose lap the whole world is at play.",
+   "visraam": [
+    {
+     "word": 4,
+     "type": "v"
+    },
+    {
+     "word": 2,
+     "type": "y"
+    }
+   ]
+  },
+  {
+   "id": 393,
+   "ang": 8,
+   "pauri": 50,
+   "header": 0,
+   "gurmukhi": "ਚੰਗਿਆਈਆ ਬੁਰਿਆਈਆ ਵਾਚੈ ਧਰਮੁ ਹਦੂਰਿ ॥",
+   "larivaar": "ਚੰਗਿਆਈਆਬੁਰਿਆਈਆਵਾਚੈਧਰਮੁਹਦੂਰਿ॥",
+   "transliteration": "cha(n)giaaieeaa buriaaieeaa vaachai dharam hadhoor ||",
+   "translation": "Good deeds and bad deeds-the record is read out in the Presence of the Lord of Dharma.",
+   "visraam": [
+    {
+     "word": 1,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 394,
+   "ang": 8,
+   "pauri": 50,
+   "header": 0,
+   "gurmukhi": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥",
+   "larivaar": "ਕਰਮੀਆਪੋਆਪਣੀਕੇਨੇੜੈਕੇਦੂਰਿ॥",
+   "transliteration": "karamee aapo aapanee ke neRai ke dhoor ||",
+   "translation": "According to their own actions, some are drawn closer, and some are driven farther away.",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 395,
+   "ang": 8,
+   "pauri": 50,
+   "header": 0,
+   "gurmukhi": "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥",
+   "larivaar": "ਜਿਨੀਨਾਮੁਧਿਆਇਆਗਏਮਸਕਤਿਘਾਲਿ॥",
+   "transliteration": "jinee naam dhiaaiaa ge masakat ghaal ||",
+   "translation": "Those who have meditated on the Naam, the Name of the Lord, and departed after having worked by the sweat of their brows",
+   "visraam": [
+    {
+     "word": 2,
+     "type": "v"
+    }
+   ]
+  },
+  {
+   "id": 396,
+   "ang": 8,
+   "pauri": 50,
+   "header": 0,
+   "gurmukhi": "ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥",
+   "larivaar": "ਨਾਨਕਤੇਮੁਖਉਜਲੇਕੇਤੀਛੁਟੀਨਾਲਿ॥੧॥",
+   "transliteration": "naanak te mukh ujale ketee chhuTee naal ||1||",
+   "translation": "-O Nanak, their faces are radiant in the Court of the Lord, and many are saved along with them! ||1||",
+   "visraam": [
+    {
+     "word": 3,
+     "type": "v"
+    },
+    {
+     "word": 0,
+     "type": "y"
+    }
+   ]
+  }
+ ]
+}
