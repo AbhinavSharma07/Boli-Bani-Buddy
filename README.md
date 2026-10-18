@@ -13,7 +13,7 @@ student's recitation against that form.
 | Phase | Scope | Status |
 |---|---|---|
 | 1 | Gurbani data (BaniDB) + pronunciation rules engine | done |
-| 2 | Speech scoring: Punjabi speech model + forced alignment against the spoken form, per-word scores | |
+| 2 | Speech scoring: Punjabi speech model + forced alignment against the spoken form, per-word scores | done (thresholds need tuning on real recordings) |
 | 3 | Web app: show line, record, highlight words, play/explain corrections | |
 | 4 | Student progress, scores and streaks; more Banis | |
 
@@ -34,12 +34,29 @@ The reference standard is the BaniDB transliteration; the test suite checks ever
 Japji Sahib against it. Pronunciation differs slightly between sampradayas, so the
 exceptions list should be reviewed by a Giani before use in teaching.
 
+## How scoring works
+
+1. Meta's [MMS](https://huggingface.co/facebook/mms-1b-all) speech model (Punjabi adapter) turns
+   the recording into per-frame Gurmukhi character probabilities (20 ms frames).
+2. A CTC Viterbi alignment places each expected *spoken* character in time.
+3. Each word is scored by goodness of pronunciation: how close the expected characters are to
+   the model's best guess over the frames they occupy (0–100).
+4. For words a rule changed (ਨਾਮੁ → ਨਾਮ), the written form is also tried on the same audio. If it
+   fits better, the student read the grammar marker aloud and gets the rule as the correction.
+5. Each word gets a status (`correct` ≥ 70, `unclear` ≥ 40, `wrong`, `missed`), its start/end
+   time, what was heard there, and a tip.
+
+The model is about 3.9 GB, downloads on first use to the Hugging Face cache, and runs on CPU.
+Another wav2vec2 CTC model can be used with `--model <id> --lang ""`.
+
 ## Usage
 
 ```bash
 pip install -r requirements.txt
 python -m bolibani --pauri 1
 python -m bolibani --text "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥"
+python -m bolibani.score recording.wav --line 14
+python -m bolibani.score recording.wav --text "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥" --json
 pytest
 ```
 
@@ -52,7 +69,7 @@ python scripts/fetch_bani.py 2 japji_sahib
 ## Layout
 
 ```
-bolibani/        gurmukhi text handling, rules engine, bani loader, CLI
+bolibani/        gurmukhi text, rules engine, bani loader, alignment, acoustic model, scoring, CLIs
 data/banis/      Bani text from BaniDB
 data/pronunciation_exceptions.json
 scripts/         data fetching
