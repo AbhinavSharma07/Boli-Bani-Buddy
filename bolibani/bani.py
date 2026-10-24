@@ -19,7 +19,7 @@ class Line:
     id: int
     ang: int
     pauri: int
-    header: bool
+    header: int
     gurmukhi: str
     larivaar: str
     transliteration: str
@@ -63,6 +63,49 @@ class Bani:
             groups.setdefault(line.pauri, []).append(line)
         return groups
 
+    def sections(self):
+        sections, pending = [], []
+        for group in self.pauris().values():
+            if group[0].header == MANGAL:
+                sections.append(Section(len(sections), "Mangal", tuple(group)))
+            elif group[0].header:
+                pending.extend(group)
+            else:
+                if pending:
+                    title = _clean(pending[-1].gurmukhi)
+                else:
+                    number = _ending_number(group[-1].gurmukhi)
+                    title = f"Pauri {number}" if number else _clean(group[0].gurmukhi)
+                sections.append(Section(len(sections), title, tuple(pending + group)))
+                pending = []
+        if pending:
+            sections.append(Section(len(sections), _clean(pending[-1].gurmukhi), tuple(pending)))
+        return sections
+
+
+@dataclass(frozen=True)
+class Section:
+    index: int
+    title: str
+    lines: tuple
+
+    def to_dict(self):
+        return {"index": self.index, "title": self.title, "lines": [l.to_dict() for l in self.lines]}
+
+
+MANGAL = 1
+_ENDING = re.compile(r"॥\s*([੦-੯]+)\s*॥\s*$")
+_DIGITS = str.maketrans("੦੧੨੩੪੫੬੭੮੯", "0123456789")
+
+
+def _ending_number(gurmukhi):
+    m = _ENDING.search(gurmukhi)
+    return int(m.group(1).translate(_DIGITS)) if m else None
+
+
+def _clean(gurmukhi):
+    return gurmukhi.replace("॥", "").strip()
+
 
 def available_banis():
     return sorted(p.stem for p in BANIS_DIR.glob("*.json"))
@@ -76,7 +119,7 @@ def load_bani(slug):
             id=l["id"],
             ang=l["ang"],
             pauri=l["pauri"],
-            header=bool(l["header"]),
+            header=l["header"],
             gurmukhi=l["gurmukhi"],
             larivaar=l["larivaar"],
             transliteration=l["transliteration"],

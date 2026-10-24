@@ -1,0 +1,755 @@
+const $ = (id) => document.getElementById(id);
+const MIN_SECONDS = 8;
+const MAX_SECONDS = 40;
+const SECONDS_PER_SOUND = 0.15;
+const NO_VOICE_SECONDS = 6;
+const END_SILENCE_MS = 2000;
+const SCALES = [0.85, 1, 1.15, 1.3, 1.5];
+const VOICE_LEVEL = 0.12;
+const SILENCE_WARN_MS = 1500;
+const TAIL_MS = 600;
+const SVG = (body, size = 16) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+const ICONS = {
+  sun: SVG('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'),
+  moon: SVG('<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>'),
+  mic: SVG('<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4M8 21h8"/>', 30),
+  stop: SVG('<rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none"/>', 28),
+  speaker: SVG('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>'),
+  slow: SVG('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/>'),
+  play: SVG('<path d="M7 4v16l13-8z" fill="currentColor" stroke="none"/>', 12),
+  square: SVG('<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none"/>', 12),
+};
+
+const state = {
+  slug: null,
+  bani: null,
+  rules: {},
+  sec: 0,
+  idx: 0,
+  opts: { hints: true, roman: true, meaning: false, larivaar: false },
+  result: null,
+  fresh: false,
+  audio: null,
+  selected: null,
+  recorder: null,
+  busy: false,
+  best: {},
+  scores: [],
+  levels: [],
+  level: 0,
+  lastVoice: 0,
+  prefs: { scale: 1, theme: null, welcomed: false },
+};
+
+const store = {
+  get() {
+    try {
+      return JSON.parse(localStorage.getItem("bbb-prefs")) || {};
+    } catch {
+      return {};
+    }
+  },
+  set(prefs) {
+    try {
+      localStorage.setItem("bbb-prefs", JSON.stringify(prefs));
+    } catch {}
+  },
+};
+
+function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") node.className = v;
+    else if (k === "style") node.style.cssText = v;
+    else if (k === "html") node.innerHTML = v;
+    else if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) node.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of children.flat()) if (c != null) node.append(c);
+  return node;
+}
+
+async function api(path, options) {
+  const res = await fetch(path, options);
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(body.detail || `Request failed (${res.status})`);
+  return body;
+}
+
+const sections = () => state.bani.sections;
+const section = () => sections()[state.sec];
+const line = () => section().lines[state.idx];
+const band = (score) => (score >= 60 ? "good" : score >= 40 ? "mid" : "low");
+const bandColor = (score) => `var(--${score >= 60 ? "correct" : score >= 40 ? "unclear" : "wrong"})`;
+
+class Recorder {
+  async start(onLevel) {
+    this.stream = await navigator.mediaDevices.getUserMedia({
+      audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true },
+    });
+    this.ctx = new AudioContext();
+    await this.ctx.audioWorklet.addModule("recorder-worklet.js");
+    this.source = this.ctx.createMediaStreamSource(this.stream);
+    this.node = new AudioWorkletNode(this.ctx, "recorder");
+    this.chunks = [];
+    this.node.port.onmessage = (e) => {
+      this.chunks.push(e.data);
+      let sum = 0;
+      for (const s of e.data) sum += s * s;
+      onLevel(Math.min(1, Math.sqrt(sum / e.data.length) * 6));
+    };
+    this.source.connect(this.node);
+    this.node.connect(this.ctx.destination);
+  }
+
+  async stop() {
+    this.node.port.onmessage = null;
+    this.source.disconnect();
+    this.node.disconnect();
+    this.stream.getTracks().forEach((t) => t.stop());
+    const sampleRate = this.ctx.sampleRate;
+    await this.ctx.close();
+    const length = this.chunks.reduce((n, c) => n + c.length, 0);
+    const samples = new Float32Array(length);
+    let offset = 0;
+    for (const c of this.chunks) {
+      samples.set(c, offset);
+      offset += c.length;
+    }
+    return { samples, sampleRate };
+  }
+}
+
+function encodeWav(samples, sampleRate) {
+  const buffer = new ArrayBuffer(44 + samples.length * 2);
+  const view = new DataView(buffer);
+  const text = (o, s) => [...s].forEach((ch, i) => view.setUint8(o + i, ch.charCodeAt(0)));
+  text(0, "RIFF");
+  view.setUint32(4, 36 + samples.length * 2, true);
+  text(8, "WAVE");
+  text(12, "fmt ");
+  view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true);
+  view.setUint16(22, 1, true);
+  view.setUint32(24, sampleRate, true);
+  view.setUint32(28, sampleRate * 2, true);
+  view.setUint16(32, 2, true);
+  view.setUint16(34, 16, true);
+  text(36, "data");
+  view.setUint32(40, samples.length * 2, true);
+  samples.forEach((s, i) => view.setInt16(44 + i * 2, Math.max(-1, Math.min(1, s)) * 0x7fff, true));
+  return new Blob([view], { type: "audio/wav" });
+}
+
+const player = { ctx: null, src: null, button: null, label: "", onTick: null, raf: 0 };
+const voiceCache = new Map();
+
+function audioCtx() {
+  player.ctx ??= new AudioContext();
+  return player.ctx;
+}
+
+function stopPlayback() {
+  if (player.src) {
+    player.src.onended = null;
+    try {
+      player.src.stop();
+    } catch {}
+  }
+  cancelAnimationFrame(player.raf);
+  if (player.onTick) player.onTick(null);
+  if (player.button) {
+    player.button.innerHTML = player.label;
+    player.button.classList.remove("playing", "loading");
+  }
+  Object.assign(player, { src: null, button: null, onTick: null });
+}
+
+async function playBuffer(button, getBuffer, { start = 0, end = null, onTick = null } = {}) {
+  const wasThis = player.button === button;
+  stopPlayback();
+  if (wasThis) return;
+  const ctx = audioCtx();
+  if (ctx.state === "suspended") await ctx.resume();
+  player.button = button;
+  player.label = button.innerHTML;
+  button.classList.add("loading");
+  let buffer;
+  try {
+    buffer = await getBuffer(ctx);
+  } catch (err) {
+    stopPlayback();
+    showError(err.message);
+    return;
+  }
+  if (player.button !== button) return;
+  button.classList.remove("loading");
+  const src = ctx.createBufferSource();
+  src.buffer = buffer;
+  src.connect(ctx.destination);
+  const from = Math.max(0, Math.min(start - (end == null ? 0 : 0.15), buffer.duration - 0.05));
+  const to = end == null ? buffer.duration : Math.min(buffer.duration, end + 0.15);
+  player.src = src;
+  player.onTick = onTick;
+  button.innerHTML = `${ICONS.square} Stop`;
+  button.classList.add("playing");
+  src.onended = stopPlayback;
+  const began = ctx.currentTime;
+  src.start(0, from, Math.max(0.05, to - from));
+  if (onTick) {
+    const tick = () => {
+      onTick((ctx.currentTime - began) / (to - from));
+      player.raf = requestAnimationFrame(tick);
+    };
+    tick();
+  }
+}
+
+function recordingBuffer(ctx) {
+  const { samples, sampleRate } = state.audio;
+  let peak = 0;
+  for (const s of samples) peak = Math.max(peak, Math.abs(s));
+  const gain = peak > 0 && peak < 0.5 ? 0.9 / peak : 1;
+  const buffer = ctx.createBuffer(1, samples.length, sampleRate);
+  buffer.copyToChannel(gain === 1 ? samples : samples.map((s) => s * gain), 0);
+  return buffer;
+}
+
+function voiceBuffer(params) {
+  const url = `/api/speak?${new URLSearchParams({ bani: state.slug, ...params })}`;
+  return async (ctx) => {
+    if (!voiceCache.has(url)) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("Could not load the pronunciation audio.");
+      voiceCache.set(url, await ctx.decodeAudioData(await res.arrayBuffer()));
+    }
+    return voiceCache.get(url);
+  };
+}
+
+function followAlong(words) {
+  const weights = words.map((w) => [...w.spoken].length + 2);
+  const total = weights.reduce((a, b) => a + b, 0);
+  let current = -1;
+  return (progress) => {
+    let i = -1;
+    if (progress != null && progress >= 0 && progress <= 1) {
+      let acc = 0;
+      i = weights.findIndex((wt) => (acc += wt) / total >= progress);
+    }
+    if (i === current) return;
+    current = i;
+    document.querySelectorAll("#line .word").forEach((node, k) => node.classList.toggle("speaking", k === i));
+  };
+}
+
+function listenLine(button, slow) {
+  const l = line();
+  playBuffer(button, voiceBuffer({ line: l.id, ...(slow ? { slow: true } : {}) }), { onTick: followAlong(l.words) });
+}
+
+function drawWave() {
+  const canvas = $("wave");
+  const ctx = canvas.getContext("2d");
+  const { width, height } = canvas;
+  ctx.clearRect(0, 0, width, height);
+  const css = getComputedStyle(document.documentElement);
+  const bars = 48;
+  const w = width / bars;
+  const recent = state.levels.slice(-bars);
+  recent.forEach((lv, i) => {
+    ctx.fillStyle = lv >= VOICE_LEVEL ? css.getPropertyValue("--correct") : css.getPropertyValue("--line");
+    const h = Math.max(4, lv * height);
+    const x = (bars - recent.length + i) * w;
+    ctx.beginPath();
+    ctx.roundRect(x + w * 0.2, (height - h) / 2, w * 0.6, h, 3);
+    ctx.fill();
+  });
+}
+
+function setRecordUI(mode) {
+  const btn = $("record");
+  btn.classList.toggle("recording", mode === "recording");
+  btn.classList.toggle("busy", mode === "busy");
+  $("record-icon").innerHTML = mode === "recording" ? ICONS.stop : ICONS.mic;
+  btn.setAttribute("aria-label", { recording: "Stop and check", busy: "Checking" }[mode] || "Start reciting");
+  if (mode !== "recording") {
+    btn.style.setProperty("--level", 0);
+    $("voice").hidden = true;
+  }
+}
+
+function setVoice(started) {
+  const voice = $("voice");
+  const now = Date.now();
+  if (now - state.lastVoice < 600) {
+    voice.className = "voice hearing";
+    voice.textContent = "Hearing you";
+    voice.hidden = false;
+  } else if (now - Math.max(started, state.lastVoice) > SILENCE_WARN_MS) {
+    voice.className = "voice quiet";
+    voice.textContent = "Can't hear you. Speak a little louder or check your microphone";
+    voice.hidden = false;
+  } else {
+    voice.hidden = true;
+  }
+}
+
+function setHint(text) {
+  $("record-hint").textContent = text;
+}
+
+function showError(message) {
+  $("error").hidden = !message;
+  $("error").textContent = message || "";
+}
+
+function verdict(result) {
+  if (result.off_target && result.too_little) {
+    return ["We only heard a little.", "Recite the whole line clearly, from the first word to the last."];
+  }
+  if (result.off_target) {
+    return ["That didn't sound like this line.", "Tap Listen to hear it, then recite this line from the start."];
+  }
+  const n = result.words.filter((w) => w.score != null).length;
+  const good = result.words.filter((w) => w.status === "correct").length;
+  const cut = result.cut_off ? ". The recording stopped before you finished, so the last word was not checked. Tap a moment after the last word." : "";
+  const sub = `${good} of ${n} words correct${cut}`;
+  if (result.partial) return ["You recited only part of the line.", `${sub}. Recite the whole line, up to the end.`];
+  if (result.score >= 85) return ["Shabaash! Very well recited.", sub];
+  if (result.score >= 60) return ["Good. Look at the highlighted words.", sub];
+  return ["Keep practising. Tap a red word to see why.", sub];
+}
+
+function sectionStats(s) {
+  const ids = s.lines.map((l) => l.id).filter((id) => id in state.best);
+  const best = ids.length ? Math.round(ids.reduce((a, id) => a + state.best[id], 0) / ids.length) : null;
+  return { best, done: ids.length / s.lines.length };
+}
+
+function renderSections() {
+  const list = $("section-list");
+  const select = $("section-select");
+  list.replaceChildren();
+  select.replaceChildren();
+  sections().forEach((s, i) => {
+    const { best, done } = sectionStats(s);
+    list.append(el("li", {},
+      el("button", { "aria-current": i === state.sec ? "true" : "false", onclick: () => goTo(i, 0) },
+        el("span", { class: "sec-title" }, s.title),
+        el("span", { class: "sec-best", style: best == null ? "" : `color: ${bandColor(best)}` }, best == null ? "" : String(best)),
+        done ? el("span", { class: "sec-bar" }, el("span", { style: `width:${Math.round(done * 100)}%` })) : null,
+      ),
+    ));
+    select.append(el("option", { value: i, selected: i === state.sec }, s.title));
+  });
+}
+
+function renderDots() {
+  $("dots").replaceChildren(...section().lines.map((l, i) => {
+    const best = state.best[l.id];
+    return el("button", {
+      class: `ldot ${best == null ? "" : band(best)}`,
+      "aria-current": i === state.idx ? "true" : "false",
+      "aria-label": `Line ${i + 1}${best == null ? "" : `, best ${best}`}`,
+      title: `Line ${i + 1}${best == null ? "" : ` · best ${best}`}`,
+      onclick: () => goTo(state.sec, i),
+    });
+  }));
+}
+
+function renderPauri() {
+  const s = section();
+  $("pauri-title").replaceChildren("All lines · ", el("span", {}, s.title));
+  $("pauri-lines").replaceChildren(...s.lines.map((l, i) => {
+    const best = state.best[l.id];
+    return el("li", {},
+      el("button", { "aria-current": i === state.idx ? "true" : "false", onclick: () => goTo(state.sec, i) },
+        el("span", { class: "pl-n" }, String(i + 1)),
+        el("span", { class: "pl-text", lang: "pa" }, l.gurmukhi),
+        best == null ? null : el("span", { class: `pl-score ${band(best)}` }, String(best)),
+      ),
+    );
+  }));
+}
+
+function renderLine() {
+  const l = line();
+  const s = section();
+  $("crumbs").replaceChildren(
+    `Ang ${l.ang} · `, el("b", {}, s.title), ` · line ${state.idx + 1} of ${s.lines.length}`,
+  );
+
+  const box = $("line");
+  box.className = "line";
+  box.classList.toggle("show-hints", state.opts.hints);
+  box.classList.toggle("hide-roman", !state.opts.roman);
+  box.replaceChildren();
+
+  if (state.opts.larivaar && !state.result) {
+    box.classList.add("larivaar");
+    box.textContent = l.larivaar;
+  } else {
+    l.words.forEach((w, i) => {
+      const r = state.result && state.result.words[i];
+      const cls = ["word", w.rules.length ? "hint" : "", r ? r.status : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : ""];
+      box.append(el("button", {
+        class: cls.filter(Boolean).join(" "),
+        style: r && state.fresh ? `animation-delay:${i * 70}ms` : "",
+        onclick: () => select(i),
+      },
+        el("span", { class: "g" }, w.text),
+        el("span", { class: "r" }, w.roman || ""),
+      ));
+    });
+  }
+  $("meaning").textContent = state.opts.meaning ? l.translation || "" : "";
+  const [voiceNormal, voiceSlow] = l.voice || [false, false];
+  $("listen").hidden = !voiceNormal;
+  $("listen-slow").hidden = !voiceSlow;
+  $("listen-note").textContent = voiceNormal || voiceSlow
+    ? "Computer voice · always confirm with a Giani"
+    : "The computer voice can't read this whole line correctly yet. Tap a word to hear it, or ask your Giani.";
+
+  const first = state.sec === 0 && state.idx === 0;
+  const last = state.sec === sections().length - 1 && state.idx === s.lines.length - 1;
+  $("prev").disabled = first;
+  $("next").disabled = last;
+
+  renderDots();
+  renderResult();
+  renderDetail();
+  renderPauri();
+  state.fresh = false;
+}
+
+function countUp(node, target) {
+  const start = performance.now();
+  const step = (now) => {
+    const t = Math.min(1, (now - start) / 800);
+    node.textContent = Math.round(target * (1 - (1 - t) ** 3));
+    if (t < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+function renderResult() {
+  const r = state.result;
+  $("result").hidden = !r;
+  if (!r) return;
+  const fg = $("ring-fg");
+  fg.style.stroke = bandColor(r.score);
+  if (state.fresh) {
+    fg.style.strokeDasharray = "0 100";
+    countUp($("score-num"), r.score);
+    requestAnimationFrame(() => requestAnimationFrame(() => (fg.style.strokeDasharray = `${r.score} 100`)));
+  } else {
+    $("score-num").textContent = r.score;
+    fg.style.strokeDasharray = `${r.score} 100`;
+  }
+  $("play-all").hidden = !state.audio;
+  const [title, sub] = verdict(r);
+  $("verdict-title").textContent = title;
+  $("verdict-sub").textContent = sub;
+}
+
+function renderDetail() {
+  const box = $("detail");
+  const i = state.selected;
+  if (i == null) {
+    box.hidden = true;
+    return;
+  }
+  const w = line().words[i];
+  const r = state.result && state.result.words[i];
+  const parts = [
+    el("div", { class: "detail-head" },
+      el("span", { class: "detail-word", lang: "pa" }, w.text),
+      w.spoken !== w.text
+        ? el("span", { class: "detail-spoken" }, "Read as ", el("b", { lang: "pa" }, w.spoken), w.roman ? ` (${w.roman})` : "")
+        : el("span", { class: "detail-spoken" }, w.roman || ""),
+      r && r.score != null ? el("span", { class: `badge ${r.status}` }, `${r.status} · ${r.score}`) : null,
+      r && r.status === "cut" ? el("span", { class: "badge cut" }, "not finished") : null,
+    ),
+  ];
+  if (r && r.tip) parts.push(el("p", {}, el("b", {}, "Tip: "), r.tip));
+  if (!(r && r.issue)) for (const rule of w.rules) parts.push(el("p", {}, w.note || state.rules[rule] || ""));
+  if (r && r.heard && r.status !== "correct" && r.status !== "cut") parts.push(el("p", {}, "Heard: ", el("span", { lang: "pa" }, r.heard)));
+  if (parts.length === 1 && !w.rules.length) parts.push(el("p", {}, "Read this word as it is written."));
+
+  const [voiceNormal, voiceSlow] = w.voice || [false, false];
+  const actions = [];
+  if (voiceNormal) {
+    actions.push(el("button", {
+      class: "play",
+      html: `${ICONS.play} Correct pronunciation`,
+      onclick: (e) => playBuffer(e.currentTarget, voiceBuffer({ line: line().id, word: i })),
+    }));
+  }
+  if (voiceSlow) {
+    actions.push(el("button", {
+      class: "play",
+      html: `${ICONS.play} Slowly`,
+      onclick: (e) => playBuffer(e.currentTarget, voiceBuffer({ line: line().id, word: i, slow: true })),
+    }));
+  }
+  if (!voiceNormal && !voiceSlow) {
+    parts.push(el("p", { class: "no-voice" }, "The computer voice can't say this word correctly yet. Ask your Giani to say it for you."));
+  }
+  if (r && state.audio && r.end > r.start) {
+    actions.push(el("button", {
+      class: "play",
+      html: `${ICONS.play} Your recording`,
+      onclick: (e) => playBuffer(e.currentTarget, recordingBuffer, { start: r.start, end: r.end }),
+    }));
+  }
+  if (actions.length) parts.push(el("div", { class: "detail-actions" }, actions));
+  box.replaceChildren(...parts);
+  box.hidden = false;
+}
+
+function renderSession() {
+  const n = state.scores.length;
+  if (!n) {
+    $("session").textContent = "";
+    return;
+  }
+  const avg = Math.round(state.scores.reduce((a, b) => a + b, 0) / n);
+  $("session").replaceChildren(
+    "This session: ", el("strong", {}, String(n)), n === 1 ? " recitation" : " recitations",
+    " · avg ", el("strong", {}, String(avg)),
+  );
+}
+
+function applyPrefs() {
+  const { scale, theme, welcomed } = state.prefs;
+  document.documentElement.style.setProperty("--scale", scale);
+  if (theme) document.documentElement.dataset.theme = theme;
+  else delete document.documentElement.dataset.theme;
+  const dark = theme ? theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  $("theme").innerHTML = dark ? ICONS.sun : ICONS.moon;
+  $("theme").setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+  $("font-down").disabled = scale <= SCALES[0];
+  $("font-up").disabled = scale >= SCALES[SCALES.length - 1];
+  $("welcome").hidden = welcomed;
+  store.set(state.prefs);
+}
+
+function stepScale(dir) {
+  const i = SCALES.indexOf(state.prefs.scale);
+  state.prefs.scale = SCALES[Math.max(0, Math.min(SCALES.length - 1, (i < 0 ? 1 : i) + dir))];
+  applyPrefs();
+}
+
+function toggleTheme() {
+  const dark = state.prefs.theme ? state.prefs.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  state.prefs.theme = dark ? "light" : "dark";
+  applyPrefs();
+}
+
+function select(i) {
+  stopPlayback();
+  state.selected = state.selected === i ? null : i;
+  renderLine();
+}
+
+function goTo(sec, idx) {
+  if (state.recorder || state.busy) return;
+  stopPlayback();
+  state.sec = sec;
+  state.idx = idx;
+  state.result = null;
+  state.audio = null;
+  state.selected = null;
+  showError(null);
+  history.replaceState(null, "", `#${sec}.${idx}`);
+  setHint("Listen first, then tap the mic and recite the line");
+  renderSections();
+  renderLine();
+}
+
+function move(delta) {
+  let { sec, idx } = state;
+  idx += delta;
+  if (idx < 0) {
+    if (sec === 0) return;
+    sec -= 1;
+    idx = sections()[sec].lines.length - 1;
+  } else if (idx >= sections()[sec].lines.length) {
+    if (sec === sections().length - 1) return;
+    sec += 1;
+    idx = 0;
+  }
+  goTo(sec, idx);
+}
+
+function timeLimit(l) {
+  const sounds = l.words.reduce((n, w) => n + [...w.spoken].length, 0);
+  return Math.min(MAX_SECONDS, Math.max(MIN_SECONDS, Math.round(sounds * SECONDS_PER_SOUND * 2.5 + 4)));
+}
+
+async function stopRecording({ tail = 0, heard = true } = {}) {
+  clearInterval(state.timer);
+  const recorder = state.recorder;
+  state.recorder = null;
+  state.busy = true;
+  setRecordUI("busy");
+  setHint(heard ? "Finishing…" : "");
+  if (tail) await new Promise((resolve) => setTimeout(resolve, tail));
+  const audio = await recorder.stop();
+  $("wave").classList.remove("on");
+  $("time-bar").hidden = true;
+  if (heard) {
+    await submit(audio);
+    return;
+  }
+  state.busy = false;
+  setRecordUI("idle");
+  showError("We didn't hear anything. Check that your microphone is on, then tap the mic and recite the line.");
+  setHint("Tap the mic to try again");
+}
+
+async function toggleRecord() {
+  if (state.busy) return;
+  if (state.recorder) {
+    await stopRecording({ tail: TAIL_MS, heard: state.heardAt > 0 });
+    return;
+  }
+
+  showError(null);
+  stopPlayback();
+  const recorder = new Recorder();
+  state.levels = [];
+  state.level = 0;
+  state.lastVoice = 0;
+  state.heardAt = 0;
+  try {
+    await recorder.start((level) => {
+      state.levels.push(level);
+      state.level = Math.max(level, state.level * 0.85);
+      if (level >= VOICE_LEVEL) {
+        state.lastVoice = Date.now();
+        state.heardAt ||= state.lastVoice;
+      }
+      $("record").style.setProperty("--level", state.level.toFixed(3));
+      drawWave();
+    });
+  } catch (err) {
+    showError("Microphone not available. Allow microphone access in the browser and try again.");
+    return;
+  }
+  state.recorder = recorder;
+  state.result = null;
+  state.selected = null;
+  renderLine();
+  $("wave").classList.add("on");
+  setRecordUI("recording");
+  const started = Date.now();
+  const limit = timeLimit(line());
+  const bar = $("time-bar");
+  bar.hidden = false;
+  bar.firstElementChild.style.width = "100%";
+  setHint(`Recite the line · up to ${limit}s · stops by itself when you finish`);
+  state.timer = setInterval(() => {
+    if (!state.recorder) return;
+    const now = Date.now();
+    const elapsed = (now - started) / 1000;
+    bar.firstElementChild.style.width = `${Math.max(0, 100 - (elapsed / limit) * 100)}%`;
+    bar.classList.toggle("low", limit - elapsed <= 3);
+    setHint(`Recording ${Math.floor(elapsed)}s of ${limit}s · stops by itself when you finish`);
+    setVoice(started);
+    if (!state.heardAt && elapsed >= NO_VOICE_SECONDS) stopRecording({ heard: false });
+    else if (state.heardAt && now - state.lastVoice >= END_SILENCE_MS) stopRecording();
+    else if (elapsed >= limit) stopRecording();
+  }, 200);
+}
+
+async function submit(audio) {
+  state.busy = true;
+  setRecordUI("busy");
+  try {
+    const status = await api("/api/status");
+    setHint(status.model_loaded ? "Checking your recitation…" : "Loading the speech model (first time only, this can take a few minutes)…");
+    const form = new FormData();
+    form.append("bani", state.slug);
+    form.append("line", line().id);
+    form.append("audio", encodeWav(audio.samples, audio.sampleRate), "recording.wav");
+    const result = await api("/api/score", { method: "POST", body: form });
+    state.result = result;
+    state.fresh = true;
+    state.audio = audio;
+    if (!result.off_target) {
+      state.scores.push(result.score);
+      state.best[line().id] = Math.max(result.score, state.best[line().id] ?? 0);
+    }
+    const firstIssue = result.words.findIndex((w) => w.status !== "correct" && w.status !== "unchecked");
+    state.selected = firstIssue >= 0 && !result.off_target ? firstIssue : null;
+    setHint(result.off_target ? "Tap the mic and try again" : "Tap a word to compare with the correct pronunciation");
+    renderSections();
+    renderSession();
+  } catch (err) {
+    showError(err.message);
+    setHint("Tap the mic to try again");
+  } finally {
+    state.busy = false;
+    setRecordUI("idle");
+    renderLine();
+  }
+}
+
+function bindControls() {
+  $("record").addEventListener("click", toggleRecord);
+  $("prev").addEventListener("click", () => move(-1));
+  $("next").addEventListener("click", () => move(1));
+  $("font-down").addEventListener("click", () => stepScale(-1));
+  $("font-up").addEventListener("click", () => stepScale(1));
+  $("theme").addEventListener("click", toggleTheme);
+  $("listen").innerHTML = `${ICONS.speaker} Listen`;
+  $("listen-slow").innerHTML = `${ICONS.slow} Slowly`;
+  $("listen").addEventListener("click", (e) => listenLine(e.currentTarget, false));
+  $("listen-slow").addEventListener("click", (e) => listenLine(e.currentTarget, true));
+  $("play-all").addEventListener("click", (e) => playBuffer(e.currentTarget, recordingBuffer));
+  $("welcome-close").addEventListener("click", () => {
+    state.prefs.welcomed = true;
+    applyPrefs();
+  });
+  $("section-select").addEventListener("change", (e) => goTo(Number(e.target.value), 0));
+  document.querySelectorAll(".chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const opt = chip.dataset.opt;
+      state.opts[opt] = !state.opts[opt];
+      chip.setAttribute("aria-pressed", String(state.opts[opt]));
+      renderLine();
+    });
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("select, input, textarea")) return;
+    if (e.key === "ArrowLeft") move(-1);
+    else if (e.key === "ArrowRight") move(1);
+    else if (e.code === "Space" && e.target === document.body) {
+      e.preventDefault();
+      toggleRecord();
+    }
+  });
+}
+
+async function init() {
+  state.prefs = { ...state.prefs, ...store.get() };
+  applyPrefs();
+  setRecordUI("idle");
+  bindControls();
+  try {
+    const banis = await api("/api/banis");
+    state.slug = banis[0].slug;
+    [state.bani, state.rules] = await Promise.all([api(`/api/banis/${state.slug}`), api("/api/rules")]);
+  } catch (err) {
+    showError(`Could not load Gurbani: ${err.message}`);
+    return;
+  }
+  $("bani-name").textContent = state.bani.name.gurmukhi;
+  const [sec, idx] = location.hash.slice(1).split(".").map(Number);
+  const valid = Number.isInteger(sec) && sections()[sec] && Number.isInteger(idx) && sections()[sec].lines[idx];
+  goTo(valid ? sec : 0, valid ? idx : 0);
+}
+
+init();

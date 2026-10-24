@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boli-Bani-Buddy</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d9711c'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white'%3E%E0%A9%B3%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gurmukhi:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">ੳ</span>
+      <div>
+        <div class="brand-name">Boli-Bani-Buddy</div>
+        <div class="brand-sub" lang="pa">ਸ਼ੁੱਧ ਉਚਾਰਨ ਅਭਿਆਸ</div>
+      </div>
+    </div>
+    <div class="top-right">
+      <div class="session" id="session" aria-live="polite"></div>
+      <div class="tools" role="group" aria-label="Display">
+        <button class="tool" id="font-down" aria-label="Smaller text">A−</button>
+        <button class="tool" id="font-up" aria-label="Larger text">A+</button>
+        <button class="tool" id="theme" aria-label="Switch theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sections" aria-label="Sections">
+      <div class="bani-name" id="bani-name"></div>
+      <select id="section-select" aria-label="Section"></select>
+      <ol id="section-list"></ol>
+    </nav>
+
+    <main>
+      <section class="welcome" id="welcome" hidden>
+        <div class="welcome-head">
+          <h1>Learn to read Gurbani correctly</h1>
+          <button class="welcome-close" id="welcome-close" aria-label="Close">✕</button>
+        </div>
+        <ol class="steps">
+          <li><span class="step-n">1</span><div><b>Listen and read</b>Tap Listen to hear the line. Words with an orange underline are read differently from how they are written.</div></li>
+          <li><span class="step-n">2</span><div><b>Recite it</b>Tap the mic and recite the line aloud. It stops by itself when you finish.</div></li>
+          <li><span class="step-n">3</span><div><b>See your score</b>Green is correct, amber unclear, red wrong. Tap a red word to learn why and hear yourself.</div></li>
+        </ol>
+      </section>
+
+      <div class="line-head">
+        <div class="crumbs" id="crumbs"></div>
+        <div class="dots" id="dots" role="group" aria-label="Lines in this section"></div>
+      </div>
+
+      <div class="toggles" role="group" aria-label="Display options">
+        <button class="chip" data-opt="hints" aria-pressed="true">Hints</button>
+        <button class="chip" data-opt="roman" aria-pressed="true">Roman</button>
+        <button class="chip" data-opt="meaning" aria-pressed="false">Meaning</button>
+        <button class="chip" data-opt="larivaar" aria-pressed="false">Larivaar</button>
+      </div>
+
+      <section class="card" id="line-card">
+        <div class="listen-bar">
+          <button class="listen" id="listen" aria-label="Listen to the correct pronunciation"></button>
+          <button class="listen" id="listen-slow" aria-label="Listen slowly"></button>
+          <span class="listen-note" id="listen-note">Computer voice · always confirm with a Giani</span>
+        </div>
+        <div class="line" id="line" lang="pa"></div>
+        <p class="meaning" id="meaning"></p>
+      </section>
+
+      <div class="controls">
+        <button class="nav-btn" id="prev" aria-label="Previous line">←</button>
+        <button class="record" id="record" aria-label="Start reciting">
+          <span class="record-ring" aria-hidden="true"></span>
+          <span class="record-icon" id="record-icon" aria-hidden="true"></span>
+        </button>
+        <button class="nav-btn" id="next" aria-label="Next line">→</button>
+      </div>
+      <div class="record-hint" id="record-hint">Tap to start, recite the line, tap again to finish</div>
+      <div class="voice" id="voice" hidden></div>
+      <div class="time-bar" id="time-bar" hidden><span></span></div>
+      <canvas class="wave" id="wave" width="480" height="56" aria-hidden="true"></canvas>
+
+      <section class="result" id="result" aria-live="polite" hidden>
+        <div class="score">
+          <svg viewBox="0 0 36 36" class="ring" aria-hidden="true">
+            <circle cx="18" cy="18" r="15.9" class="ring-bg"></circle>
+            <circle cx="18" cy="18" r="15.9" class="ring-fg" id="ring-fg"></circle>
+          </svg>
+          <div class="score-num" id="score-num"></div>
+        </div>
+        <div class="verdict">
+          <div class="verdict-title" id="verdict-title"></div>
+          <div class="verdict-sub" id="verdict-sub"></div>
+          <div class="legend">
+            <span class="dot correct"></span>correct
+            <span class="dot unclear"></span>unclear
+            <span class="dot wrong"></span>wrong
+            <span class="dot missed"></span>missed
+          </div>
+        </div>
+        <button class="play play-all" id="play-all">▶ Hear full recording</button>
+      </section>
+
+      <section class="detail" id="detail" hidden></section>
+      <div class="error" id="error" role="alert" hidden></div>
+
+      <section class="pauri" aria-labelledby="pauri-title">
+        <h2 class="pauri-title" id="pauri-title"></h2>
+        <ol class="pauri-lines" id="pauri-lines"></ol>
+      </section>
+    </main>
+  </div>
+
+  <footer class="foot">Gurbani text, transliteration and translation from <a href="https://banidb.com" target="_blank" rel="noopener">BaniDB</a>. A practice aid; learn Santhya from a Giani.</footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

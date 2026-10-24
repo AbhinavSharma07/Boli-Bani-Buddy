@@ -4,4 +4,9 @@ transformers
 numpy
 scipy
 soundfile
+fastapi
+uvicorn
+python-multipart
+gTTS
 pytest
+httpx

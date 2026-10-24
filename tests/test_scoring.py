@@ -4,14 +4,14 @@ import pytest
 from bolibani.align import AlignmentError, ctc_viterbi, greedy_decode
 from bolibani.gurmukhi import normalize
 from bolibani.pronounce import pronounce_line
-from bolibani.scoring import score_log_probs
+from bolibani.scoring import ends_mid_speech, score_log_probs
 
-CHARS = list("ਆਦਿਸਚੁਜੁਗਾਨਾਮਕਰਤਪੁਰਖਹੋਇਓਅੰ")
+CHARS = list("ਆਦਿਸਚੁਜੁਗਾਨਾਮਕਰਤਪੁਰਖਹੋਇਓਅੰਏੱਲਂੀਈਣੂ")
 
 
 class FakeModel:
     def __init__(self):
-        self.vocab = {"<pad>": 0, "|": 1}
+        self.vocab = {"<pad>": 0, "|": 1, '"': 2, "x": 3}
         for ch in CHARS:
             self.vocab.setdefault(ch, len(self.vocab))
         self.blank = 0
@@ -112,6 +112,111 @@ def test_skipped_word(model):
     result = score_log_probs(model.emissions("ਸਤ ਨਾਮ ਪੁਰਖ"), words, model)
     assert result.words[2].status == "missed"
     assert result.words[3].status == "correct"
+
+
+def test_noise_symbols_do_not_count_as_heard(model):
+    words = pronounce_line("ਸਤਿ ਨਾਮੁ")
+    lp = model.emissions("ਸਤ ਨਾਮ")
+    noise = model.emissions('" x')
+    result = score_log_probs(np.concatenate([noise, lp]), words, model)
+    assert result.heard == "ਸਤ ਨਾਮ"
+    assert all('"' not in w.heard and "x" not in w.heard for w in result.words)
+
+
+@pytest.mark.parametrize("expected, said", [
+    ("ਲਾਇ", "ਲਾਏ"),
+    ("ਸਚੁ", "ਸੱਚ"),
+    ("ਸੰਤ", "ਸਂਤ"),
+    ("ਸਤਿ ਨਾਮੁ ਕਰਤਾ", "ਸਤ ਨਾਮ ਕਰਤੀ"),
+])
+def test_same_sound_spellings_count_as_correct(model, expected, said):
+    result = score_log_probs(model.emissions(said), pronounce_line(expected), model)
+    assert statuses(result) == ["correct"] * len(result.words)
+
+
+def test_one_wrong_sound_is_partial_credit(model):
+    result = score_log_probs(model.emissions("ਕਰਤਾ"), pronounce_line("ਕਰਤਾ"), model)
+    partial = score_log_probs(model.emissions("ਕਰਦਾ"), pronounce_line("ਕਰਤਾ"), model)
+    assert result.words[0].score == 100
+    assert 40 <= partial.words[0].score < 100
+
+
+LONG_LINE = "ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ"
+
+
+def test_unrelated_speech_is_not_this_line(model):
+    result = score_log_probs(model.emissions("ਲਾਏ ਹੋਈ ਓਅੰ ਖਰਾ ਮੀਲ ਲੂਣ ਕੀਲ ਗੋਹ"), pronounce_line(LONG_LINE), model)
+    assert result.off_target and not result.partial
+    assert result.score == 0
+    assert {w.status for w in result.words} == {"missed"}
+
+
+def test_silence_is_not_this_line(model):
+    silence = np.log(np.full((80, len(model.vocab)), 0.01))
+    silence[:, model.blank] = np.log(0.9)
+    result = score_log_probs(silence, pronounce_line(LONG_LINE), model)
+    assert result.off_target
+    assert result.score == 0
+
+
+def test_first_part_only_is_partial(model):
+    result = score_log_probs(model.emissions("ਸਤ ਨਾਮ ਕਰਤਾ"), pronounce_line(LONG_LINE), model)
+    assert result.partial and not result.off_target
+    assert [w.status for w in result.words[:3]] == ["correct"] * 3
+    assert {w.status for w in result.words[4:]} == {"missed"}
+
+
+def test_start_of_long_line_is_partial(model):
+    line = "ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ਹੋਈ ਲੂਣ ਕੀਲ ਗੋਹ ਮੀਲ ਖਰਾ ਨਾਮੁ ਕਰਤਾ"
+    result = score_log_probs(model.emissions("ਸਤ ਨਾਮ ਕਰਤਾ"), pronounce_line(line), model)
+    assert result.coverage < 0.25
+    assert result.partial and not result.off_target
+    assert [w.status for w in result.words[:3]] == ["correct"] * 3
+
+
+def test_too_little_heard(model):
+    result = score_log_probs(model.emissions("ਸਤ"), pronounce_line(LONG_LINE), model)
+    assert result.off_target and result.too_little
+
+
+def test_different_speech_is_not_too_little(model):
+    result = score_log_probs(model.emissions("ਲਾਏ ਹੋਈ ਓਅੰ ਖਰਾ ਮੀਲ ਲੂਣ ਕੀਲ ਗੋਹ"), pronounce_line(LONG_LINE), model)
+    assert result.off_target and not result.too_little
+
+
+def test_ends_mid_speech():
+    t = np.arange(16000 * 3) / 16000
+    voice = 0.2 * np.sin(2 * np.pi * 200 * t)
+    trailing_silence = voice.copy()
+    trailing_silence[-4000:] = 0
+    assert ends_mid_speech(voice)
+    assert not ends_mid_speech(trailing_silence)
+    assert not ends_mid_speech(np.zeros(16000 * 3))
+
+
+def test_cut_off_last_word_is_not_counted_wrong(model):
+    lp = model.emissions("ਸਤ ਨਾਮ ਕਰਤਾ ਪ")[:-2]
+    words = pronounce_line("ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ")
+    plain = score_log_probs(lp, words, model)
+    cut = score_log_probs(lp, words, model, cut_off=True)
+    assert plain.words[3].status != "correct"
+    assert cut.cut_off
+    assert cut.words[3].status == "cut" and cut.words[3].score is None
+    assert statuses(cut)[:3] == ["correct"] * 3
+    assert cut.score > plain.score
+
+
+def test_cut_off_ignored_when_last_word_correct(model):
+    lp = model.emissions("ਸਤ ਨਾਮ ਕਰਤਾ ਪੁਰਖ")
+    result = score_log_probs(lp, pronounce_line("ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ"), model, cut_off=True)
+    assert not result.cut_off
+    assert statuses(result) == ["correct"] * 4
+
+
+def test_full_line_is_neither(model):
+    result = score_log_probs(model.emissions("ਸਤ ਨਾਮ ਕਰਤਾ ਪੁਰਖ ਆਦ ਸਚ ਜੁਗਾਦ ਸਚ"), pronounce_line(LONG_LINE), model)
+    assert not result.off_target and not result.partial
+    assert result.coverage == 1.0
 
 
 def test_exception_word_is_scored_by_spoken_form(model):

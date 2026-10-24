@@ -1,3 +1,4 @@
+import difflib
 from dataclasses import asdict, dataclass
 
 import numpy as np
@@ -7,10 +8,19 @@ from .align import AlignmentError, ctc_viterbi, greedy_decode
 from .gurmukhi import normalize
 from .pronounce import explain, pronounce_line
 
-GOOD = 70
+GOOD = 60
 UNCLEAR = 40
-WRITTEN_FORM_MARGIN = 2.0
+WRITTEN_FORM_MARGIN = 0.5
 MISSED_HEARD_RATIO = 0.5
+ON_LINE_COVERAGE = 0.45
+PARTIAL_COVERAGE = 0.25
+PARTIAL_PRECISION = 0.65
+START_COVERAGE = 0.55
+START_MIN_SOUNDS = 6
+LITTLE_HEARD = 0.35
+SPEECH_RMS = 0.01
+CUT_RATIO = 0.5
+CUT_WINDOW = 0.6
 
 
 @dataclass
@@ -33,24 +43,73 @@ class LineResult:
     words: list
     heard: str
     duration: float
+    coverage: float = 1.0
+    off_target: bool = False
+    partial: bool = False
+    too_little: bool = False
+    cut_off: bool = False
 
     def to_dict(self):
         return asdict(self)
 
 
+SAME_SOUND = ["ੰਂ", "ਇਈਏ", "ਉਊਓ", "ਿੀ", "ੁੂ"]
+UNSCORED = "ੱ"
+
+
+class SoundMap:
+    def __init__(self, model):
+        self.canonical = {}
+        self.groups = []
+        for group in SAME_SOUND:
+            ids = [model.vocab[c] for c in group if c in model.vocab]
+            if ids:
+                self.groups.append(ids)
+                for i in ids:
+                    self.canonical[i] = ids[0]
+        self.silent = [model.vocab[c] for c in UNSCORED if c in model.vocab]
+        if model.word_sep is not None:
+            self.silent.append(model.word_sep)
+
+    def merge(self, log_probs, blank):
+        lp = log_probs.copy()
+        for ids in self.groups:
+            if len(ids) > 1:
+                lp[:, ids[0]] = np.logaddexp.reduce(log_probs[:, ids], axis=1)
+                lp[:, ids[1:]] = -np.inf
+        if self.silent:
+            lp[:, blank] = np.logaddexp.reduce(log_probs[:, [blank, *self.silent]], axis=1)
+            lp[:, self.silent] = -np.inf
+        return lp
+
+
+_sound_maps = {}
+
+
+def sound_map(model):
+    if id(model) not in _sound_maps:
+        _sound_maps[id(model)] = SoundMap(model)
+    return _sound_maps[id(model)]
+
+
 def encode(text, model):
+    sounds = sound_map(model)
     ids = []
     for ch in normalize(text):
-        if ch == " ":
-            if model.word_sep is not None:
-                ids.append(model.word_sep)
-        elif ch in model.vocab:
-            ids.append(model.vocab[ch])
+        i = model.vocab.get(ch)
+        if i is None or i in sounds.silent:
+            continue
+        ids.append(sounds.canonical.get(i, i))
     return ids
 
 
+def _gurmukhi(ch):
+    return "਀" <= ch <= "੿"
+
+
 def decode(ids, model):
-    return "".join(" " if i == model.word_sep else model.id_to_char.get(i, "") for i in ids).strip()
+    chars = (" " if i == model.word_sep else model.id_to_char.get(i, "") for i in ids)
+    return " ".join("".join(c for c in chars if c == " " or _gurmukhi(c)).split())
 
 
 def _gop(log_probs, frames, token):
@@ -61,19 +120,10 @@ def _gop(log_probs, frames, token):
 def _plan(words, model):
     targets, owner = [], []
     for i, w in enumerate(words):
-        ids = [t for t in encode(w.spoken, model) if t != model.word_sep]
+        ids = encode(w.spoken, model)
         targets.extend(ids)
         owner.extend([i] * len(ids))
     return targets, owner
-
-
-def _merge_separator(log_probs, model):
-    if model.word_sep is None:
-        return log_probs
-    lp = log_probs.copy()
-    lp[:, model.blank] = np.logaddexp(lp[:, model.blank], lp[:, model.word_sep])
-    lp[:, model.word_sep] = -np.inf
-    return lp
 
 
 def _prefers_written(word, log_probs, region, model):
@@ -102,23 +152,83 @@ def _tip(word, status, issue, heard):
     return None
 
 
-def score_log_probs(raw_log_probs, words, model):
-    log_probs = _merge_separator(raw_log_probs, model)
+def _heard_ids(log_probs, model):
+    return [t for t in greedy_decode(log_probs, model.blank) if _gurmukhi(model.id_to_char.get(t, ""))]
+
+
+def overlap(expected, heard):
+    if not expected:
+        return 1.0, 1.0
+    blocks = difflib.SequenceMatcher(None, expected, heard, autojunk=False).get_matching_blocks()
+    matched = sum(b.size for b in blocks)
+    return matched / len(expected), matched / len(heard) if heard else 0.0
+
+
+def _starts_line(words, model, heard):
+    for k in range(1, len(words) + 1):
+        prefix, _ = _plan(words[:k], model)
+        if len(prefix) < START_MIN_SOUNDS:
+            continue
+        cov, prec = overlap(prefix, heard)
+        if cov >= START_COVERAGE and prec >= PARTIAL_PRECISION:
+            return True
+    return False
+
+
+def _said_prefix(words, model, heard, matched_full):
+    for k in range(1, len(words) + 1):
+        prefix, _ = _plan(words[:k], model)
+        if overlap(prefix, heard)[0] * len(prefix) >= 0.9 * matched_full:
+            return k
+    return len(words)
+
+
+def ends_mid_speech(audio, sample_rate=16000):
+    win = sample_rate // 10
+    n = len(audio) // win
+    if n < 5:
+        return False
+    rms = np.sqrt(np.mean(np.asarray(audio[: n * win], dtype=np.float64).reshape(n, win) ** 2, axis=1))
+    speech = np.percentile(rms, 75)
+    return speech > SPEECH_RMS and rms[-1] > CUT_RATIO * speech
+
+
+def score_log_probs(raw_log_probs, words, model, cut_off=False):
+    log_probs = sound_map(model).merge(raw_log_probs, model.blank)
     T = log_probs.shape[0]
     targets, owner = _plan(words, model)
+    heard_all = _heard_ids(log_probs, model)
+    line_coverage, precision = overlap(targets, heard_all)
+    partial = off_target = False
+    if line_coverage < ON_LINE_COVERAGE:
+        partial = (line_coverage >= PARTIAL_COVERAGE and precision >= PARTIAL_PRECISION) or _starts_line(words, model, heard_all)
+        off_target = not partial
+    too_little = off_target and len(heard_all) < LITTLE_HEARD * len(targets)
+
+    said = len(words)
+    if partial:
+        said = _said_prefix(words, model, heard_all, line_coverage * len(targets))
+    elif off_target:
+        said = 0
+    if said < len(words):
+        targets, owner = _plan(words[:said], model)
     frame_token, _ = ctc_viterbi(log_probs, targets, model.blank)
 
     token_frames = [np.flatnonzero(frame_token == k) for k in range(len(targets))]
     owner = np.array(owner)
     results = []
     for i, w in enumerate(words):
+        if i >= said and encode(w.spoken, model):
+            end_s = round(T * FRAME_SECONDS, 2)
+            results.append(WordResult(i, w.text, w.spoken, 0, "missed", end_s, end_s, "", None, _tip(w, "missed", None, "")))
+            continue
         toks = np.flatnonzero(owner == i)
         if len(toks) == 0:
             results.append(WordResult(i, w.text, w.spoken, None, "unchecked", 0.0, 0.0, ""))
             continue
         first, last = token_frames[toks[0]], token_frames[toks[-1]]
         start, end = int(first[0]), int(last[-1]) + 1
-        score = int(round(100 * np.exp(np.mean([_gop(log_probs, token_frames[k], targets[k]) for k in toks]))))
+        score = int(round(np.mean([100 * np.exp(_gop(log_probs, token_frames[k], targets[k])) for k in toks])))
 
         before = toks[0] - 1
         after = toks[-1] + 1
@@ -126,7 +236,7 @@ def score_log_probs(raw_log_probs, words, model):
             int(token_frames[before][-1]) + 1 if before >= 0 else 0,
             int(token_frames[after][0]) if after < len(targets) else T,
         )
-        heard_ids = greedy_decode(log_probs[region], model.blank)
+        heard_ids = _heard_ids(log_probs[region], model)
         if heard_ids and before >= 0 and heard_ids[0] == targets[before] != targets[toks[0]]:
             heard_ids = heard_ids[1:]
         if heard_ids and after < len(targets) and heard_ids[-1] == targets[after] != targets[toks[-1]]:
@@ -145,18 +255,45 @@ def score_log_probs(raw_log_probs, words, model):
             status = "unclear"
         else:
             status = "wrong"
+        if status in ("correct", "unclear") and not set(heard_ids) & {targets[k] for k in toks}:
+            status = "wrong" if heard_ids else "missed"
+            score = min(score, UNCLEAR - 1)
         results.append(WordResult(
             i, w.text, w.spoken, score, status,
             round(start * FRAME_SECONDS, 2), round(end * FRAME_SECONDS, 2),
             heard, issue, _tip(w, status, issue, heard),
         ))
 
+    if off_target:
+        for r in results:
+            if r.score is not None:
+                r.score, r.status, r.issue, r.tip = 0, "missed", None, None
+    elif partial:
+        for r in results[said:]:
+            if r.score is not None:
+                r.tip = f"You stopped before '{r.spoken}'. Recite the whole line."
+    cut = False
+    if cut_off and not off_target:
+        duration = T * FRAME_SECONDS
+        for r in reversed(results):
+            if r.score is None and r.status == "unchecked":
+                continue
+            if r.status == "correct" or r.end < duration - CUT_WINDOW:
+                break
+            r.score, r.status, r.issue = None, "cut", None
+            r.tip = "The recording stopped before this word was finished. Tap the button a moment after the last word."
+            cut = True
     scored = [r.score for r in results if r.score is not None]
     return LineResult(
         score=int(round(np.mean(scored))) if scored else 0,
         words=results,
         heard=decode(greedy_decode(raw_log_probs, model.blank), model),
         duration=round(T * FRAME_SECONDS, 2),
+        coverage=round(line_coverage, 2),
+        off_target=off_target,
+        partial=partial,
+        too_little=too_little,
+        cut_off=cut,
     )
 
 
@@ -169,4 +306,4 @@ class Scorer:
 
     def score(self, audio, line):
         words = pronounce_line(line) if isinstance(line, str) else list(line.words)
-        return score_log_probs(self.model.log_probs(audio), words, self.model)
+        return score_log_probs(self.model.log_probs(audio), words, self.model, cut_off=ends_mid_speech(audio))

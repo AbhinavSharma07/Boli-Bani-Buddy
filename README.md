@@ -14,7 +14,7 @@ student's recitation against that form.
 |---|---|---|
 | 1 | Gurbani data (BaniDB) + pronunciation rules engine | done |
 | 2 | Speech scoring: Punjabi speech model + forced alignment against the spoken form, per-word scores | done (thresholds need tuning on real recordings) |
-| 3 | Web app: show line, record, highlight words, play/explain corrections | |
+| 3 | Web app: show line, record, highlight words, play/explain corrections | done |
 | 4 | Student progress, scores and streaks; more Banis | |
 
 ## Pronunciation rules
@@ -43,13 +43,83 @@ exceptions list should be reviewed by a Giani before use in teaching.
    the model's best guess over the frames they occupy (0–100).
 4. For words a rule changed (ਨਾਮੁ → ਨਾਮ), the written form is also tried on the same audio. If it
    fits better, the student read the grammar marker aloud and gets the rule as the correction.
-5. Each word gets a status (`correct` ≥ 70, `unclear` ≥ 40, `wrong`, `missed`), its start/end
+5. Each word gets a status (`correct` ≥ 60, `unclear` ≥ 40, `wrong`, `missed`), its start/end
    time, what was heard there, and a tip.
+
+Scoring compares sounds, not spellings. The speech model writes what it hears in modern Punjabi
+spelling (ਲਾਇ → ਲਾਏ, ਸਚ → ਸੱਚ), so tippi/bindi count as one nasal, addak is ignored, and
+ਿ/ੀ, ੁ/ੂ, ਇ/ਈ/ਏ, ਉ/ਊ/ਓ count as the same sound. A word's score is the average over its sounds,
+so one wrong sound gives partial credit.
+
+Before scoring words, the recitation is checked against the line as a whole: the free
+transcription is compared with the expected sounds. Unrelated speech, another line, silence and
+noise are answered with "That didn't sound like this line" (score 0, no word marked correct by
+chance); a recording with very few sounds gets "We only heard a little"; a recitation that matches
+the start of the line is scored as partial, with the unsaid words marked missed.
+
+Thresholds were tuned on synthetic recitations of 70 Japji Sahib lines (computer voice, read
+correctly and read as written): 90% of correctly read words are marked correct, no correctly
+read word is told it read a silent matra aloud, and 65% of silent matras read aloud are caught.
+Real voices, especially children's, still need to be checked.
 
 The model is about 3.9 GB, downloads on first use to the Hugging Face cache, and runs on CPU.
 Another wav2vec2 CTC model can be used with `--model <id> --lang ""`.
 
-## Usage
+## Listening
+
+`Listen` and `Slowly` read the line aloud, word by word highlighting as it speaks. Tapping a word
+offers its correct pronunciation, slowly, and the student's own recording of it. Voices are given
+the spoken form from the rules engine (ਨਾਮ, not ਨਾਮੁ).
+
+| Voice | | Japji Sahib words passing (first 40 lines) |
+|---|---|---|
+| `google` | Google Translate's Punjabi voice via [gTTS](https://pypi.org/project/gTTS/); needs internet once per line | 81% |
+| `mms` | Meta's [mms-tts-pan](https://huggingface.co/facebook/mms-tts-pan), offline, 145 MB | 63% |
+
+Computer voices mispronounce many Gurbani words, so nothing is played unless it has been checked.
+`python scripts/check_voice.py <bani> --source google|mms` synthesises every line, scores it with
+the speech model like a student's recitation, and records the result in `data/voice/<bani>.json`.
+A word's clip is cut from its line (words said alone come out garbled) and is offered only if it
+scored at least 80 there; `Listen` is offered only when every word of the line scored at least 70.
+Google is tried first, then Meta; everything else says "Ask your Giani". Generated audio is cached
+in `cache/tts/`.
+
+gTTS uses Google Translate's unofficial endpoint and is meant for development only. Before real
+students use the app, switch to the official Google Cloud Text-to-Speech API (its free tier covers
+a whole Bani). Recordings by a Giani remain the real fix.
+
+Both MMS models are licensed **CC-BY-NC 4.0** (non-commercial use only).
+
+## Web app
+
+```bash
+python -m bolibani.server
+```
+
+Open http://127.0.0.1:8000. Pick a pauri, tap the record button, recite the line, tap again.
+Each word turns green, amber, red or grey. Tap a word to see how it is read, the rule behind it,
+what was heard, and to replay your own recording of that word. The first check after starting the
+server loads the speech model; the very first time this includes the 3.9 GB download.
+
+- `Hints` underlines words whose spoken form differs from the written form
+- `Roman` shows the transliteration under each word
+- `Meaning` shows the English translation
+- `Larivaar` shows the line without spaces, as in the Guru Granth Sahib
+- Keyboard: `Space` record/stop, `←` `→` previous/next line
+
+`python -m bolibani.server --save recordings` keeps every recording with its result, for tuning
+the scoring thresholds. `--preload` loads the speech model at startup instead of on the first check.
+
+| Endpoint | |
+|---|---|
+| `GET /api/banis` | available Banis |
+| `GET /api/banis/{slug}` | sections (Mangal, Pauri 1…, Salok) with lines and words |
+| `GET /api/rules` | rule explanations |
+| `GET /api/status` | whether the speech and voice models are loaded |
+| `GET /api/speak?bani=&line=[&word=][&slow=true]` | correct pronunciation as WAV |
+| `POST /api/score` | form fields `bani`, `line`, `audio` (WAV/FLAC/OGG) → per-word result |
+
+## Command line
 
 ```bash
 pip install -r requirements.txt
@@ -69,7 +139,8 @@ python scripts/fetch_bani.py 2 japji_sahib
 ## Layout
 
 ```
-bolibani/        gurmukhi text, rules engine, bani loader, alignment, acoustic model, scoring, CLIs
+bolibani/        gurmukhi text, rules engine, bani loader, alignment, acoustic model, scoring, server, CLIs
+web/             browser app (no build step)
 data/banis/      Bani text from BaniDB
 data/pronunciation_exceptions.json
 scripts/         data fetching
