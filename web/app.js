@@ -9,6 +9,8 @@ const VOICE_LEVEL = 0.12;
 const SILENCE_WARN_MS = 1500;
 const TAIL_MS = 600;
 const DAILY_GOAL = 10;
+const WORD_GAP = 0.12;
+const MISSING_WORD = 0.7;
 const CLEAR = 80;
 const SVG = (body, size = 16) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 const ICONS = {
@@ -267,13 +269,53 @@ function followAlong(words) {
     }
     if (i === current) return;
     current = i;
-    document.querySelectorAll("#line .word").forEach((node, k) => node.classList.toggle("speaking", k === i));
+    highlightSpeaking(i, false);
+  };
+}
+
+function highlightSpeaking(i, missing) {
+  document.querySelectorAll("#line .word").forEach((node, k) => {
+    node.classList.toggle("speaking", k === i && !missing);
+    node.classList.toggle("speaking-missing", k === i && missing);
+  });
+}
+
+function wordsBuffer(l, slow, segments) {
+  return async (ctx) => {
+    const parts = await Promise.all(l.words.map((w, i) => (w.voice || [])[slow ? 1 : 0]
+      ? voiceBuffer({ line: l.id, word: i, ...(slow ? { slow: true } : {}) })(ctx)
+      : null));
+    const gap = Math.round(ctx.sampleRate * WORD_GAP);
+    const hole = Math.round(ctx.sampleRate * MISSING_WORD);
+    let total = 0;
+    const spans = parts.map((b) => {
+      const span = [total, total + (b ? b.length : hole)];
+      total = span[1] + gap;
+      return span;
+    });
+    const out = ctx.createBuffer(1, total, ctx.sampleRate);
+    parts.forEach((b, i) => b && out.copyToChannel(b.getChannelData(0), 0, spans[i][0]));
+    segments.push(...spans.map(([a, z], i) => ({ from: a / total, to: z / total, missing: !parts[i] })));
+    return out;
   };
 }
 
 function listenLine(button, slow) {
   const l = line();
-  playBuffer(button, voiceBuffer({ line: l.id, ...(slow ? { slow: true } : {}) }), { onTick: followAlong(l.words) });
+  if ((l.voice || [])[slow ? 1 : 0]) {
+    playBuffer(button, voiceBuffer({ line: l.id, ...(slow ? { slow: true } : {}) }), { onTick: followAlong(l.words) });
+    return;
+  }
+  const segments = [];
+  let current = -2;
+  playBuffer(button, wordsBuffer(l, slow, segments), {
+    onTick: (progress) => {
+      const i = progress == null ? -1 : segments.findIndex((s) => progress >= s.from && progress < s.to);
+      if (i === current) return;
+      current = i;
+      highlightSpeaking(i, i >= 0 && segments[i].missing);
+    },
+  });
 }
 
 function drawWave() {
@@ -432,7 +474,8 @@ function renderLine() {
     l.words.forEach((w, i) => {
       const r = state.result && state.result.words[i];
       const close = r && r.status === "correct" && r.score < CLEAR;
-      const cls = ["word", w.rules.length ? "hint" : "", r ? r.status : "", close ? "close" : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : ""];
+      const noVoice = !(l.voice || [])[0] && !(w.voice || [])[0];
+      const cls = ["word", w.rules.length ? "hint" : "", noVoice ? "voiceless" : "", r ? r.status : "", close ? "close" : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : ""];
       box.append(el("button", {
         class: cls.filter(Boolean).join(" "),
         style: r && state.fresh ? `animation-delay:${i * 70}ms` : "",
@@ -445,11 +488,22 @@ function renderLine() {
   }
   $("meaning").textContent = state.opts.meaning ? l.translation || "" : "";
   const [voiceNormal, voiceSlow] = l.voice || [false, false];
-  $("listen").hidden = !voiceNormal;
-  $("listen-slow").hidden = !voiceSlow;
-  $("listen-note").textContent = voiceNormal || voiceSlow
-    ? "Computer voice · always confirm with a Giani"
-    : "The computer voice can't read this whole line correctly yet. Tap a word to hear it, or ask your Giani.";
+  const someWords = (s) => l.words.some((w) => (w.voice || [])[s]);
+  const canNormal = voiceNormal || someWords(0);
+  const canSlow = voiceSlow || someWords(1);
+  $("listen").hidden = !canNormal;
+  $("listen-slow").hidden = !canSlow;
+  if (player.button !== $("listen")) $("listen").innerHTML = `${ICONS.speaker} ${voiceNormal ? "Listen" : "Listen word by word"}`;
+  const silent = voiceNormal ? [] : l.words.filter((w) => !(w.voice || [])[0]).map((w) => w.text);
+  const named = silent.length <= 3 ? silent.join(", ") : `${silent.length} words`;
+  $("listen-note").replaceChildren(!canNormal && !canSlow
+    ? "The computer voice can't say this line correctly yet. Ask your Giani."
+    : l.recited_by
+      ? `Recited by ${l.recited_by}`
+      : voiceNormal
+      ? "Computer voice · always confirm with a Giani"
+      : el("span", {}, "Computer voice skips ", el("b", { lang: "pa" }, named),
+          ` (it can't say ${silent.length === 1 ? "it" : "them"} correctly yet). Ask your Giani for ${silent.length === 1 ? "this word" : "these words"}.`));
 
   const first = state.sec === 0 && state.idx === 0;
   const last = state.sec === sections().length - 1 && state.idx === s.lines.length - 1;

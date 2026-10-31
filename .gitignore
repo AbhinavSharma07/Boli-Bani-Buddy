@@ -6,4 +6,5 @@ __pycache__/
 samples/
 recordings/
 cache/
-progress.db
+progress*.db
+recitation/

@@ -6,6 +6,7 @@ from pathlib import Path
 
 DEFAULT_TTS_MODEL = "facebook/mms-tts-pan"
 CACHE_DIR = Path(__file__).resolve().parent.parent / "cache" / "tts"
+RECORDED_DIR = Path(__file__).resolve().parent.parent / "recitation" / "clips"
 NORMAL_RATE = 1.0
 SLOW_RATE = 0.7
 CLIP_PAD_BEFORE = 0.06
@@ -94,4 +95,21 @@ class GoogleVoice(CachedVoice):
         return _to_wav(audio, sr)
 
 
-VOICES = {"google": GoogleVoice, "mms": MmsVoice}
+class RecordedVoice(CachedVoice):
+    model_id = "giani"
+
+    def __init__(self, cache_dir=RECORDED_DIR):
+        super().__init__(cache_dir)
+
+    def _key(self, text, rate):
+        return hashlib.sha1(text.encode()).hexdigest()
+
+    def synthesize(self, text, rate=NORMAL_RATE):
+        raise FileNotFoundError("No recording of this line")
+
+    def save(self, text, audio, sample_rate):
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        (self.cache_dir / f"{self._key(text, NORMAL_RATE)}.wav").write_bytes(_to_wav(audio, sample_rate))
+
+
+VOICES = {"giani": RecordedVoice, "google": GoogleVoice, "mms": MmsVoice}

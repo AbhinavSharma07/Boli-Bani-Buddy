@@ -24,7 +24,7 @@ def checks(tmp_path, monkeypatch):
     (tmp_path / "test_bani.json").write_text(json.dumps(data), encoding="utf-8")
     monkeypatch.setattr(voice, "VOICE_DIR", tmp_path)
     voice._checks.cache_clear()
-    yield voice.VoiceChecks()
+    yield voice.VoiceChecks(["google", "mms"])
     voice._checks.cache_clear()
 
 
@@ -57,3 +57,43 @@ def test_reads_single_voice_file(tmp_path, monkeypatch):
     voice._checks.cache_clear()
     assert voice.VoiceChecks().word_clip("old_bani", 5, 0) == ("mms", 0.1, 0.4)
     voice._checks.cache_clear()
+
+
+def test_giani_then_meta_voice_by_default():
+    assert voice.SOURCES == ["giani", "mms", "google"]
+
+
+def test_giani_recording_is_used_wherever_it_has_the_line(tmp_path, monkeypatch):
+    computer = {"sources": {"mms": {"lines": {
+        "3": line_checks([[95, 0.1, 0.4], [95, 0.5, 0.9]], []),
+        "4": line_checks([[95, 0.1, 0.4]], []),
+    }}}}
+    giani = {"sources": {"giani": {"voice_model": "Giani Test Singh", "lines": {
+        "3": line_checks([[90, 0.2, 0.6], [0, 0.7, 1.1]], [[90, 0.2, 0.6], [0, 0.7, 1.1]]),
+    }}}}
+    (tmp_path / "voice").mkdir()
+    (tmp_path / "voice" / "b.json").write_text(json.dumps(computer), encoding="utf-8")
+    (tmp_path / "b.json").write_text(json.dumps(giani), encoding="utf-8")
+    monkeypatch.setattr(voice, "VOICE_DIR", tmp_path / "voice")
+    monkeypatch.setattr(voice, "RECITATION_DIR", tmp_path)
+    voice._checks.cache_clear()
+    checks = voice.VoiceChecks()
+    assert checks.line_source("b", 3) == "giani"
+    assert checks.reciter("b", 3) == "Giani Test Singh"
+    assert checks.word_clip("b", 3, 1) == ("giani", 0.7, 1.1)
+    assert checks.line_source("b", 4) == "mms"
+    assert checks.reciter("b", 4) is None
+    voice._checks.cache_clear()
+
+
+def test_recorded_voice_plays_saved_clip_at_any_rate(tmp_path):
+    import numpy as np
+
+    from bolibani.speech import SLOW_RATE, RecordedVoice
+
+    recorded = RecordedVoice(tmp_path)
+    with pytest.raises(FileNotFoundError):
+        recorded.wav("ਸਚ")
+    recorded.save("ਸਚ", np.zeros(1600, dtype=np.float32), 16000)
+    assert recorded.wav("ਸਚ") == recorded.wav("ਸਚ", SLOW_RATE)
+    assert recorded.clip("ਸਚ", 0.02, 0.05)[:4] == b"RIFF"

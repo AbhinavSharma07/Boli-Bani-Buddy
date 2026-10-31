@@ -99,7 +99,8 @@ Computer voices mispronounce many Gurbani words, so nothing is played unless it 
 the speech model like a student's recitation, and records the result in `data/voice/<bani>.json`.
 A word's clip is cut from its line (words said alone come out garbled) and is offered only if it
 scored at least 80 there; `Listen` is offered only when every word of the line scored at least 70.
-Google is tried first, then Meta; everything else says "Ask your Giani". Generated audio is cached
+A Giani's recitation is used first if there is one (below), then Meta's voice (it sounds more natural for Gurbani), then Google's; everything else
+says "Ask your Giani". Generated audio is cached
 in `cache/tts/`.
 
 gTTS uses Google Translate's unofficial endpoint and is meant for development only. Before real
@@ -107,6 +108,25 @@ students use the app, switch to the official Google Cloud Text-to-Speech API (it
 a whole Bani). Recordings by a Giani remain the real fix.
 
 Both MMS models are licensed **CC-BY-NC 4.0** (non-commercial use only).
+
+### A Giani's recitation
+
+A recording of a Giani reciting the whole Bani replaces the computer voices wherever it can:
+
+```bash
+python scripts/import_recitation.py japji_sahib japji.mp3 --name "Giani ..."
+```
+
+It listens to the recording (about a minute per five minutes of audio), finds each line in order,
+cuts it out, and scores it like a student's recitation. Every line found plays in the reciter's
+voice, words included: the reciter is the authority, and words the checker cannot confirm are
+usually just said fast. When a line occurs more than once, the take with the most clear words is kept.
+Lines are found eight at a time between their neighbours, so talk, repeats or a pause between lines
+do not matter. The recording must start before the first line and contain the lines in order.
+Students see "Recited by ..." under the line; lines not found still use the computer voice.
+
+The clips and their checks are written to `recitation/`, which is not committed: use only a
+recording you have permission to use, and ask the reciter before the app goes public.
 
 ## Web app
 
@@ -155,7 +175,7 @@ the scoring thresholds. `--preload` loads the speech model at startup instead of
 ## Command line
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 python -m bolibani --section 2
 python -m bolibani --text "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥"
 python -m bolibani.score recording.wav --line 14
@@ -170,6 +190,20 @@ python scripts/fetch_bani.py 2 japji_sahib --numbered Pauri
 python scripts/check_voice.py japji_sahib --source google --pause 1
 ```
 
+## Sharing (Tailscale Funnel)
+
+The app runs on this computer; [Tailscale Funnel](https://tailscale.com/kb/1223/funnel) gives it a
+public HTTPS link. Viewers need nothing installed, and the link works only while the computer is on.
+
+```bash
+python -m bolibani.server --preload --private --db progress-public.db
+tailscale funnel --bg 8000              # prints https://<machine>.<tailnet>.ts.net
+tailscale funnel --https=443 off        # stop sharing
+```
+
+`--private` keeps each visitor's student names to their own browser; a separate database keeps
+visitors' progress apart from your own.
+
 ## Layout
 
 ```
@@ -177,8 +211,9 @@ bolibani/        gurmukhi text, rules engine, bani loader, alignment, acoustic m
 web/             browser app (no build step)
 data/banis/      Bani text from BaniDB, with tradition flags per line
 data/voice/      which computer-voice clips passed the check
+recitation/      a Giani's recitation cut into checked line clips (not committed)
 data/pronunciation_exceptions.json
-scripts/         data fetching, voice checking
+scripts/         data fetching, voice checking, importing a recitation
 tests/
 ```
 

@@ -2,10 +2,14 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-VOICE_DIR = Path(__file__).resolve().parent.parent / "data" / "voice"
-SOURCES = ["google", "mms"]
+ROOT = Path(__file__).resolve().parent.parent
+VOICE_DIR = ROOT / "data" / "voice"
+RECITATION_DIR = ROOT / "recitation"
+RECORDED = "giani"
+SOURCES = [RECORDED, "mms", "google"]
 WORD_MIN = 80
 LINE_MIN = 70
+RECORDED_MIN = 60
 
 
 def load_checks(path):
@@ -17,16 +21,24 @@ def load_checks(path):
     return data
 
 
+def checks_path(slug, source):
+    return RECITATION_DIR / f"{slug}.json" if source == RECORDED else VOICE_DIR / f"{slug}.json"
+
+
 @lru_cache(maxsize=16)
 def _checks(path, mtime):
     return load_checks(path)
 
 
 def _entry(slug, source, line_id, slow):
-    path = VOICE_DIR / f"{slug}.json"
+    path = checks_path(slug, source)
     data = _checks(path, path.stat().st_mtime if path.exists() else 0)
     lines = data["sources"].get(source, {}).get("lines", {})
     return lines.get(str(line_id), {}).get("slow" if slow else "normal")
+
+
+def line_passes(source, scores):
+    return source == RECORDED or all(s >= LINE_MIN for s in scores)
 
 
 class VoiceChecks:
@@ -37,9 +49,15 @@ class VoiceChecks:
         for source in self.sources:
             entry = _entry(slug, source, line_id, slow)
             scores = [s for s, _, _ in entry["words"] if s is not None] if entry else []
-            if scores and all(s >= LINE_MIN for s in scores):
+            if scores and line_passes(source, scores):
                 return source
         return None
+
+    def reciter(self, slug, line_id):
+        if self.line_source(slug, line_id) != RECORDED:
+            return None
+        path = checks_path(slug, RECORDED)
+        return _checks(path, path.stat().st_mtime)["sources"][RECORDED].get("voice_model", "Giani ji")
 
     def word_clip(self, slug, line_id, index, slow=False):
         for source in self.sources:
@@ -47,6 +65,6 @@ class VoiceChecks:
             if not entry or index >= len(entry["words"]):
                 continue
             score, start, end = entry["words"][index]
-            if score is not None and score >= WORD_MIN:
+            if score is not None and (source == RECORDED or score >= WORD_MIN):
                 return source, start, end
         return None

@@ -8,5 +8,3 @@ fastapi
 uvicorn
 python-multipart
 gTTS
-pytest
-httpx

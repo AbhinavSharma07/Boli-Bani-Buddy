@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from bolibani.align import AlignmentError, ctc_viterbi, greedy_decode
+from bolibani.align import AlignmentError, ctc_viterbi, greedy_decode, locate
 from bolibani.gurmukhi import normalize
 from bolibani.pronounce import pronounce_line
 from bolibani.scoring import ends_mid_speech, score_log_probs
@@ -58,6 +58,33 @@ def test_viterbi_repeated_tokens_need_blank():
     lp = np.log(np.full((2, 3), 1 / 3))
     with pytest.raises(AlignmentError):
         ctc_viterbi(lp, [1, 1], blank=0)
+
+
+def test_locate_finds_line_among_other_speech(model):
+    other = model.emissions("ਕਰਤਾ ਪੁਰਖੁ")
+    line = model.emissions("ਆਦਿ ਸਚੁ")
+    lp = np.concatenate([other, line, other])
+    targets = [model.vocab[c] for c in normalize("ਆਦਿਸਚੁ")]
+    [(start, end)] = locate(lp, [targets], model.blank)
+    assert len(other) <= start < len(other) + 3
+    assert len(other) + len(line) - 4 <= end <= len(other) + len(line)
+
+
+def test_locate_needs_enough_frames(model):
+    with pytest.raises(AlignmentError):
+        locate(np.log(np.full((2, 4), 0.25)), [[2, 3, 2]], blank=0)
+
+
+def test_locate_keeps_lines_in_order(model):
+    def ids(text):
+        return [model.vocab[c] for c in normalize(text.replace(" ", ""))]
+
+    parts = [model.emissions(t) for t in ("ਸਚੁ", "ਕਰਤਾ ਪੁਰਖੁ", "ਆਦਿ ਸਚੁ", "ਨਾਮੁ", "ਸਚੁ")]
+    lp = np.concatenate(parts)
+    edges = np.cumsum([0] + [len(p) for p in parts])
+    spans = locate(lp, [ids("ਆਦਿ ਸਚੁ"), ids("ਸਚੁ")], model.blank)
+    assert edges[2] <= spans[0][0] and spans[0][1] <= edges[3]
+    assert edges[4] <= spans[1][0] and spans[1][1] <= edges[5]
 
 
 def test_greedy_decode_collapses():

@@ -418,6 +418,10 @@ main { padding: 24px 32px 40px; min-width: 0; }
 .listen-note { margin-left: auto; font-size: 12px; color: var(--ink-2); }
 .word.speaking { background: var(--accent-soft); }
 .word.speaking .g { color: var(--accent); }
+.word.speaking-missing { outline: 2px dashed var(--unclear); outline-offset: -2px; }
+.word.voiceless .r::after { content: " · no audio"; color: var(--unclear); font-weight: 600; }
+.listen-note b { color: var(--unclear); font-weight: 600; }
+.word.speaking-missing .g { color: var(--unclear); }
 .detail-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .no-voice { color: var(--ink-2); font-size: 13px; font-style: italic; }
 .detail-actions .play { margin: 0; }

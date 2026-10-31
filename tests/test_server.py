@@ -64,6 +64,9 @@ class AllVoice:
     def word_clip(self, slug, line_id, index, slow=False):
         return ("mms" if index == 1 else "google", 0.5 * index, 0.5 * index + 0.4)
 
+    def reciter(self, slug, line_id):
+        return None
+
 
 class VoiceWithoutAad(AllVoice):
     def line_source(self, slug, line_id, slow=False):
