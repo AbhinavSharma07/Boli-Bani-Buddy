@@ -6,7 +6,7 @@ from .pronounce import explain, pronounce_line
 
 
 def show_line(line):
-    print(f"\nAng {line.ang} · Pauri {line.pauri} · Line {line.id}")
+    print(f"\nAng {line.ang} · Line {line.id}")
     print(line.gurmukhi)
     roman = roman_words(line.transliteration)
     for i, w in enumerate(line.words):
@@ -21,7 +21,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(prog="bolibani")
     parser.add_argument("--bani", default="japji_sahib")
-    parser.add_argument("--pauri", type=int)
+    parser.add_argument("--section", type=int, help="section number, e.g. 2 for Pauri 1 of Japji Sahib")
     parser.add_argument("--text", help="pronounce any Gurmukhi text")
     args = parser.parse_args()
 
@@ -31,7 +31,7 @@ def main():
         return
 
     bani = load_bani(args.bani)
-    lines = bani.pauris()[args.pauri] if args.pauri is not None else bani.lines[:4]
+    lines = bani.sections()[args.section].lines if args.section is not None else bani.lines[:4]
     for line in lines:
         show_line(line)
 

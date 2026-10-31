@@ -9,6 +9,7 @@ from .gurmukhi import normalize
 from .pronounce import explain, pronounce_line
 
 GOOD = 60
+CLEAR = 80
 UNCLEAR = 40
 WRITTEN_FORM_MARGIN = 0.5
 MISSED_HEARD_RATIO = 0.5
@@ -140,7 +141,11 @@ def _prefers_written(word, log_probs, region, model):
     return ll_written - ll_spoken > WRITTEN_FORM_MARGIN
 
 
-def _tip(word, status, issue, heard):
+def _tip(word, status, issue, heard, score=None):
+    if status == "correct" and score is not None and score < CLEAR:
+        if heard and heard != word.spoken:
+            return f"Almost right. We heard '{heard}' instead of '{word.spoken}'."
+        return f"Almost right. Say '{word.spoken}' a little more clearly."
     if issue:
         return f"Read '{word.spoken}', not '{word.text}'. {word.note or explain(issue)}"
     if status == "missed":
@@ -261,7 +266,7 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
         results.append(WordResult(
             i, w.text, w.spoken, score, status,
             round(start * FRAME_SECONDS, 2), round(end * FRAME_SECONDS, 2),
-            heard, issue, _tip(w, status, issue, heard),
+            heard, issue, _tip(w, status, issue, heard, score),
         ))
 
     if off_target:
@@ -276,7 +281,7 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
     if cut_off and not off_target:
         duration = T * FRAME_SECONDS
         for r in reversed(results):
-            if r.score is None and r.status == "unchecked":
+            if r.index >= said or (r.score is None and r.status == "unchecked"):
                 continue
             if r.status == "correct" or r.end < duration - CUT_WINDOW:
                 break

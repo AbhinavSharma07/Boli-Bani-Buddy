@@ -19,7 +19,11 @@ from bolibani.gurmukhi import akhar_count, tokenize
     ("ਦੇਹਿ", "ਦੇਹ", "silent_sihari_haha"),
     ("ਸੁ", "ਸੁ", "short_word"),
     ("ੴ", "ਇਕ ਓਅੰਕਾਰ", "exception"),
-    ("ਓਹੁ", "ਓਹ", "exception"),
+    ("ਓਹੁ", "ਓਹ", "silent_aunkar_haha"),
+    ("ਮੋਹੁ", "ਮੋਹ", "silent_aunkar_haha"),
+    ("ਜਪਿਹੁ", "ਜਪਿਹ", "silent_aunkar_haha"),
+    ("ਜੀਅਹੁ", "ਜੀਅਹੁ", "spoken_aunkar_haha"),
+    ("ਗ੍ਰਿਹੁ", "ਗ੍ਰਿਹੁ", "exception"),
 ])
 def test_rules(word, spoken, rule):
     w = pronounce_word(word)
@@ -53,6 +57,12 @@ def test_mahala_ordinal():
     words = pronounce_line("ਗਉੜੀ ਮਹਲਾ ੫ ॥")
     assert [w.spoken for w in words] == ["ਗਉੜੀ", "ਮਹਲਾ", "ਪੰਜਵਾਂ"]
     assert "mahala" in words[-1].rules
+
+
+def test_mahala_short_and_patshahi():
+    assert [w.spoken for w in pronounce_line("ਸਲੋਕ ਮਃ ੫ ॥")] == ["ਸਲੋਕ", "ਮਹਲਾ", "ਪੰਜਵਾਂ"]
+    assert [w.spoken for w in pronounce_line("ਸ੍ਰੀ ਮੁਖਵਾਕ ਪਾਤਿਸਾਹੀ ੧੦ ॥")][-1] == "ਦਸਵੀਂ"
+    assert [w.spoken for w in pronounce_line("ਸਲੋਕ ਮਹਲਾ ੯ ॥")][-1] == "ਨੌਵਾਂ"
 
 
 def test_line():

@@ -15,7 +15,7 @@ student's recitation against that form.
 | 1 | Gurbani data (BaniDB) + pronunciation rules engine | done |
 | 2 | Speech scoring: Punjabi speech model + forced alignment against the spoken form, per-word scores | done (thresholds need tuning on real recordings) |
 | 3 | Web app: show line, record, highlight words, play/explain corrections | done |
-| 4 | Student progress, scores and streaks; more Banis | |
+| 4 | Student progress, scores and streaks | done |
 
 ## Pronunciation rules
 
@@ -23,16 +23,34 @@ student's recitation against that form.
 |---|---|
 | Final aunkar is silent | ਨਾਮੁ → ਨਾਮ (*naam*) |
 | Final sihari is silent | ਸਤਿ → ਸਤ (*sat*) |
-| Aunkar on a final ਹ is spoken | ਰਾਹੁ (*raahu*) |
+| Aunkar on a final ਹ after an *a* sound is spoken | ਰਾਹੁ (*raahu*), ਜੀਅਹੁ (*jeeahu*) |
+| Aunkar on a final ਹ after *e/o/i/u* is silent | ਮੋਹੁ → ਮੋਹ (*moh*), ਜਪਿਹੁ → ਜਪਿਹ (*japih*) |
 | Sihari on a final ਹ after an *a* sound is spoken as *eh* | ਕਰਹਿ (*kareh*) |
 | Sihari on a final ਹ after *e/o/u* is silent | ਹੋਹਿ → ਹੋਹ (*hoh*) |
 | One-letter words keep aunkar | ਸੁ (*su*) |
-| Number after ਮਹਲਾ is read as an ordinal | ਮਹਲਾ ੫ → *mahalaa panjvaa(n)* |
+| Number after ਮਹਲਾ / ਮਃ / ਪਾਤਿਸ਼ਾਹੀ is read as an ordinal | ਮਃ ੫ → *mahalaa panjvaa(n)* |
 | Fixed words | [data/pronunciation_exceptions.json](data/pronunciation_exceptions.json) |
 
-The reference standard is the BaniDB transliteration; the test suite checks every word of
-Japji Sahib against it. Pronunciation differs slightly between sampradayas, so the
-exceptions list should be reviewed by a Giani before use in teaching.
+The reference standard is the BaniDB transliteration; the test suite checks every word of Japji
+Sahib against it. Pronunciation differs slightly between sampradayas, so the exceptions list should
+be reviewed by a Giani before use in teaching.
+
+## Bani
+
+The app covers **Japji Sahib** (Ang 1–8): Mool Mantar, ਜਪੁ, Pauri 1–38 and the closing Salok,
+385 lines, the same in every tradition.
+
+The code also handles other Banis: shabads titled by their opening words, numbered pauris or
+saloks, and versions that differ between traditions (SGPC Rehat Maryada, Damdami Taksal, Budha
+Dal; BaniDB marks which tradition recites each line). To add one:
+
+```bash
+python scripts/fetch_bani.py <banidb_id> <slug> [--numbered Pauri|Salok]
+python scripts/check_voice.py <slug> --source google --pause 1
+```
+
+then add the slug to `ENABLED_BANIS` in [bolibani/bani.py](bolibani/bani.py). The Bani and Version
+dropdowns appear only when there is more than one Bani, or when a Bani differs between traditions.
 
 ## How scoring works
 
@@ -96,16 +114,28 @@ Both MMS models are licensed **CC-BY-NC 4.0** (non-commercial use only).
 python -m bolibani.server
 ```
 
-Open http://127.0.0.1:8000. Pick a pauri, tap the record button, recite the line, tap again.
+Open http://127.0.0.1:8000. Choose your name, pick a Bani and a pauri or shabad, tap the mic and
+recite the line; recording stops by itself when you finish.
 Each word turns green, amber, red or grey. Tap a word to see how it is read, the rule behind it,
 what was heard, and to replay your own recording of that word. The first check after starting the
 server loads the speech model; the very first time this includes the 3.9 GB download.
 
 - `Hints` underlines words whose spoken form differs from the written form
-- `Roman` shows the transliteration under each word
+- `Pronunciation` shows the transliteration (the word in English letters, as it is spoken) under each word
 - `Meaning` shows the English translation
 - `Larivaar` shows the line without spaces, as in the Guru Granth Sahib
 - Keyboard: `Space` record/stop, `←` `→` previous/next line
+
+Each student's recitations are saved in `progress.db` (SQLite, `--db` to move it): best score per
+line, a streak of days practised in a row, lines practised today against a goal of 10, and
+"Words to practise", the words most often missed that were not yet said correctly. Recitations
+rejected as "not this line" are not counted. There are no passwords; it is meant for a home or
+gurdwara computer. "Practise without saving" skips all of this. Days are counted in the student's own
+timezone (the browser sends it), so a streak is right even when the server runs in UTC.
+
+For a public server, start it with `--private`: each browser then sees only the students it added,
+instead of everyone's names. Uploads are limited to 10 MB and 60 seconds (checked from the file
+header before decoding), names to 40 characters, and at most two recordings are scored at once.
 
 `python -m bolibani.server --save recordings` keeps every recording with its result, for tuning
 the scoring thresholds. `--preload` loads the speech model at startup instead of on the first check.
@@ -113,27 +143,31 @@ the scoring thresholds. `--preload` loads the speech model at startup instead of
 | Endpoint | |
 |---|---|
 | `GET /api/banis` | available Banis |
-| `GET /api/banis/{slug}` | sections (Mangal, Pauri 1…, Salok) with lines and words |
+| `GET /api/banis/{slug}?tradition=sgpc` | sections with lines and words |
+| `GET /api/traditions` | available traditions and the default |
+| `GET /api/students`, `POST /api/students` | list or add students (`{"name": ...}`) |
+| `GET /api/students/{id}/progress?bani=` | best scores, streak, today, words to practise |
 | `GET /api/rules` | rule explanations |
 | `GET /api/status` | whether the speech and voice models are loaded |
 | `GET /api/speak?bani=&line=[&word=][&slow=true]` | correct pronunciation as WAV |
-| `POST /api/score` | form fields `bani`, `line`, `audio` (WAV/FLAC/OGG) → per-word result |
+| `POST /api/score` | form fields `bani`, `line`, `audio` (WAV/FLAC/OGG), optional `student` → per-word result (+ progress) |
 
 ## Command line
 
 ```bash
 pip install -r requirements.txt
-python -m bolibani --pauri 1
+python -m bolibani --section 2
 python -m bolibani --text "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥"
 python -m bolibani.score recording.wav --line 14
 python -m bolibani.score recording.wav --text "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥" --json
 pytest
 ```
 
-Add another Bani from BaniDB (`python scripts/fetch_bani.py <bani_id> <slug>`):
+Refresh Japji Sahib from BaniDB, or re-check its computer voices (resumable, about 30 minutes):
 
 ```bash
-python scripts/fetch_bani.py 2 japji_sahib
+python scripts/fetch_bani.py 2 japji_sahib --numbered Pauri
+python scripts/check_voice.py japji_sahib --source google --pause 1
 ```
 
 ## Layout
@@ -141,9 +175,10 @@ python scripts/fetch_bani.py 2 japji_sahib
 ```
 bolibani/        gurmukhi text, rules engine, bani loader, alignment, acoustic model, scoring, server, CLIs
 web/             browser app (no build step)
-data/banis/      Bani text from BaniDB
+data/banis/      Bani text from BaniDB, with tradition flags per line
+data/voice/      which computer-voice clips passed the check
 data/pronunciation_exceptions.json
-scripts/         data fetching
+scripts/         data fetching, voice checking
 tests/
 ```
 

@@ -5,6 +5,7 @@ from pathlib import Path
 
 API = "https://api.banidb.com/v2/banis/{}"
 OUT_DIR = Path(__file__).resolve().parent.parent / "data" / "banis"
+TRADITIONS = {"sgpc": "existsSGPC", "medium": "existsMedium", "taksal": "existsTaksal", "buddhadal": "existsBuddhaDal"}
 
 
 def fetch(bani_id):
@@ -13,7 +14,7 @@ def fetch(bani_id):
         return json.load(resp)
 
 
-def convert(raw, slug):
+def convert(raw, slug, numbered=None):
     info = raw["baniInfo"]
     lines = []
     for item in raw["verses"]:
@@ -28,12 +29,14 @@ def convert(raw, slug):
             "transliteration": v["transliteration"]["en"],
             "translation": (v.get("translation") or {}).get("en", {}).get("bdb"),
             "visraam": [{"word": p["p"], "type": p["t"]} for p in (v.get("visraam") or {}).get("sttm", [])],
+            "traditions": [name for name, key in TRADITIONS.items() if item.get(key)],
         })
     return {
         "slug": slug,
         "bani_id": info["baniID"],
         "name": {"gurmukhi": info["unicode"], "english": info["english"]},
         "source": "BaniDB (https://banidb.com)",
+        **({"numbered": numbered} if numbered else {}),
         "lines": lines,
     }
 
@@ -42,9 +45,10 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("bani_id", type=int)
     parser.add_argument("slug")
+    parser.add_argument("--numbered", metavar="LABEL", help="sections are numbered, e.g. Pauri or Salok")
     args = parser.parse_args()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    data = convert(fetch(args.bani_id), args.slug)
+    data = convert(fetch(args.bani_id), args.slug, args.numbered)
     out = OUT_DIR / f"{args.slug}.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{out} ({len(data['lines'])} lines)")

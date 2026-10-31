@@ -223,3 +223,19 @@ def test_exception_word_is_scored_by_spoken_form(model):
     words = pronounce_line("ੴ ਸਤਿ ਨਾਮੁ")
     result = score_log_probs(model.emissions("ਇਕ ਓਅੰਕਾਰ ਸਤ ਨਾਮ"), words, model)
     assert statuses(result) == ["correct"] * 3
+
+
+def test_borderline_correct_word_gets_a_tip(model):
+    good = score_log_probs(model.emissions("ਕਰਤਾ"), pronounce_line("ਕਰਤਾ"), model).words[0]
+    close = score_log_probs(model.emissions("ਕਰਦਾ"), pronounce_line("ਕਰਤਾ"), model).words[0]
+    assert good.status == "correct" and good.tip is None
+    assert close.status == "correct" and close.score < 80
+    assert close.tip.startswith("Almost right") and "ਕਰਦਾ" in close.tip
+
+
+def test_cut_off_partial_keeps_unsaid_words_missed(model):
+    lp = model.emissions("ਸਤ ਨਾਮ ਕਰਤਾ")[:-2]
+    result = score_log_probs(lp, pronounce_line(LONG_LINE), model, cut_off=True)
+    assert result.partial
+    assert {w.status for w in result.words[4:]} == {"missed"}
+    assert all(w.score == 0 for w in result.words[4:])

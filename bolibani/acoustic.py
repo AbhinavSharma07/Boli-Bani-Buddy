@@ -4,13 +4,28 @@ DEFAULT_MODEL = "facebook/mms-1b-all"
 DEFAULT_LANG = "pan"
 SAMPLE_RATE = 16000
 FRAME_SECONDS = 0.02
+MIN_INPUT_RATE = 8000
+MAX_INPUT_RATE = 192000
 
 
-def load_audio(path, sample_rate=SAMPLE_RATE):
+class AudioTooLong(ValueError):
+    pass
+
+
+def load_audio(path, sample_rate=SAMPLE_RATE, max_seconds=None):
     import soundfile as sf
     from scipy.signal import resample_poly
 
+    info = sf.info(path)
+    if not MIN_INPUT_RATE <= info.samplerate <= MAX_INPUT_RATE:
+        raise ValueError(f"Unsupported sample rate {info.samplerate}")
+    if max_seconds is not None and info.duration > max_seconds:
+        raise AudioTooLong(f"{info.duration:.0f} seconds")
+    if hasattr(path, "seek"):
+        path.seek(0)
     audio, sr = sf.read(path, dtype="float32", always_2d=True)
+    if not np.isfinite(audio).all():
+        raise ValueError("Audio contains invalid samples")
     audio = audio.mean(axis=1)
     if sr != sample_rate:
         g = np.gcd(sr, sample_rate)

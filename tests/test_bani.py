@@ -1,9 +1,9 @@
 import pytest
 
 from bolibani import available_banis, load_bani
-from bolibani.bani import roman_words
+from bolibani.bani import ALL_TRADITIONS, roman_words
 
-SILENT = {"silent_aunkar", "silent_sihari", "silent_sihari_haha"}
+SILENT = {"silent_aunkar", "silent_sihari", "silent_sihari_haha", "silent_aunkar_haha"}
 
 
 @pytest.fixture(scope="module")
@@ -12,7 +12,7 @@ def japji():
 
 
 def test_available():
-    assert "japji_sahib" in available_banis()
+    assert available_banis() == ["japji_sahib"]
 
 
 def test_structure(japji):
@@ -22,14 +22,19 @@ def test_structure(japji):
     assert japji.lines[0].words[0].text == "ੴ"
 
 
+def test_same_in_every_tradition(japji):
+    assert not japji.has_versions
+    assert len(load_bani("japji_sahib", "taksal").lines) == len(load_bani("japji_sahib", "buddhadal").lines) == 385
+
+
 def test_every_line_aligns_with_transliteration(japji):
     for line in japji.lines:
         assert len(roman_words(line.transliteration)) == len(line.words), line.gurmukhi
 
 
-def test_rules_agree_with_banidb_transliteration(japji):
+def test_rules_agree_with_banidb_transliteration():
     disagreements = []
-    for line in japji.lines:
+    for line in load_bani("japji_sahib", ALL_TRADITIONS).lines:
         for w, r in zip(line.words, roman_words(line.transliteration)):
             r = r.lower()
             if SILENT & set(w.rules) and r[-1] in "iu":
@@ -45,3 +50,12 @@ def test_to_dict_carries_roman(japji):
     d = japji.lines[2].to_dict()
     assert [w["roman"] for w in d["words"]] == ["aadh", "sach", "jugaadh", "sach"]
     assert d["words"][1]["spoken"] == "ਸਚ"
+
+
+def test_sections(japji):
+    sections = japji.sections()
+    titles = [s.title for s in sections]
+    assert len(titles) == 41
+    assert titles[:3] == ["Mool Mantar", "ਜਪੁ", "Pauri 1"]
+    assert titles[-2:] == ["Pauri 38", "ਸਲੋਕੁ"]
+    assert sum(len(s.lines) for s in sections) == len(japji.lines)

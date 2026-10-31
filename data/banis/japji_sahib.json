@@ -6,6 +6,7 @@
   "english": "japujee saahib"
  },
  "source": "BaniDB (https://banidb.com)",
+ "numbered": "Pauri",
  "lines": [
   {
    "id": 12,
@@ -16,7 +17,13 @@
    "larivaar": "ੴਸਤਿਨਾਮੁਕਰਤਾਪੁਰਖੁਨਿਰਭਉਨਿਰਵੈਰੁਅਕਾਲਮੂਰਤਿਅਜੂਨੀਸੈਭੰਗੁਰਪ੍ਰਸਾਦਿ॥",
    "transliteration": "ikOankaar sat naam karataa purakh nirabhau niravair akaal moorat ajoonee saibha(n) gur prasaadh ||",
    "translation": "One Universal Creator God. The Name Is Truth. Creative Being Personified. No Fear. No Hatred. Image Of The Undying, Beyond Birth, Self-Existent. By Guru's Grace ~",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 13,
@@ -27,7 +34,13 @@
    "larivaar": "॥ਜਪੁ॥",
    "transliteration": "|| jap ||",
    "translation": "Name of the Composition, \"Jup\". Chant And Meditate:",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 14,
@@ -43,6 +56,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -59,6 +78,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -79,6 +104,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -95,6 +126,12 @@
      "word": "3",
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -115,6 +152,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -131,6 +174,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -155,6 +204,12 @@
      "word": 3,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -175,6 +230,12 @@
      "word": 3,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -191,6 +252,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -207,6 +274,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -231,6 +304,12 @@
      "word": 4,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -247,6 +326,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -263,6 +348,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -283,6 +374,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -299,6 +396,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -315,6 +418,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -331,6 +440,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -347,6 +462,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -363,6 +484,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -379,6 +506,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -395,6 +528,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -411,6 +550,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -427,6 +572,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -443,6 +594,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -459,6 +616,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -475,6 +638,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -491,6 +660,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -507,6 +682,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -527,6 +708,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -547,6 +734,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -567,6 +760,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -587,6 +786,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -603,6 +808,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -619,6 +830,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -639,6 +856,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -655,6 +878,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -671,6 +900,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -687,6 +922,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -703,6 +944,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -723,6 +970,12 @@
      "word": "0",
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -739,6 +992,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -759,6 +1018,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -783,6 +1048,12 @@
      "word": "3",
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -803,6 +1074,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -819,6 +1096,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -839,6 +1122,12 @@
      "word": 6,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -863,6 +1152,12 @@
      "word": 6,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -883,6 +1178,12 @@
      "word": 5,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -903,6 +1204,12 @@
      "word": 6,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -919,6 +1226,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -939,6 +1252,12 @@
      "word": 6,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -955,6 +1274,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -971,6 +1296,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -987,6 +1318,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1003,6 +1340,12 @@
      "word": 4,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1019,6 +1362,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1039,6 +1388,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1055,6 +1410,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1071,6 +1432,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1087,6 +1454,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1103,6 +1476,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1119,6 +1498,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1135,6 +1520,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1151,6 +1542,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1167,6 +1564,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1183,6 +1586,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1199,6 +1608,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1215,6 +1630,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1231,6 +1652,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1247,6 +1674,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1263,6 +1696,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1279,6 +1718,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1295,6 +1740,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1311,6 +1762,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1327,6 +1784,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1343,6 +1806,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1359,6 +1828,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1375,6 +1850,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1391,6 +1872,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1407,6 +1894,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1423,6 +1916,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1439,6 +1938,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1455,6 +1960,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1471,6 +1982,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1487,6 +2004,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1503,6 +2026,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1519,6 +2048,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1535,6 +2070,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1551,6 +2092,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1567,6 +2114,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1583,6 +2136,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1599,6 +2158,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1615,6 +2180,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1631,6 +2202,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1647,6 +2224,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1663,6 +2246,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1679,6 +2268,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1695,6 +2290,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1711,6 +2312,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1727,6 +2334,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1743,6 +2356,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1759,6 +2378,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1770,7 +2395,13 @@
    "larivaar": "ਮੰਨੈਤਰੈਤਾਰੇਗੁਰੁਸਿਖ॥",
    "transliteration": "ma(n)nai tarai taare gur sikh ||",
    "translation": "The faithful are saved, and carried across with the Sikhs of the Guru.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 117,
@@ -1790,6 +2421,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1806,6 +2443,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1822,6 +2465,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1838,6 +2487,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1854,6 +2509,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1870,6 +2531,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1886,6 +2553,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1902,6 +2575,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1918,6 +2597,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1934,6 +2619,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1950,6 +2641,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1966,6 +2663,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1982,6 +2685,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -1998,6 +2707,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2014,6 +2729,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2030,6 +2751,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2046,6 +2773,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2062,6 +2795,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2078,6 +2817,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2094,6 +2839,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2110,6 +2861,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2126,6 +2883,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2142,6 +2905,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2158,6 +2927,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2174,6 +2949,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2190,6 +2971,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2206,6 +2993,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2222,6 +3015,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2238,6 +3037,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2254,6 +3059,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2270,6 +3081,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2286,6 +3103,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2302,6 +3125,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2318,6 +3147,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2334,6 +3169,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2350,6 +3191,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2366,6 +3213,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2382,6 +3235,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2398,6 +3257,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2414,6 +3279,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2430,6 +3301,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2446,6 +3323,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2462,6 +3345,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2478,6 +3367,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2494,6 +3389,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2510,6 +3411,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2526,6 +3433,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2542,6 +3455,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2558,6 +3477,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2574,6 +3499,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2590,6 +3521,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2606,6 +3543,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2622,6 +3565,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2638,6 +3587,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2654,6 +3609,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2670,6 +3631,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2686,6 +3653,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2702,6 +3675,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2718,6 +3697,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2734,6 +3719,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2750,6 +3741,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2766,6 +3763,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2782,6 +3785,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2798,6 +3807,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2814,6 +3829,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2830,6 +3851,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2846,6 +3873,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2857,7 +3890,13 @@
    "larivaar": "ਪਾਣੀਧੋਤੈਉਤਰਸੁਖੇਹ॥",
    "transliteration": "paanee dhotai utaras kheh ||",
    "translation": "water can wash away the dirt.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 185,
@@ -2873,6 +3912,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2889,6 +3934,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2905,6 +3956,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2921,6 +3978,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2937,6 +4000,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2953,6 +4022,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2969,6 +4044,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -2985,6 +4066,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3001,6 +4088,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3017,6 +4110,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3033,6 +4132,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3049,6 +4154,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3065,6 +4176,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3081,6 +4198,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3097,6 +4220,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3113,6 +4242,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3137,6 +4272,12 @@
      "word": 6,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3157,6 +4298,12 @@
      "word": 4,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3173,6 +4320,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3189,6 +4342,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3205,6 +4364,12 @@
      "word": 4,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3221,6 +4386,12 @@
      "word": 4,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3245,6 +4416,12 @@
      "word": 6,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3256,7 +4433,13 @@
    "larivaar": "ਨਾਨਕਆਖਣਿਸਭੁਕੋਆਖੈਇਕਦੂਇਕੁਸਿਆਣਾ॥",
    "transliteration": "naanak aakhan sabh ko aakhai ik dhoo ik siaanaa ||",
    "translation": "O Nanak, everyone speaks of Him, each one wiser than the rest.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 209,
@@ -3276,6 +4459,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3296,6 +4485,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3312,6 +4507,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3328,6 +4529,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3348,6 +4555,12 @@
      "word": 5,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3364,6 +4577,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3384,6 +4603,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3400,6 +4625,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3420,6 +4651,12 @@
      "word": 4,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3436,6 +4673,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3452,6 +4695,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3468,6 +4717,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3484,6 +4739,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3500,6 +4761,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3516,6 +4783,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3532,6 +4805,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3548,6 +4827,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3564,6 +4849,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3580,6 +4871,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3596,6 +4893,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3612,6 +4915,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3628,6 +4937,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3644,6 +4959,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3660,6 +4981,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3676,6 +5003,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3692,6 +5025,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3708,6 +5047,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3724,6 +5069,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3740,6 +5091,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3756,6 +5113,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3772,6 +5135,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3788,6 +5157,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3804,6 +5179,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3820,6 +5201,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3836,6 +5223,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3852,6 +5245,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3868,6 +5267,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3884,6 +5289,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3900,6 +5311,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3916,6 +5333,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3932,6 +5355,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3948,6 +5377,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3959,7 +5394,13 @@
    "larivaar": "ਜਿਸਨੋਬਖਸੇਸਿਫਤਿਸਾਲਾਹ॥",
    "transliteration": "jis no bakhase sifat saalaeh ||",
    "translation": "One who is blessed to sing the Praises of the Lord,",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 252,
@@ -3975,6 +5416,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -3991,6 +5438,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4007,6 +5460,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4023,6 +5482,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4039,6 +5504,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4055,6 +5526,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4071,6 +5548,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4087,6 +5570,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4103,6 +5592,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4119,6 +5614,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4135,6 +5636,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4151,6 +5658,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4167,6 +5680,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4183,6 +5702,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4199,6 +5724,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4215,6 +5746,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4231,6 +5768,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4247,6 +5790,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4263,6 +5812,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4279,6 +5834,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4295,6 +5856,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4311,6 +5878,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4327,6 +5900,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4343,6 +5922,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4359,6 +5944,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4370,7 +5961,13 @@
    "larivaar": "ਜੇਕੋਆਖੈਬੋਲੁਵਿਗਾੜੁ॥",
    "transliteration": "je ko aakhai boluvigaaR ||",
    "translation": "If anyone presumes to describe God,",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 278,
@@ -4386,6 +5983,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4410,6 +6013,12 @@
      "word": 7,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4426,6 +6035,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4442,6 +6057,12 @@
      "word": 4,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4453,7 +6074,13 @@
    "larivaar": "ਗਾਵਹਿਤੁਹਨੋਪਉਣੁਪਾਣੀਬੈਸੰਤਰੁਗਾਵੈਰਾਜਾਧਰਮੁਦੁਆਰੇ॥",
    "transliteration": "gaaveh tuhano paun paanee baisa(n)tar gaavai raajaa dharam dhuaare ||",
    "translation": "The praanic wind, water and fire sing; the Righteous Judge of Dharma sings at Your Door.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 283,
@@ -4473,6 +6100,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4489,6 +6122,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4509,6 +6148,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4529,6 +6174,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4545,6 +6196,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4561,6 +6218,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4577,6 +6240,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4593,6 +6262,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4609,6 +6284,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4625,6 +6306,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4645,6 +6332,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4665,6 +6358,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4681,6 +6380,12 @@
      "word": 4,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4701,6 +6406,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4721,6 +6432,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4741,6 +6458,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4757,6 +6480,12 @@
      "word": 4,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4773,6 +6502,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4793,6 +6528,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4813,6 +6554,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4829,6 +6576,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4845,6 +6598,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4861,6 +6620,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4881,6 +6646,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4901,6 +6672,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4921,6 +6698,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4937,6 +6720,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4953,6 +6742,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4973,6 +6768,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -4984,7 +6785,13 @@
    "larivaar": "ਇਕੁਸੰਸਾਰੀਇਕੁਭੰਡਾਰੀਇਕੁਲਾਏਦੀਬਾਣੁ॥",
    "transliteration": "eik sa(n)saaree ik bha(n)ddaaree ik laae dheebaan ||",
    "translation": "One, the Creator of the World; One, the Sustainer; and One, the Destroyer.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 313,
@@ -5004,6 +6811,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5024,6 +6837,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5040,6 +6859,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5056,6 +6881,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5072,6 +6903,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5088,6 +6925,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5104,6 +6947,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5120,6 +6969,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5136,6 +6991,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5152,6 +7013,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5163,7 +7030,13 @@
    "larivaar": "ਇਕਦੂਜੀਭੌਲਖਹੋਹਿਲਖਹੋਵਹਿਲਖਵੀਸ॥",
    "transliteration": "eik dhoo jeebhau lakh hoh lakh hoveh lakh vees ||",
    "translation": "If I had 100,000 tongues, and these were then multiplied twenty times more, with each tongue,",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 324,
@@ -5179,6 +7052,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5195,6 +7074,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5211,6 +7096,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5231,6 +7122,12 @@
      "word": 3,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5247,6 +7144,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5263,6 +7166,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5279,6 +7188,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5299,6 +7214,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5315,6 +7236,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5331,6 +7258,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5347,6 +7280,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5363,6 +7302,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5379,6 +7324,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5395,6 +7346,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5406,7 +7363,13 @@
    "larivaar": "ਤਿਸੁਵਿਚਿਧਰਤੀਥਾਪਿਰਖੀਧਰਮਸਾਲ॥",
    "transliteration": "tis vich dharatee thaap rakhee dharam saal ||",
    "translation": "in the midst of these, He established the earth as a home for Dharma.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 339,
@@ -5422,6 +7385,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5433,7 +7402,13 @@
    "larivaar": "ਤਿਨਕੇਨਾਮਅਨੇਕਅਨੰਤ॥",
    "transliteration": "tin ke naam anek ana(n)t ||",
    "translation": "Their names are uncounted and endless.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 341,
@@ -5449,6 +7424,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5465,6 +7446,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5481,6 +7468,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5497,6 +7490,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5513,6 +7512,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5529,6 +7534,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5545,6 +7556,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5561,6 +7578,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5577,6 +7600,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5593,6 +7622,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5604,7 +7639,13 @@
    "larivaar": "ਕੇਤੀਆਕਰਮਭੂਮੀਮੇਰਕੇਤੇਕੇਤੇਧੂਉਪਦੇਸ॥",
    "transliteration": "keteeaa karam bhoomee mer kete kete dhoo upadhes ||",
    "translation": "So many worlds and lands for working out karma. So very many lessons to be learned!",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 352,
@@ -5624,6 +7665,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5644,6 +7691,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5660,6 +7713,12 @@
      "word": 4,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5680,6 +7739,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5708,6 +7773,12 @@
      "word": 6,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5724,6 +7795,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5735,7 +7812,13 @@
    "larivaar": "ਤਿਥੈਨਾਦਬਿਨੋਦਕੋਡਅਨੰਦੁ॥",
    "transliteration": "tithai naadh binodh kodd ana(n)dh ||",
    "translation": "The Sound-current of the Naad vibrates there, amidst the sounds and the sights of bliss.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 359,
@@ -5751,6 +7834,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5767,6 +7856,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5783,6 +7878,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5799,6 +7900,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5815,6 +7922,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5831,6 +7944,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5847,6 +7966,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5863,6 +7988,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5879,6 +8010,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5895,6 +8032,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5911,6 +8054,12 @@
      "word": 0,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5927,6 +8076,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5943,6 +8098,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5959,6 +8120,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5975,6 +8142,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -5986,7 +8159,13 @@
    "larivaar": "ਕਰਹਿਅਨੰਦੁਸਚਾਮਨਿਸੋਇ॥",
    "transliteration": "kareh ana(n)dh sachaa man soi ||",
    "translation": "They celebrate; their minds are imbued with the True Lord.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 375,
@@ -5997,7 +8176,13 @@
    "larivaar": "ਸਚਖੰਡਿਵਸੈਨਿਰੰਕਾਰੁ॥",
    "transliteration": "sach kha(n)dd vasai nira(n)kaar ||",
    "translation": "In the realm of Truth, the Formless Lord abides.",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 376,
@@ -6013,6 +8198,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6029,6 +8220,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6049,6 +8246,12 @@
      "word": 5,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6065,6 +8268,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6081,6 +8290,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6097,6 +8312,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6117,6 +8338,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6133,6 +8360,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6149,6 +8382,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6165,6 +8404,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6181,6 +8426,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6197,6 +8448,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6213,6 +8470,12 @@
      "word": 3,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6233,6 +8496,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6244,7 +8513,13 @@
    "larivaar": "ਸਲੋਕੁ॥",
    "transliteration": "salok ||",
    "translation": "Shalok:",
-   "visraam": []
+   "visraam": [],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
+   ]
   },
   {
    "id": 391,
@@ -6264,6 +8539,12 @@
      "word": 1,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6284,6 +8565,12 @@
      "word": 2,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6300,6 +8587,12 @@
      "word": 1,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6316,6 +8609,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6332,6 +8631,12 @@
      "word": 2,
      "type": "v"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   },
   {
@@ -6352,6 +8657,12 @@
      "word": 0,
      "type": "y"
     }
+   ],
+   "traditions": [
+    "sgpc",
+    "medium",
+    "taksal",
+    "buddhadal"
    ]
   }
  ]

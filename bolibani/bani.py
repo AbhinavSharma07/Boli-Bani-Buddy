@@ -2,11 +2,20 @@ import json
 import re
 from dataclasses import dataclass
 from functools import lru_cache
+from itertools import groupby
 from pathlib import Path
 
 from .pronounce import pronounce_line
 
 BANIS_DIR = Path(__file__).resolve().parent.parent / "data" / "banis"
+TRADITIONS = {
+    "sgpc": "SGPC Rehat Maryada",
+    "taksal": "Damdami Taksal",
+    "buddhadal": "Budha Dal",
+}
+DEFAULT_TRADITION = "sgpc"
+ENABLED_BANIS = ["japji_sahib"]
+ALL_TRADITIONS = "all"
 _LINE_END = re.compile(r"\|+[\d|]*")
 
 
@@ -53,67 +62,95 @@ class Bani:
     name: dict
     source: str
     lines: tuple
+    numbered: str = None
+    tradition: str = DEFAULT_TRADITION
+    has_versions: bool = False
 
     def line(self, line_id):
         return next(l for l in self.lines if l.id == line_id)
 
-    def pauris(self):
-        groups = {}
-        for line in self.lines:
-            groups.setdefault(line.pauri, []).append(line)
-        return groups
+    def _paragraphs(self):
+        return [list(g) for _, g in groupby(self.lines, key=lambda l: l.pauri)]
 
     def sections(self):
-        sections, pending = [], []
-        for group in self.pauris().values():
-            if group[0].header == MANGAL:
-                sections.append(Section(len(sections), "Mangal", tuple(group)))
+        whole_shabads = not self.numbered and any(_SHABAD_END.search(l.gurmukhi) for l in self.lines)
+        parts, pending, open_shabad = [], [], False
+        for group in self._paragraphs():
+            if group[0].header == MANGAL and not parts:
+                title = MOOL_MANTAR if group[0].gurmukhi.startswith(MOOL_MANTAR_START) else "Mangal"
+                parts.append([title, None, list(group)])
             elif group[0].header:
                 pending.extend(group)
+                open_shabad = False
+            elif whole_shabads and open_shabad and not pending:
+                parts[-1][2].extend(group)
             else:
-                if pending:
-                    title = _clean(pending[-1].gurmukhi)
-                else:
+                headings = [l for l in pending if l.header != MANGAL] or pending
+                heading = _heading(headings[-1].gurmukhi) if headings else None
+                if self.numbered:
                     number = _ending_number(group[-1].gurmukhi)
-                    title = f"Pauri {number}" if number else _clean(group[0].gurmukhi)
-                sections.append(Section(len(sections), title, tuple(pending + group)))
+                    title = f"{self.numbered} {number}" if number else _opening(group[0].gurmukhi)
+                    if heading and len(heading.split()) <= LABEL_WORDS:
+                        title, heading = heading, None
+                else:
+                    title = _opening(group[0].gurmukhi)
+                parts.append([title, heading, list(pending + group)])
                 pending = []
+            if not group[0].header:
+                open_shabad = not _SHABAD_END.search(group[-1].gurmukhi)
         if pending:
-            sections.append(Section(len(sections), _clean(pending[-1].gurmukhi), tuple(pending)))
-        return sections
+            parts.append([_heading(pending[-1].gurmukhi), None, list(pending)])
+        return [Section(i, title, heading, tuple(lines)) for i, (title, heading, lines) in enumerate(parts)]
 
 
 @dataclass(frozen=True)
 class Section:
     index: int
     title: str
+    heading: str
     lines: tuple
 
     def to_dict(self):
-        return {"index": self.index, "title": self.title, "lines": [l.to_dict() for l in self.lines]}
+        return {"index": self.index, "title": self.title, "heading": self.heading,
+                "lines": [l.to_dict() for l in self.lines]}
 
 
 MANGAL = 1
-_ENDING = re.compile(r"॥\s*([੦-੯]+)\s*॥\s*$")
+MOOL_MANTAR = "Mool Mantar"
+MOOL_MANTAR_START = "ੴ ਸਤਿ ਨਾਮੁ"
+LABEL_WORDS = 2
+_ENDING = re.compile(r"((?:॥\s*[੦-੯]+\s*)+)॥\s*$")
+_SHABAD_END = re.compile(r"॥\s*[੦-੯]+\s*॥\s*[੦-੯]+\s*॥")
 _DIGITS = str.maketrans("੦੧੨੩੪੫੬੭੮੯", "0123456789")
+_NUMBER = re.compile(r"[੦-੯0-9]+")
 
 
 def _ending_number(gurmukhi):
     m = _ENDING.search(gurmukhi)
-    return int(m.group(1).translate(_DIGITS)) if m else None
+    return int(_NUMBER.findall(m.group(1))[0].translate(_DIGITS)) if m else None
 
 
 def _clean(gurmukhi):
-    return gurmukhi.replace("॥", "").strip()
+    return " ".join(t for t in gurmukhi.replace("॥", " ").split() if not _NUMBER.fullmatch(t))
+
+
+def _heading(gurmukhi):
+    return " ".join(gurmukhi.replace("॥", " ").split())
+
+
+def _opening(gurmukhi, words=4):
+    tokens = _clean(gurmukhi).split()
+    return " ".join(tokens[:words]) + ("…" if len(tokens) > words else "")
 
 
 def available_banis():
-    return sorted(p.stem for p in BANIS_DIR.glob("*.json"))
+    return [slug for slug in ENABLED_BANIS if (BANIS_DIR / f"{slug}.json").exists()]
 
 
 @lru_cache(maxsize=None)
-def load_bani(slug):
+def load_bani(slug, tradition=DEFAULT_TRADITION):
     raw = json.loads((BANIS_DIR / f"{slug}.json").read_text(encoding="utf-8"))
+    keep = [l for l in raw["lines"] if tradition == ALL_TRADITIONS or tradition in l.get("traditions", [tradition])]
     lines = tuple(
         Line(
             id=l["id"],
@@ -127,6 +164,7 @@ def load_bani(slug):
             visraam=tuple((v["word"], v["type"]) for v in l["visraam"]),
             words=tuple(pronounce_line(l["gurmukhi"])),
         )
-        for l in raw["lines"]
+        for l in keep
     )
-    return Bani(raw["slug"], raw["name"], raw["source"], lines)
+    has_versions = any(set(l.get("traditions", TRADITIONS)) & set(TRADITIONS) < set(TRADITIONS) for l in raw["lines"])
+    return Bani(raw["slug"], raw["name"], raw["source"], lines, raw.get("numbered"), tradition, has_versions)

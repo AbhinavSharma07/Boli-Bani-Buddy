@@ -1,7 +1,5 @@
 {
  "ੴ": {"spoken": "ਇਕ ਓਅੰਕਾਰ", "note": "ੴ is read 'Ik Oankaar'."},
- "ਓਹੁ": {"spoken": "ਓਹ", "note": "The pronoun ਓਹੁ is read 'oh'; its aunkar is not spoken."},
- "ਏਹੁ": {"spoken": "ਏਹ", "note": "The pronoun ਏਹੁ is read 'eh'; its aunkar is not spoken."},
- "ਸੁਆਲਿਹੁ": {"spoken": "ਸੁਆਲਿਹ", "note": "ਸੁਆਲਿਹੁ is read 'suaalih'."},
- "ਕਵਣੁ": {"spoken": "ਕਵਣੁ", "note": "ਕਵਣੁ is read 'kavanu'; its aunkar is spoken."}
+ "ਕਵਣੁ": {"spoken": "ਕਵਣੁ", "note": "ਕਵਣੁ is read 'kavanu'; its aunkar is spoken."},
+ "ਗ੍ਰਿਹੁ": {"spoken": "ਗ੍ਰਿਹੁ", "note": "ਗ੍ਰਿਹੁ is read 'girahu'; its aunkar is spoken."}
 }

@@ -90,7 +90,7 @@ def test_banis(client):
 def test_bani_sections(client):
     body = client.get("/api/banis/japji_sahib").json()
     titles = [s["title"] for s in body["sections"]]
-    assert titles[:3] == ["Mangal", "ਜਪੁ", "Pauri 1"]
+    assert titles[:3] == ["Mool Mantar", "ਜਪੁ", "Pauri 1"]
     assert titles[-2:] == ["Pauri 38", "ਸਲੋਕੁ"]
     assert len(titles) == 41
     word = body["sections"][1]["lines"][1]["words"][0]
@@ -184,3 +184,105 @@ def test_serves_web_app(client):
     res = client.get("/")
     assert res.status_code == 200
     assert "Boli-Bani-Buddy" in res.text
+
+
+def test_traditions(client):
+    t = client.get("/api/traditions").json()
+    assert t["default"] == "sgpc" and set(t["traditions"]) == {"sgpc", "taksal", "buddhadal"}
+    taksal = client.get("/api/banis/japji_sahib", params={"tradition": "taksal"}).json()
+    assert taksal["tradition"] == "taksal" and taksal["has_versions"] is False
+    assert client.get("/api/banis/japji_sahib", params={"tradition": "nope"}).status_code == 404
+
+
+def test_students(client):
+    a = client.post("/api/students", json={"name": "Simran"}).json()
+    assert client.post("/api/students", json={"name": "simran"}).json() == a
+    assert client.post("/api/students", json={"name": "  "}).status_code == 422
+    assert client.get("/api/students").json() == [a]
+
+
+def test_score_records_progress(client):
+    s = client.post("/api/students", json={"name": "Arjan"}).json()["id"]
+    res = client.post("/api/score", data={"bani": "japji_sahib", "line": 14, "student": s},
+                      files={"audio": ("r.wav", wav(2), "audio/wav")}).json()
+    assert res["progress"]["best"] == {"14": 90}
+    assert res["progress"]["today_lines"] == 1 and res["progress"]["streak"] == 1
+    summary = client.get(f"/api/students/{s}/progress", params={"bani": "japji_sahib"}).json()
+    assert summary["best"] == {"14": 90}
+
+
+def test_score_without_student_records_nothing(client):
+    res = post(client, wav(2)).json()
+    assert "progress" not in res
+
+
+def test_unknown_student(client):
+    assert client.post("/api/score", data={"bani": "japji_sahib", "line": 14, "student": 999},
+                       files={"audio": ("r.wav", wav(2), "audio/wav")}).status_code == 404
+    assert client.get("/api/students/999/progress").status_code == 404
+
+
+@pytest.mark.parametrize("path", ["/", "/style.css", "/app.js"])
+def test_web_files_are_always_revalidated(client, path):
+    res = client.get(path)
+    assert res.status_code == 200
+    assert res.headers["cache-control"] == "no-cache"
+
+
+def test_index_links_versioned_assets(client):
+    html = client.get("/").text
+    assert 'href="style.css?v=' in html and 'src="app.js?v=' in html
+    assert client.get("/index.html").text == html
+
+
+def test_only_japji_is_offered(client):
+    assert [b["slug"] for b in client.get("/api/banis").json()] == ["japji_sahib"]
+    assert client.get("/api/banis/sohila_sahib").status_code == 404
+
+
+def test_upload_too_large(client):
+    assert post(client, b"0" * (11 * 1024 * 1024)).status_code == 413
+
+
+def test_strange_sample_rate_is_refused_before_decoding(client):
+    buf = io.BytesIO()
+    sf.write(buf, np.zeros(1000, dtype=np.float32), 1000, format="WAV")
+    assert post(client, buf.getvalue()).status_code == 400
+
+
+def test_invalid_samples_are_refused(client):
+    buf = io.BytesIO()
+    a = np.zeros(48000 * 2, dtype=np.float32)
+    a[100] = np.nan
+    sf.write(buf, a, 48000, format="WAV", subtype="FLOAT")
+    assert post(client, buf.getvalue()).status_code == 400
+
+
+def test_too_long_is_refused_from_the_header(client):
+    assert post(client, wav(61, rate=8000)).status_code == 422
+
+
+def test_long_name_is_refused(client):
+    res = client.post("/api/students", json={"name": "A" * 41})
+    assert res.status_code == 422 and "40 characters" in res.json()["detail"]
+
+
+def test_timezone_is_validated(client):
+    s = client.post("/api/students", json={"name": "Tz"}).json()["id"]
+    assert client.get(f"/api/students/{s}/progress", params={"tz": 330}).status_code == 200
+    assert client.get(f"/api/students/{s}/progress", params={"tz": 5000}).status_code == 422
+
+
+def test_private_mode_lists_only_requested_students(scorer, speaker, google):
+    client = TestClient(create_app(scorer_factory=lambda: scorer, voices={"google": lambda: google, "mms": lambda: speaker},
+                                   voice=AllVoice(), private_students=True))
+    a = client.post("/api/students", json={"name": "A"}).json()["id"]
+    client.post("/api/students", json={"name": "B"})
+    assert client.get("/api/students").json() == []
+    assert [s["name"] for s in client.get("/api/students", params={"ids": f"{a}"}).json()] == ["A"]
+
+
+def test_shared_mode_lists_everyone(client):
+    client.post("/api/students", json={"name": "A"})
+    client.post("/api/students", json={"name": "B"})
+    assert [s["name"] for s in client.get("/api/students", params={"ids": ""}).json()] == ["A", "B"]

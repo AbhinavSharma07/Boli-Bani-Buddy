@@ -1,5 +1,7 @@
 import hashlib
 import io
+import os
+import threading
 from pathlib import Path
 
 DEFAULT_TTS_MODEL = "facebook/mms-tts-pan"
@@ -23,6 +25,7 @@ class CachedVoice:
 
     def __init__(self, cache_dir=CACHE_DIR):
         self.cache_dir = Path(cache_dir) if cache_dir else None
+        self._lock = threading.Lock()
 
     def synthesize(self, text, rate):
         raise NotImplementedError
@@ -32,13 +35,19 @@ class CachedVoice:
 
     def wav(self, text, rate=NORMAL_RATE):
         if not self.cache_dir:
-            return self.synthesize(text, rate)
+            with self._lock:
+                return self.synthesize(text, rate)
         path = self.cache_dir / f"{self._key(text, rate)}.wav"
         if path.exists():
             return path.read_bytes()
-        data = self.synthesize(text, rate)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(data)
+        with self._lock:
+            if path.exists():
+                return path.read_bytes()
+            data = self.synthesize(text, rate)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = path.with_suffix(f".{os.getpid()}.{threading.get_ident()}.tmp")
+            tmp.write_bytes(data)
+            os.replace(tmp, path)
         return data
 
     def clip(self, text, start, end, rate=NORMAL_RATE):

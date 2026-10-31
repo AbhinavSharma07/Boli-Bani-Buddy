@@ -8,6 +8,8 @@ const SCALES = [0.85, 1, 1.15, 1.3, 1.5];
 const VOICE_LEVEL = 0.12;
 const SILENCE_WARN_MS = 1500;
 const TAIL_MS = 600;
+const DAILY_GOAL = 10;
+const CLEAR = 80;
 const SVG = (body, size = 16) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 const ICONS = {
   sun: SVG('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'),
@@ -18,11 +20,17 @@ const ICONS = {
   slow: SVG('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/>'),
   play: SVG('<path d="M7 4v16l13-8z" fill="currentColor" stroke="none"/>', 12),
   square: SVG('<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none"/>', 12),
+  flame: SVG('<path d="M12 2c1 3 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-8z" fill="currentColor" stroke="none"/><path d="M6 14a6 6 0 0 0 12 0"/>', 15),
+  user: SVG('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', 15),
 };
 
 const state = {
   slug: null,
   bani: null,
+  banis: [],
+  traditions: {},
+  student: null,
+  progress: null,
   rules: {},
   sec: 0,
   idx: 0,
@@ -34,11 +42,10 @@ const state = {
   recorder: null,
   busy: false,
   best: {},
-  scores: [],
   levels: [],
   level: 0,
   lastVoice: 0,
-  prefs: { scale: 1, theme: null, welcomed: false },
+  prefs: { scale: 1, theme: null, welcomed: false, student: null, tradition: null, slug: null },
 };
 
 const store = {
@@ -69,12 +76,27 @@ function el(tag, attrs = {}, ...children) {
   return node;
 }
 
+const OFFLINE = "Can't reach the Boli-Bani-Buddy server. Check that it is running, then try again.";
+
+async function request(path, options) {
+  try {
+    return await fetch(path, options);
+  } catch {
+    throw new Error(OFFLINE);
+  }
+}
+
 async function api(path, options) {
-  const res = await fetch(path, options);
+  const res = await request(path, options);
   const body = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(body.detail || `Request failed (${res.status})`);
+  if (!res.ok) {
+    const detail = typeof body.detail === "string" ? body.detail : "Something went wrong. Please try again.";
+    throw new Error(detail);
+  }
   return body;
 }
+
+const tzMinutes = () => -new Date().getTimezoneOffset();
 
 const sections = () => state.bani.sections;
 const section = () => sections()[state.sec];
@@ -87,10 +109,16 @@ class Recorder {
     this.stream = await navigator.mediaDevices.getUserMedia({
       audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true },
     });
-    this.ctx = new AudioContext();
-    await this.ctx.audioWorklet.addModule("recorder-worklet.js");
-    this.source = this.ctx.createMediaStreamSource(this.stream);
-    this.node = new AudioWorkletNode(this.ctx, "recorder");
+    try {
+      this.ctx = new AudioContext();
+      await this.ctx.audioWorklet.addModule("recorder-worklet.js");
+      this.source = this.ctx.createMediaStreamSource(this.stream);
+      this.node = new AudioWorkletNode(this.ctx, "recorder");
+    } catch (err) {
+      this.stream.getTracks().forEach((t) => t.stop());
+      if (this.ctx) this.ctx.close();
+      throw err;
+    }
     this.chunks = [];
     this.node.port.onmessage = (e) => {
       this.chunks.push(e.data);
@@ -219,7 +247,7 @@ function voiceBuffer(params) {
   const url = `/api/speak?${new URLSearchParams({ bani: state.slug, ...params })}`;
   return async (ctx) => {
     if (!voiceCache.has(url)) {
-      const res = await fetch(url);
+      const res = await request(url);
       if (!res.ok) throw new Error("Could not load the pronunciation audio.");
       voiceCache.set(url, await ctx.decodeAudioData(await res.arrayBuffer()));
     }
@@ -273,7 +301,11 @@ function setRecordUI(mode) {
   btn.classList.toggle("busy", mode === "busy");
   $("record-icon").innerHTML = mode === "recording" ? ICONS.stop : ICONS.mic;
   btn.setAttribute("aria-label", { recording: "Stop and check", busy: "Checking" }[mode] || "Start reciting");
-  if (mode !== "recording") {
+  const recording = mode === "recording";
+  $("cancel-rec").hidden = !recording;
+  $("prev").hidden = recording;
+  $("next").hidden = recording;
+  if (!recording) {
     btn.style.setProperty("--level", 0);
     $("voice").hidden = true;
   }
@@ -314,7 +346,9 @@ function verdict(result) {
   const n = result.words.filter((w) => w.score != null).length;
   const good = result.words.filter((w) => w.status === "correct").length;
   const cut = result.cut_off ? ". The recording stopped before you finished, so the last word was not checked. Tap a moment after the last word." : "";
-  const sub = `${good} of ${n} words correct${cut}`;
+  const close = result.words.filter((w) => w.status === "correct" && w.score < CLEAR).length;
+  const clearer = close ? ` · ${close} could be clearer` : "";
+  const sub = `${good} of ${n} words correct${clearer}${cut}`;
   if (result.partial) return ["You recited only part of the line.", `${sub}. Recite the whole line, up to the end.`];
   if (result.score >= 85) return ["Shabaash! Very well recited.", sub];
   if (result.score >= 60) return ["Good. Look at the highlighted words.", sub];
@@ -324,7 +358,10 @@ function verdict(result) {
 function sectionStats(s) {
   const ids = s.lines.map((l) => l.id).filter((id) => id in state.best);
   const best = ids.length ? Math.round(ids.reduce((a, id) => a + state.best[id], 0) / ids.length) : null;
-  return { best, done: ids.length / s.lines.length };
+  const tip = best == null
+    ? "Not practised yet"
+    : `Best score ${best}${ids.length > 1 ? " (average of your best on each line)" : ""} · ${ids.length} of ${s.lines.length} line${s.lines.length === 1 ? "" : "s"} practised`;
+  return { best, done: ids.length / s.lines.length, tip };
 }
 
 function renderSections() {
@@ -333,10 +370,11 @@ function renderSections() {
   list.replaceChildren();
   select.replaceChildren();
   sections().forEach((s, i) => {
-    const { best, done } = sectionStats(s);
+    const { best, done, tip } = sectionStats(s);
     list.append(el("li", {},
-      el("button", { "aria-current": i === state.sec ? "true" : "false", onclick: () => goTo(i, 0) },
+      el("button", { "aria-current": i === state.sec ? "true" : "false", title: tip, onclick: () => goTo(i, 0) },
         el("span", { class: "sec-title" }, s.title),
+        s.heading ? el("span", { class: "sec-heading" }, s.heading) : null,
         el("span", { class: "sec-best", style: best == null ? "" : `color: ${bandColor(best)}` }, best == null ? "" : String(best)),
         done ? el("span", { class: "sec-bar" }, el("span", { style: `width:${Math.round(done * 100)}%` })) : null,
       ),
@@ -377,7 +415,8 @@ function renderLine() {
   const l = line();
   const s = section();
   $("crumbs").replaceChildren(
-    `Ang ${l.ang} · `, el("b", {}, s.title), ` · line ${state.idx + 1} of ${s.lines.length}`,
+    `Ang ${l.ang} · `, el("b", {}, s.title), s.heading ? ` · ${s.heading}` : "",
+    ` · line ${state.idx + 1} of ${s.lines.length}`,
   );
 
   const box = $("line");
@@ -392,7 +431,8 @@ function renderLine() {
   } else {
     l.words.forEach((w, i) => {
       const r = state.result && state.result.words[i];
-      const cls = ["word", w.rules.length ? "hint" : "", r ? r.status : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : ""];
+      const close = r && r.status === "correct" && r.score < CLEAR;
+      const cls = ["word", w.rules.length ? "hint" : "", r ? r.status : "", close ? "close" : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : ""];
       box.append(el("button", {
         class: cls.filter(Boolean).join(" "),
         style: r && state.fresh ? `animation-delay:${i * 70}ms` : "",
@@ -468,7 +508,11 @@ function renderDetail() {
       w.spoken !== w.text
         ? el("span", { class: "detail-spoken" }, "Read as ", el("b", { lang: "pa" }, w.spoken), w.roman ? ` (${w.roman})` : "")
         : el("span", { class: "detail-spoken" }, w.roman || ""),
-      r && r.score != null ? el("span", { class: `badge ${r.status}` }, `${r.status} · ${r.score}`) : null,
+      r && r.score != null
+        ? (r.status === "correct" && r.score < CLEAR
+          ? el("span", { class: "badge unclear" }, `almost right · ${r.score}`)
+          : el("span", { class: `badge ${r.status}` }, `${r.status} · ${r.score}`))
+        : null,
       r && r.status === "cut" ? el("span", { class: "badge cut" }, "not finished") : null,
     ),
   ];
@@ -508,17 +552,184 @@ function renderDetail() {
   box.hidden = false;
 }
 
-function renderSession() {
-  const n = state.scores.length;
-  if (!n) {
-    $("session").textContent = "";
+function renderStudent() {
+  const who = $("who");
+  who.innerHTML = `${ICONS.user} `;
+  who.append(state.student ? state.student.name : "Not saving");
+  who.classList.toggle("guest", !state.student);
+  const p = state.progress;
+  $("stats").hidden = !p;
+  if (!p) return;
+  const days = `${p.streak} day${p.streak === 1 ? "" : "s"}`;
+  $("streak").innerHTML = `${ICONS.flame} `;
+  $("streak").append(days);
+  $("streak").classList.toggle("lit", p.streak > 0);
+  $("streak").title = p.streak ? `You have practised ${days} in a row` : "Practise today to start a streak";
+  $("today-text").textContent = `Today ${Math.min(p.today_lines, DAILY_GOAL)}/${DAILY_GOAL}`;
+  $("today-fill").style.width = `${Math.min(100, (p.today_lines / DAILY_GOAL) * 100)}%`;
+  $("today").classList.toggle("done", p.today_lines >= DAILY_GOAL);
+  $("today").title = `${p.today_lines} line${p.today_lines === 1 ? "" : "s"} practised today · goal ${DAILY_GOAL}`;
+}
+
+function findLine(lineId) {
+  for (const [sec, s] of sections().entries()) {
+    const idx = s.lines.findIndex((l) => l.id === lineId);
+    if (idx >= 0) return [sec, idx];
+  }
+  return null;
+}
+
+function weakButton(w) {
+  const [sec, idx] = findLine(w.line_id);
+  const where = sec === state.sec ? `line ${idx + 1}` : `${sections()[sec].title} · line ${idx + 1}`;
+  return el("button", {
+    class: "weak-word",
+    title: `Missed ${w.misses} of ${w.attempts} times · ${sections()[sec].title}, line ${idx + 1}`,
+    onclick: () => {
+      goTo(sec, idx);
+      select(w.index);
+      $("line-card").scrollIntoView({ behavior: "smooth", block: "center" });
+    },
+  },
+    el("span", { class: "g", lang: "pa" }, w.text),
+    el("span", { class: "weak-where" }, `${where} · missed ${w.misses}×`),
+  );
+}
+
+function renderWeak() {
+  const words = (state.progress?.weak_words || []).filter((w) => findLine(w.line_id));
+  const here = words.filter((w) => findLine(w.line_id)[0] === state.sec);
+  const elsewhere = words.filter((w) => findLine(w.line_id)[0] !== state.sec);
+  $("weak").hidden = !words.length;
+  $("weak-title").replaceChildren("Words to practise in ", el("span", {}, section().title));
+  const parts = here.map(weakButton);
+  if (!here.length) parts.push(el("p", { class: "weak-none" }, "No words to practise in this section."));
+  if (elsewhere.length) {
+    parts.push(state.showAllWeak
+      ? el("div", { class: "weak-elsewhere" },
+          el("div", { class: "weak-elsewhere-head" },
+            `In other sections (${elsewhere.length})`,
+            el("button", { class: "weak-toggle", onclick: () => { state.showAllWeak = false; renderWeak(); } }, "hide")),
+          el("div", { class: "weak-list" }, elsewhere.map(weakButton)))
+      : el("button", { class: "weak-toggle", onclick: () => { state.showAllWeak = true; renderWeak(); } },
+          `${elsewhere.length} more in other section${elsewhere.length === 1 ? "" : "s"} · show`));
+  }
+  $("weak-list").replaceChildren(...parts);
+}
+
+function applyProgress(progress) {
+  state.progress = progress;
+  state.best = Object.fromEntries(Object.entries(progress?.best || {}).map(([k, v]) => [Number(k), v]));
+  renderStudent();
+  renderWeak();
+}
+
+async function loadProgress() {
+  if (!state.student) {
+    applyProgress(null);
     return;
   }
-  const avg = Math.round(state.scores.reduce((a, b) => a + b, 0) / n);
-  $("session").replaceChildren(
-    "This session: ", el("strong", {}, String(n)), n === 1 ? " recitation" : " recitations",
-    " · avg ", el("strong", {}, String(avg)),
-  );
+  try {
+    applyProgress(await api(`/api/students/${state.student.id}/progress?bani=${state.slug}&tz=${tzMinutes()}`));
+  } catch {
+    applyProgress(null);
+  }
+}
+
+function renderPickers() {
+  $("bani-select").replaceChildren(...state.banis.map((b) =>
+    el("option", { value: b.slug, selected: b.slug === state.slug }, b.name.gurmukhi)));
+  $("tradition-select").replaceChildren(...Object.entries(state.traditions).map(([key, label]) =>
+    el("option", { value: key, selected: key === state.prefs.tradition }, label)));
+  const showBani = state.banis.length > 1;
+  const showVersion = Boolean(state.bani?.has_versions);
+  for (const [id, show] of [["bani-select", showBani], ["tradition-select", showVersion]]) {
+    $(id).hidden = !show;
+    document.querySelector(`label[for="${id}"]`).hidden = !show;
+  }
+  document.querySelector(".pickers").hidden = !showBani && !showVersion;
+  $("bani-title").textContent = state.bani?.name.gurmukhi || "";
+  $("bani-title").hidden = showBani;
+}
+
+async function openPicker() {
+  const dialog = $("picker");
+  $("picker-error").hidden = true;
+  $("picker-name").value = "";
+  let students = [];
+  try {
+    students = await api(studentsUrl());
+  } catch {}
+  $("picker-list").replaceChildren(...students.map((s) =>
+    el("button", {
+      class: `picker-person${state.student?.id === s.id ? " current" : ""}`,
+      onclick: () => chooseStudent(s),
+    }, el("span", { class: "picker-initial" }, s.name.slice(0, 1).toUpperCase()), el("span", { class: "picker-name" }, s.name))));
+  if (!dialog.open) dialog.showModal();
+  if (!students.length) $("picker-name").focus();
+}
+
+function closePicker() {
+  if (state.prefs.student == null) chooseStudent(null);
+  else $("picker").close();
+}
+
+function studentsUrl() {
+  const ids = [...new Set([...(state.prefs.students || []), state.prefs.student].filter(Boolean))];
+  return `/api/students?ids=${ids.join(",")}`;
+}
+
+async function chooseStudent(student) {
+  state.student = student;
+  state.prefs.student = student ? student.id : 0;
+  if (student) state.prefs.students = [...new Set([...(state.prefs.students || []), student.id])];
+  store.set(state.prefs);
+  $("picker").close();
+  await loadProgress();
+  renderSections();
+  renderLine();
+}
+
+async function addStudent(e) {
+  e.preventDefault();
+  try {
+    const student = await api("/api/students", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: $("picker-name").value }),
+    });
+    await chooseStudent(student);
+  } catch (err) {
+    $("picker-error").textContent = err.message;
+    $("picker-error").hidden = false;
+  }
+}
+
+async function loadBani(slug, position = null) {
+  if (state.recorder || state.busy || state.starting) {
+    renderPickers();
+    return;
+  }
+  stopPlayback();
+  const ticket = (state.loadTicket = (state.loadTicket || 0) + 1);
+  let bani;
+  try {
+    bani = await api(`/api/banis/${slug}?tradition=${state.prefs.tradition}`);
+  } catch (err) {
+    showError(err.message);
+    renderPickers();
+    return;
+  }
+  if (ticket !== state.loadTicket) return;
+  state.slug = slug;
+  state.prefs.slug = slug;
+  store.set(state.prefs);
+  state.bani = bani;
+  renderPickers();
+  await loadProgress();
+  const [sec, idx] = position || [0, 0];
+  const valid = sections()[sec] && sections()[sec].lines[idx];
+  goTo(valid ? sec : 0, valid ? idx : 0);
 }
 
 function applyPrefs() {
@@ -562,10 +773,11 @@ function goTo(sec, idx) {
   state.audio = null;
   state.selected = null;
   showError(null);
-  history.replaceState(null, "", `#${sec}.${idx}`);
+  history.replaceState(null, "", `#${state.slug}/${sec}.${idx}`);
   setHint("Listen first, then tap the mic and recite the line");
   renderSections();
   renderLine();
+  renderWeak();
 }
 
 function move(delta) {
@@ -586,6 +798,20 @@ function move(delta) {
 function timeLimit(l) {
   const sounds = l.words.reduce((n, w) => n + [...w.spoken].length, 0);
   return Math.min(MAX_SECONDS, Math.max(MIN_SECONDS, Math.round(sounds * SECONDS_PER_SOUND * 2.5 + 4)));
+}
+
+async function cancelRecording() {
+  if (!state.recorder) return;
+  clearInterval(state.timer);
+  const recorder = state.recorder;
+  state.recorder = null;
+  await recorder.stop();
+  $("wave").classList.remove("on");
+  $("time-bar").hidden = true;
+  setRecordUI("idle");
+  Object.assign(state, state.beforeRecording || {}, { fresh: false });
+  setHint("Recording cancelled. Tap the mic when you're ready.");
+  renderLine();
 }
 
 async function stopRecording({ tail = 0, heard = true } = {}) {
@@ -610,7 +836,7 @@ async function stopRecording({ tail = 0, heard = true } = {}) {
 }
 
 async function toggleRecord() {
-  if (state.busy) return;
+  if (state.busy || state.starting) return;
   if (state.recorder) {
     await stopRecording({ tail: TAIL_MS, heard: state.heardAt > 0 });
     return;
@@ -623,6 +849,7 @@ async function toggleRecord() {
   state.level = 0;
   state.lastVoice = 0;
   state.heardAt = 0;
+  state.starting = true;
   try {
     await recorder.start((level) => {
       state.levels.push(level);
@@ -637,8 +864,11 @@ async function toggleRecord() {
   } catch (err) {
     showError("Microphone not available. Allow microphone access in the browser and try again.");
     return;
+  } finally {
+    state.starting = false;
   }
   state.recorder = recorder;
+  state.beforeRecording = { result: state.result, audio: state.audio, selected: state.selected };
   state.result = null;
   state.selected = null;
   renderLine();
@@ -670,23 +900,24 @@ async function submit(audio) {
   try {
     const status = await api("/api/status");
     setHint(status.model_loaded ? "Checking your recitation…" : "Loading the speech model (first time only, this can take a few minutes)…");
+    const lineId = line().id;
     const form = new FormData();
     form.append("bani", state.slug);
-    form.append("line", line().id);
+    form.append("line", lineId);
+    form.append("tz", tzMinutes());
     form.append("audio", encodeWav(audio.samples, audio.sampleRate), "recording.wav");
+    if (state.student) form.append("student", state.student.id);
     const result = await api("/api/score", { method: "POST", body: form });
     state.result = result;
     state.fresh = true;
     state.audio = audio;
-    if (!result.off_target) {
-      state.scores.push(result.score);
-      state.best[line().id] = Math.max(result.score, state.best[line().id] ?? 0);
-    }
-    const firstIssue = result.words.findIndex((w) => w.status !== "correct" && w.status !== "unchecked");
+    if (result.progress) applyProgress(result.progress);
+    else if (!result.off_target) state.best[lineId] = Math.max(result.score, state.best[lineId] ?? 0);
+    let firstIssue = result.words.findIndex((w) => w.status !== "correct" && w.status !== "unchecked");
+    if (firstIssue < 0) firstIssue = result.words.findIndex((w) => w.status === "correct" && w.score < CLEAR);
     state.selected = firstIssue >= 0 && !result.off_target ? firstIssue : null;
     setHint(result.off_target ? "Tap the mic and try again" : "Tap a word to compare with the correct pronunciation");
     renderSections();
-    renderSession();
   } catch (err) {
     showError(err.message);
     setHint("Tap the mic to try again");
@@ -699,6 +930,7 @@ async function submit(audio) {
 
 function bindControls() {
   $("record").addEventListener("click", toggleRecord);
+  $("cancel-rec").addEventListener("click", cancelRecording);
   $("prev").addEventListener("click", () => move(-1));
   $("next").addEventListener("click", () => move(1));
   $("font-down").addEventListener("click", () => stepScale(-1));
@@ -714,6 +946,23 @@ function bindControls() {
     applyPrefs();
   });
   $("section-select").addEventListener("change", (e) => goTo(Number(e.target.value), 0));
+  $("bani-select").addEventListener("change", (e) => loadBani(e.target.value));
+  $("tradition-select").addEventListener("change", (e) => {
+    state.prefs.tradition = e.target.value;
+    store.set(state.prefs);
+    loadBani(state.slug);
+  });
+  $("who").addEventListener("click", openPicker);
+  $("picker-form").addEventListener("submit", addStudent);
+  $("picker-skip").addEventListener("click", () => chooseStudent(null));
+  $("picker-close").addEventListener("click", closePicker);
+  $("picker").addEventListener("cancel", (e) => {
+    e.preventDefault();
+    closePicker();
+  });
+  $("picker").addEventListener("click", (e) => {
+    if (e.target === e.currentTarget) closePicker();
+  });
   document.querySelectorAll(".chip").forEach((chip) => {
     chip.addEventListener("click", () => {
       const opt = chip.dataset.opt;
@@ -724,7 +973,8 @@ function bindControls() {
   });
   document.addEventListener("keydown", (e) => {
     if (e.target.closest("select, input, textarea")) return;
-    if (e.key === "ArrowLeft") move(-1);
+    if (e.key === "Escape" && state.recorder) cancelRecording();
+    else if (e.key === "ArrowLeft") move(-1);
     else if (e.key === "ArrowRight") move(1);
     else if (e.code === "Space" && e.target === document.body) {
       e.preventDefault();
@@ -739,17 +989,22 @@ async function init() {
   setRecordUI("idle");
   bindControls();
   try {
-    const banis = await api("/api/banis");
-    state.slug = banis[0].slug;
-    [state.bani, state.rules] = await Promise.all([api(`/api/banis/${state.slug}`), api("/api/rules")]);
+    let traditions, students;
+    [state.banis, traditions, state.rules, students] = await Promise.all([
+      api("/api/banis"), api("/api/traditions"), api("/api/rules"), api(studentsUrl()),
+    ]);
+    state.traditions = traditions.traditions;
+    if (!(state.prefs.tradition in state.traditions)) state.prefs.tradition = traditions.default;
+    state.student = students.find((s) => s.id === state.prefs.student) || null;
+    const [hashSlug, pos] = location.hash.slice(1).split("/");
+    const slugs = state.banis.map((b) => b.slug);
+    const slug = [hashSlug, state.prefs.slug].find((s) => slugs.includes(s)) || slugs[0];
+    const position = hashSlug === slug && pos ? pos.split(".").map(Number) : null;
+    await loadBani(slug, position);
+    if (state.prefs.student == null || (state.prefs.student && !state.student)) openPicker();
   } catch (err) {
     showError(`Could not load Gurbani: ${err.message}`);
-    return;
   }
-  $("bani-name").textContent = state.bani.name.gurmukhi;
-  const [sec, idx] = location.hash.slice(1).split(".").map(Number);
-  const valid = Number.isInteger(sec) && sections()[sec] && Number.isInteger(idx) && sections()[sec].lines[idx];
-  goTo(valid ? sec : 0, valid ? idx : 0);
 }
 
 init();
