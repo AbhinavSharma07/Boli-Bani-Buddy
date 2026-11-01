@@ -21,6 +21,30 @@ def _to_wav(audio, sample_rate):
     return buf.getvalue()
 
 
+def stretch(audio, rate, sample_rate, frame_seconds=0.04, search_seconds=0.01):
+    import numpy as np
+
+    frame = int(frame_seconds * sample_rate)
+    hop = frame // 2
+    tol = int(search_seconds * sample_rate)
+    n_out = int(len(audio) / rate)
+    padded = np.concatenate([audio, np.zeros(frame + 2 * tol, dtype=audio.dtype)])
+    window = np.hanning(frame)
+    out = np.zeros(n_out + frame)
+    norm = np.zeros(n_out + frame)
+    prev = 0
+    for k, pos in enumerate(range(0, n_out, hop)):
+        start = 0
+        if k:
+            lo = max(0, min(int(k * hop * rate), len(audio)) - tol)
+            ref = padded[prev + hop:prev + hop + frame]
+            start = lo + int(np.argmax(np.correlate(padded[lo:lo + 2 * tol + frame], ref, "valid")))
+        out[pos:pos + frame] += padded[start:start + frame] * window
+        norm[pos:pos + frame] += window
+        prev = start
+    return (out[:n_out] / np.maximum(norm[:n_out], 1e-3)).astype(np.float32)
+
+
 class CachedVoice:
     model_id = None
 
@@ -106,6 +130,20 @@ class RecordedVoice(CachedVoice):
 
     def synthesize(self, text, rate=NORMAL_RATE):
         raise FileNotFoundError("No recording of this line")
+
+    def _slowed(self, data, rate):
+        import soundfile as sf
+
+        if rate == NORMAL_RATE:
+            return data
+        audio, sr = sf.read(io.BytesIO(data), dtype="float32")
+        return _to_wav(stretch(audio, rate, sr), sr)
+
+    def wav(self, text, rate=NORMAL_RATE):
+        return self._slowed(super().wav(text), rate)
+
+    def clip(self, text, start, end, rate=NORMAL_RATE):
+        return self._slowed(super().clip(text, start, end), rate)
 
     def save(self, text, audio, sample_rate):
         self.cache_dir.mkdir(parents=True, exist_ok=True)

@@ -124,6 +124,7 @@ usually just said fast. When a line occurs more than once, the take with the mos
 Lines are found eight at a time between their neighbours, so talk, repeats or a pause between lines
 do not matter. The recording must start before the first line and contain the lines in order.
 Students see "Recited by ..." under the line; lines not found still use the computer voice.
+`Slowly` plays the recording at 0.7× speed, time-stretched so the voice keeps its pitch.
 
 The clips and their checks are written to `recitation/`, which is not committed: use only a
 recording you have permission to use, and ask the reciter before the app goes public.

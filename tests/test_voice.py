@@ -86,14 +86,27 @@ def test_giani_recording_is_used_wherever_it_has_the_line(tmp_path, monkeypatch)
     voice._checks.cache_clear()
 
 
-def test_recorded_voice_plays_saved_clip_at_any_rate(tmp_path):
-    import numpy as np
+def test_recorded_voice_slows_down_without_changing_pitch(tmp_path):
+    import io
 
-    from bolibani.speech import SLOW_RATE, RecordedVoice
+    import numpy as np
+    import soundfile as sf
+
+    from bolibani.speech import SLOW_RATE, RecordedVoice, stretch
+
+    sr = 16000
+    tone = np.sin(2 * np.pi * 220 * np.arange(sr) / sr).astype(np.float32)
+    slow = stretch(tone, SLOW_RATE, sr)
+    assert len(slow) == int(sr / SLOW_RATE)
+    spectrum = np.abs(np.fft.rfft(slow[2000:-2000]))
+    assert np.fft.rfftfreq(len(slow) - 4000, 1 / sr)[spectrum.argmax()] == pytest.approx(220, abs=3)
 
     recorded = RecordedVoice(tmp_path)
     with pytest.raises(FileNotFoundError):
         recorded.wav("ਸਚ")
-    recorded.save("ਸਚ", np.zeros(1600, dtype=np.float32), 16000)
-    assert recorded.wav("ਸਚ") == recorded.wav("ਸਚ", SLOW_RATE)
-    assert recorded.clip("ਸਚ", 0.02, 0.05)[:4] == b"RIFF"
+    recorded.save("ਸਚ", tone, sr)
+    normal, _ = sf.read(io.BytesIO(recorded.wav("ਸਚ")))
+    slowed, _ = sf.read(io.BytesIO(recorded.wav("ਸਚ", SLOW_RATE)))
+    assert len(slowed) == int(len(normal) / SLOW_RATE)
+    word, _ = sf.read(io.BytesIO(recorded.clip("ਸਚ", 0.2, 0.5, SLOW_RATE)))
+    assert len(word) > 0.3 * sr / SLOW_RATE
