@@ -161,7 +161,7 @@ def load_bani(slug, tradition=DEFAULT_TRADITION):
             larivaar=l["larivaar"],
             transliteration=l["transliteration"],
             translation=l["translation"],
-            visraam=tuple((v["word"], v["type"]) for v in l["visraam"]),
+            visraam=tuple((int(v["word"]), v["type"]) for v in l["visraam"]),
             words=tuple(pronounce_line(l["gurmukhi"])),
         )
         for l in keep

@@ -69,6 +69,7 @@
 
       <div class="toggles" role="group" aria-label="Display options">
         <button class="chip" data-opt="hints" aria-pressed="true" title="Underline words that are read differently from how they are written">Hints</button>
+        <button class="chip" data-opt="vishraam" aria-pressed="true" title="Where to pause: a tall orange mark is a long pause (vishraam), a short light mark is a brief pause (yamki)">Vishraam</button>
         <button class="chip" data-opt="roman" aria-pressed="true" title="How each word sounds, in English letters. aa = long a, ee = long i, (n) = nasal sound, capital T D N R = tongue curled back, dh/th = soft d/t">Pronunciation</button>
         <button class="chip" data-opt="meaning" aria-pressed="false" title="English translation of the line">Meaning</button>
         <button class="chip" data-opt="larivaar" aria-pressed="false" title="Show the line without spaces between words, as in the Guru Granth Sahib">Larivaar</button>
@@ -109,6 +110,7 @@
         <div class="verdict">
           <div class="verdict-title" id="verdict-title"></div>
           <div class="verdict-sub" id="verdict-sub"></div>
+          <p class="pause-note" id="pause-note" hidden></p>
           <div class="legend">
             <span class="dot correct"></span>correct
             <span class="dot unclear"></span>unclear

@@ -36,7 +36,7 @@ const state = {
   rules: {},
   sec: 0,
   idx: 0,
-  opts: { hints: true, roman: true, meaning: false, larivaar: false },
+  opts: { hints: true, vishraam: true, roman: true, meaning: false, larivaar: false },
   result: null,
   fresh: false,
   audio: null,
@@ -467,9 +467,29 @@ function renderLine() {
   box.classList.toggle("hide-roman", !state.opts.roman);
   box.replaceChildren();
 
+  const marks = Object.fromEntries(state.opts.vishraam ? l.visraam || [] : []);
+  const heardPauses = Object.fromEntries(((state.result && state.result.pauses) || []).map((p) => [p.word, p]));
+  const pauseMark = (i) => {
+    const p = heardPauses[i];
+    const type = marks[i] || (p && p.type);
+    if (!type && !(p && p.type == null)) return null;
+    const how = !p ? "" : p.type == null ? "wrong" : p.paused ? "done" : "skipped";
+    const name = type === "y" ? "Short pause (yamki)" : "Long pause (vishraam)";
+    const title = how === "wrong" ? "You stopped here, in the middle of a phrase"
+      : how === "done" ? `${name}: you paused here` : how === "skipped" ? `${name}: try pausing here` : name;
+    return el("span", { class: `pause ${type || "stop"} ${how}`.trim(), title, "aria-label": title });
+  };
+
   if (state.opts.larivaar && !state.result) {
     box.classList.add("larivaar");
-    box.textContent = l.larivaar;
+    const joined = l.words.map((w) => w.text).join("");
+    const tail = l.larivaar.startsWith(joined) ? l.larivaar.slice(joined.length) : "";
+    if (tail || joined === l.larivaar) {
+      l.words.forEach((w, i) => box.append(w.text, pauseMark(i) || ""));
+      box.append(tail);
+    } else {
+      box.textContent = l.larivaar;
+    }
   } else {
     l.words.forEach((w, i) => {
       const r = state.result && state.result.words[i];
@@ -484,6 +504,8 @@ function renderLine() {
         el("span", { class: "g" }, w.text),
         el("span", { class: "r" }, w.roman || ""),
       ));
+      const mark = pauseMark(i);
+      if (mark) box.append(mark);
     });
   }
   $("meaning").textContent = state.opts.meaning ? l.translation || "" : "";
@@ -545,6 +567,23 @@ function renderResult() {
   const [title, sub] = verdict(r);
   $("verdict-title").textContent = title;
   $("verdict-sub").textContent = sub;
+  renderPauseNote(r);
+}
+
+function renderPauseNote(r) {
+  const note = $("pause-note");
+  const ps = r.pauses || [];
+  const words = line().words;
+  const named = (list) => list.slice(0, 2).flatMap((p, k) => [k ? ", " : "", el("b", { lang: "pa" }, words[p.word].text)]);
+  const marked = ps.filter((p) => p.type);
+  const skipped = marked.filter((p) => !p.paused);
+  const wrong = ps.filter((p) => p.type == null);
+  const parts = [];
+  if (marked.length) parts.push(`Vishraam: paused at ${marked.length - skipped.length} of ${marked.length}`);
+  if (skipped.length) parts.push(el("span", {}, "try a short pause after ", ...named(skipped)));
+  if (wrong.length) parts.push(el("span", { class: "wrong" }, "avoid stopping after ", ...named(wrong), " (it breaks the phrase)"));
+  note.hidden = !parts.length;
+  note.replaceChildren(...parts.flatMap((p, k) => [k ? " · " : "", p]));
 }
 
 function renderDetail() {
@@ -571,6 +610,8 @@ function renderDetail() {
     ),
   ];
   if (r && r.tip) parts.push(el("p", {}, el("b", {}, "Tip: "), r.tip));
+  const mark = Object.fromEntries(line().visraam || [])[i];
+  if (mark) parts.push(el("p", {}, mark === "y" ? "Pause briefly after this word (yamki)." : "Pause after this word (vishraam)."));
   if (!(r && r.issue)) for (const rule of w.rules) parts.push(el("p", {}, w.note || state.rules[rule] || ""));
   if (r && r.heard && r.status !== "correct" && r.status !== "cut") parts.push(el("p", {}, "Heard: ", el("span", { lang: "pa" }, r.heard)));
   if (parts.length === 1 && !w.rules.length) parts.push(el("p", {}, "Read this word as it is written."));

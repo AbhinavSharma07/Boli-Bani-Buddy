@@ -4,7 +4,7 @@ import pytest
 from bolibani.align import AlignmentError, ctc_viterbi, greedy_decode, locate
 from bolibani.gurmukhi import normalize
 from bolibani.pronounce import pronounce_line
-from bolibani.scoring import ends_mid_speech, score_log_probs
+from bolibani.scoring import WordResult, ends_mid_speech, pauses, score_log_probs
 
 CHARS = list("ਆਦਿਸਚੁਜੁਗਾਨਾਮਕਰਤਪੁਰਖਹੋਇਓਅੰਏੱਲਂੀਈਣੂ")
 
@@ -266,3 +266,16 @@ def test_cut_off_partial_keeps_unsaid_words_missed(model):
     assert result.partial
     assert {w.status for w in result.words[4:]} == {"missed"}
     assert all(w.score == 0 for w in result.words[4:])
+
+
+def test_pauses_at_marks_and_mid_phrase():
+    sr = 16000
+    audio = np.sin(np.arange(4 * sr) * 0.3).astype(np.float32)
+    audio[int(0.95 * sr):int(1.25 * sr)] = 0
+    audio[int(2.45 * sr):int(2.95 * sr)] = 0
+    spans = [(0.0, 0.9), (1.3, 1.9), (1.95, 2.4), (3.0, 3.4), (3.5, 3.9)]
+    words = [WordResult(i, "w", "w", 90, "correct", a, b, "") for i, (a, b) in enumerate(spans)]
+    words[4].status, words[4].score = "missed", 0
+    found = pauses(audio, words, [(0, "v"), (1, "y"), (3, "v")])
+    assert [(p.word, p.type, p.paused) for p in found] == [(0, "v", True), (1, "y", False), (2, None, True)]
+    assert found[2].seconds >= 0.45

@@ -1,5 +1,5 @@
 import difflib
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 
 import numpy as np
 
@@ -22,6 +22,9 @@ LITTLE_HEARD = 0.35
 SPEECH_RMS = 0.01
 CUT_RATIO = 0.5
 CUT_WINDOW = 0.6
+QUIET_LEVEL = 0.2
+PAUSED = 0.15
+WRONG_PAUSE = 0.4
 
 
 @dataclass
@@ -39,6 +42,14 @@ class WordResult:
 
 
 @dataclass
+class Pause:
+    word: int
+    type: str
+    seconds: float
+    paused: bool
+
+
+@dataclass
 class LineResult:
     score: int
     words: list
@@ -49,6 +60,7 @@ class LineResult:
     partial: bool = False
     too_little: bool = False
     cut_off: bool = False
+    pauses: list = field(default_factory=list)
 
     def to_dict(self):
         return asdict(self)
@@ -302,6 +314,34 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
     )
 
 
+def _longest(flags):
+    best = run = 0
+    for f in flags:
+        run = run + 1 if f else 0
+        best = max(best, run)
+    return best
+
+
+def pauses(audio, words, visraam, sample_rate=16000):
+    hop = int(FRAME_SECONDS * sample_rate)
+    n = len(audio) // hop
+    if n == 0:
+        return []
+    rms = np.sqrt((audio[:n * hop].reshape(n, hop) ** 2).mean(axis=1))
+    quiet = rms < QUIET_LEVEL * np.percentile(rms, 90)
+    marks = dict(visraam)
+    found = []
+    for a, b in zip(words, words[1:]):
+        if a.score is None or b.score is None or "missed" in (a.status, b.status):
+            continue
+        seconds = round(_longest(quiet[int(a.end / FRAME_SECONDS):int(b.start / FRAME_SECONDS)]) * FRAME_SECONDS, 2)
+        if a.index in marks:
+            found.append(Pause(a.index, marks[a.index], seconds, seconds >= PAUSED))
+        elif seconds >= WRONG_PAUSE:
+            found.append(Pause(a.index, None, seconds, True))
+    return found
+
+
 class Scorer:
     def __init__(self, model=None):
         if model is None:
@@ -311,4 +351,7 @@ class Scorer:
 
     def score(self, audio, line):
         words = pronounce_line(line) if isinstance(line, str) else list(line.words)
-        return score_log_probs(self.model.log_probs(audio), words, self.model, cut_off=ends_mid_speech(audio))
+        result = score_log_probs(self.model.log_probs(audio), words, self.model, cut_off=ends_mid_speech(audio))
+        if not result.off_target:
+            result.pauses = pauses(audio, result.words, getattr(line, "visraam", ()))
+        return result

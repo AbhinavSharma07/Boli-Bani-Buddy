@@ -298,6 +298,15 @@ main { padding: 24px 32px 40px; min-width: 0; }
 .hide-roman .word .r { display: none; }
 .show-hints .word.hint .g { text-decoration: underline dotted var(--navy) 2px; text-underline-offset: 8px; }
 .show-hints .word.hint .r { color: var(--navy); font-weight: 500; }
+.pause { align-self: flex-start; width: 4px; height: 1.05em; margin: .3em 2px 0; border-radius: 2px; background: var(--accent); flex: none; }
+.pause.y { height: .6em; margin-top: .55em; opacity: .55; }
+.pause.done { background: var(--correct); opacity: 1; }
+.pause.skipped { background: none; border: 2px dashed var(--accent); width: 0; }
+.pause.wrong { background: var(--wrong); }
+.larivaar .pause { display: inline-block; vertical-align: -0.1em; margin: 0 3px; }
+.pause-note { margin: 6px 0 0; font-size: 13px; color: var(--ink-2); }
+.pause-note b { color: var(--accent); font-weight: 600; }
+.pause-note .wrong b { color: var(--wrong); }
 .word.selected { outline: 2px solid var(--navy); }
 
 .word.correct { background: var(--correct-bg); }

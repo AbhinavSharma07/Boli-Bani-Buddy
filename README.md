@@ -75,6 +75,13 @@ noise are answered with "That didn't sound like this line" (score 0, no word mar
 chance); a recording with very few sounds gets "We only heard a little"; a recitation that matches
 the start of the line is scored as partial, with the unsaid words marked missed.
 
+Pauses are checked from the audio, as guidance only: they never change the score. At each
+vishraam mark, a silence of 0.15 s or more counts as paused (green); otherwise the student is
+reminded to pause there. A silence of 0.4 s or more where there is no mark is flagged, since
+stopping mid-phrase can change the meaning. Missed marks are only a reminder because fast path
+often reads through them: Bhai Manpreet Singh Ji's recitation pauses audibly at about one mark
+in five, while it stops for 0.4 s at fewer than 3% of unmarked word gaps.
+
 Thresholds were tuned on synthetic recitations of 70 Japji Sahib lines (computer voice, read
 correctly and read as written): 90% of correctly read words are marked correct, no correctly
 read word is told it read a silent matra aloud, and 65% of silent matras read aloud are caught.
@@ -142,6 +149,8 @@ what was heard, and to replay your own recording of that word. The first check a
 server loads the speech model; the very first time this includes the 3.9 GB download.
 
 - `Hints` underlines words whose spoken form differs from the written form
+- `Vishraam` marks where to pause: a tall orange bar for a long pause (vishraam), a short light
+  bar for a brief one (yamki), from BaniDB's STTM marks (436 in Japji Sahib); also in Larivaar
 - `Pronunciation` shows the transliteration (the word in English letters, as it is spoken) under each word
 - `Meaning` shows the English translation
 - `Larivaar` shows the line without spaces, as in the Guru Granth Sahib

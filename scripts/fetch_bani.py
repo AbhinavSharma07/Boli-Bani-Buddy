@@ -28,7 +28,7 @@ def convert(raw, slug, numbered=None):
             "larivaar": v["larivaar"]["unicode"],
             "transliteration": v["transliteration"]["en"],
             "translation": (v.get("translation") or {}).get("en", {}).get("bdb"),
-            "visraam": [{"word": p["p"], "type": p["t"]} for p in (v.get("visraam") or {}).get("sttm", [])],
+            "visraam": [{"word": int(p["p"]), "type": p["t"]} for p in (v.get("visraam") or {}).get("sttm", [])],
             "traditions": [name for name, key in TRADITIONS.items() if item.get(key)],
         })
     return {
