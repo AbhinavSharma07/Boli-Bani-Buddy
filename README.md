@@ -152,7 +152,8 @@ server loads the speech model; the very first time this includes the 3.9 GB down
 - `Vishraam` marks where to pause: a tall orange bar for a long pause (vishraam), a short light
   bar for a brief one (yamki), from BaniDB's STTM marks (436 in Japji Sahib); also in Larivaar
 - `Pronunciation` shows the transliteration (the word in English letters, as it is spoken) under each word
-- `Meaning` shows the English translation
+- `Meaning` shows the meaning of the line, in English (Dr. Sant Singh Khalsa) or Punjabi
+  (Prof. Sahib Singh, Sri Guru Granth Sahib Darpan), both from BaniDB; the choice is remembered
 - `Larivaar` shows the line without spaces, as in the Guru Granth Sahib
 - Keyboard: `Space` record/stop, `←` `→` previous/next line
 

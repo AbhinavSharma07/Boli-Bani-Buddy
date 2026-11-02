@@ -325,7 +325,14 @@ main { padding: 24px 32px 40px; min-width: 0; }
 @keyframes reveal { from { transform: translateY(4px) scale(.96); opacity: .4; } }
 
 .meaning { margin: 22px auto 0; max-width: 640px; color: var(--ink-2); text-align: center; font-size: 14px; }
-.meaning:empty { display: none; }
+.meaning-langs { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; gap: 2px; margin-bottom: 8px; }
+.lang { border: 0; background: none; color: var(--ink-2); font: 500 12px var(--ui); padding: 3px 12px; border-radius: 999px; cursor: pointer; }
+.lang[lang="pa"] { font-family: var(--gurmukhi); font-size: 13px; }
+.lang[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.meaning-text { margin: 0; line-height: 1.6; }
+.meaning-text:lang(pa) { font-family: var(--gurmukhi); font-size: 16px; color: var(--ink); }
+.meaning-credit { margin: 6px 0 0; font-size: 11px; color: var(--ink-2); opacity: .8; }
+.meaning-credit:lang(pa), .meaning-text:lang(pa) + .meaning-credit { font-family: var(--gurmukhi); }
 
 .controls { display: flex; align-items: center; justify-content: center; gap: 28px; margin-top: 28px; }
 .nav-btn {

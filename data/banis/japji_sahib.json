@@ -16,7 +16,8 @@
    "gurmukhi": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
    "larivaar": "ੴਸਤਿਨਾਮੁਕਰਤਾਪੁਰਖੁਨਿਰਭਉਨਿਰਵੈਰੁਅਕਾਲਮੂਰਤਿਅਜੂਨੀਸੈਭੰਗੁਰਪ੍ਰਸਾਦਿ॥",
    "transliteration": "ikOankaar sat naam karataa purakh nirabhau niravair akaal moorat ajoonee saibha(n) gur prasaadh ||",
-   "translation": "One Universal Creator God. The Name Is Truth. Creative Being Personified. No Fear. No Hatred. Image Of The Undying, Beyond Birth, Self-Existent. By Guru's Grace ~",
+   "translation": "One Universal Creator God. The Name Is Truth. Creative Being Personified. No Fear. No Hatred. Image Of The Undying, Beyond Birth, Self-Existent. By Guru's Grace",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਇੱਕ ਹੈ, ਜਿਸ ਦਾ ਨਾਮ 'ਹੋਂਦ ਵਾਲਾ' ਹੈ ਜੋ ਸ੍ਰਿਸ਼ਟੀ ਦਾ ਰਚਨਹਾਰ ਹੈ, ਜੋ ਸਭ ਵਿਚ ਵਿਆਪਕ ਹੈ, ਭੈ ਤੋਂ ਰਹਿਤ ਹੈ, ਵੈਰ-ਰਹਿਤ ਹੈ, ਜਿਸ ਦਾ ਸਰੂਪ ਕਾਲ ਤੋਂ ਪਰੇ ਹੈ, (ਭਾਵ, ਜਿਸ ਦਾ ਸਰੀਰ ਨਾਸ-ਰਹਿਤ ਹੈ), ਜੋ ਜੂਨਾਂ ਵਿਚ ਨਹੀਂ ਆਉਂਦਾ, ਜਿਸ ਦਾ ਪ੍ਰਕਾਸ਼ ਆਪਣੇ ਆਪ ਤੋਂ ਹੋਇਆ ਹੈ ਅਤੇ ਜੋ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਮਿਲਦਾ ਹੈ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -34,6 +35,7 @@
    "larivaar": "॥ਜਪੁ॥",
    "transliteration": "|| jap ||",
    "translation": "Name of the Composition, \"Jup\". Chant And Meditate:",
+   "translation_pa": "ਇਸ ਸਾਰੀ ਬਾਣੀ ਦਾ ਨਾਮ 'ਜਪੁ' ਹੈ ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -51,6 +53,7 @@
    "larivaar": "ਆਦਿਸਚੁਜੁਗਾਦਿਸਚੁ॥",
    "transliteration": "aadh sach jugaadh sach ||",
    "translation": "True In The Primal Beginning. True Throughout The Ages.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਅਕਾਲ ਪੁਰਖ ਮੁੱਢ ਤੋਂ ਹੋਂਦ ਵਾਲਾ ਹੈ, ਜੁਗਾਂ ਦੇ ਮੁੱਢ ਤੋਂ ਮੌਜੂਦ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -73,6 +76,7 @@
    "larivaar": "ਹੈਭੀਸਚੁਨਾਨਕਹੋਸੀਭੀਸਚੁ॥੧॥",
    "transliteration": "hai bhee sach naanak hosee bhee sach ||1||",
    "translation": "True Here And Now. O Nanak, Forever And Ever True. ||1||",
+   "translation_pa": "ਇਸ ਵੇਲੇ ਭੀ ਮੌਜੂਦ ਹੈ ਤੇ ਅਗਾਂਹ ਨੂੰ ਭੀ ਹੋਂਦ ਵਾਲਾ ਰਹੇਗਾ ।੧।",
    "visraam": [
     {
      "word": 2,
@@ -95,6 +99,7 @@
    "larivaar": "ਸੋਚੈਸੋਚਿਨਹੋਵਈਜੇਸੋਚੀਲਖਵਾਰ॥",
    "transliteration": "sochai soch na hoviee je sochee lakh vaar ||",
    "translation": "Even if one bathes hundreds of thousands of times, the mind does not become cleansed.",
+   "translation_pa": "ਜੇ ਮੈਂ ਲੱਖ ਵਾਰੀ (ਭੀ) (ਇਸ਼ਨਾਨ ਆਦਿਕ ਨਾਲ ਸਰੀਰ ਦੀ) ਸੁੱਚ ਰੱਖਾਂ, (ਤਾਂ ਭੀ ਇਸ ਤਰ੍ਹਾਂ) ਸੁੱਚ ਰੱਖਣ ਨਾਲ (ਮਨ ਦੀ) ਸੁੱਚ ਨਹੀਂ ਰਹਿ ਸਕਦੀ ।",
    "visraam": [
     {
      "word": 3,
@@ -121,9 +126,10 @@
    "larivaar": "ਚੁਪੈਚੁਪਨਹੋਵਈਜੇਲਾਇਰਹਾਲਿਵਤਾਰ॥",
    "transliteration": "chupai chup na hoviee je lai rahaa liv taar ||",
    "translation": "By remaining silent, inner silence is not obtained, even by remaining lovingly absorbed deep within.",
+   "translation_pa": "ਜੇ ਮੈਂ (ਸਰੀਰ ਦੀ) ਇਕ-ਤਾਰ ਸਮਾਧੀ ਲਾਈ ਰੱਖਾਂ; (ਤਾਂ ਭੀ ਇਸ ਤਰ੍ਹਾਂ) ਚੁੱਪ ਕਰ ਰਹਿਣ ਨਾਲ ਮਨ ਦੀ ਸ਼ਾਂਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ ।",
    "visraam": [
     {
-     "word": "3",
+     "word": 3,
      "type": "v"
     }
    ],
@@ -143,6 +149,7 @@
    "larivaar": "ਭੁਖਿਆਭੁਖਨਉਤਰੀਜੇਬੰਨਾਪੁਰੀਆਭਾਰ॥",
    "transliteration": "bhukhiaa bhukh na utaree je ba(n)naa pureeaa bhaar ||",
    "translation": "The hunger of the hungry is not appeased, even by piling up loads of worldly goods.",
+   "translation_pa": "ਜੇ ਮੈਂ ਸਾਰੇ ਭਵਣਾਂ ਦੇ ਪਦਾਰਥਾਂ ਦੇ ਢੇਰ (ਭੀ) ਸਾਂਭ ਲਵਾਂ, ਤਾਂ ਭੀ ਤ੍ਰਿਸ਼ਨਾ ਦੇ ਅਧੀਨ ਰਿਹਾਂ ਤ੍ਰਿਸ਼ਨਾ ਦੂਰ ਨਹੀਂ ਹੋ ਸਕਦੀ।",
    "visraam": [
     {
      "word": 3,
@@ -169,6 +176,7 @@
    "larivaar": "ਸਹਸਸਿਆਣਪਾਲਖਹੋਹਿਤਇਕਨਚਲੈਨਾਲਿ॥",
    "transliteration": "sahas siaanapaa lakh hoh ta ik na chalai naal ||",
    "translation": "Hundreds of thousands of clever tricks, but not even one of them will go along with you in the end.",
+   "translation_pa": "ਜੇ (ਮੇਰੇ ਵਿਚ) ਹਜ਼ਾਰਾਂ ਤੇ ਲੱਖਾਂ ਚਤੁਰਾਈਆਂ ਹੋਵਣ, (ਤਾਂ ਭੀ ਉਹਨਾਂ ਵਿਚੋਂ) ਇਕ ਭੀ ਚਤੁਰਾਈ ਸਾਥ ਨਹੀਂ ਦੇਂਦੀ।",
    "visraam": [
     {
      "word": 3,
@@ -191,6 +199,7 @@
    "larivaar": "ਕਿਵਸਚਿਆਰਾਹੋਈਐਕਿਵਕੂੜੈਤੁਟੈਪਾਲਿ॥",
    "transliteration": "kiv sachiaaraa hoieeaai kiv kooRai tuTai paal ||",
    "translation": "So how can you become truthful? And how can the veil of falsehood be torn away?",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਪਰਕਾਸ਼ ਹੋਣ ਲਈ ਯੋਗ ਕਿਵੇਂ ਬਣ ਸਕੀਦਾ ਹੈ (ਅਤੇ ਸਾਡੇ ਅੰਦਰ ਦਾ) ਕੂੜ ਦਾ ਪਰਦਾ ਕਿਵੇਂ ਟੁੱਟ ਸਕਦਾ ਹੈ ?",
    "visraam": [
     {
      "word": 2,
@@ -221,6 +230,7 @@
    "larivaar": "ਹੁਕਮਿਰਜਾਈਚਲਣਾਨਾਨਕਲਿਖਿਆਨਾਲਿ॥੧॥",
    "transliteration": "hukam rajaiee chalanaa naanak likhiaa naal ||1||",
    "translation": "O Nanak, it is written that you shall obey the Hukam of His Command, and walk in the Way of His Will. ||1||",
+   "translation_pa": "ਰਜ਼ਾ ਦੇ ਮਾਲਕ ਅਕਾਲ ਪੁਰਖ ਦੇ ਹੁਕਮ ਵਿਚ ਤੁਰਨਾ-(ਇਹੀ ਇਕ ਵਿਧੀ ਹੈ)। ਹੇ ਨਾਨਕ ! (ਇਹ ਵਿਧੀ) ਧੁਰ ਤੋਂ ਹੀ ਜਦ ਤੋਂ ਜਗਤ ਬਣਿਆ ਹੈ, ਲਿਖੀ ਚਲੀ ਆ ਰਹੀ ਹੈ ।੧।",
    "visraam": [
     {
      "word": 2,
@@ -247,6 +257,7 @@
    "larivaar": "ਹੁਕਮੀਹੋਵਨਿਆਕਾਰਹੁਕਮੁਨਕਹਿਆਜਾਈ॥",
    "transliteration": "hukamee hovan aakaar hukam na kahiaa jaiee ||",
    "translation": "By His Command, bodies are created; His Command cannot be described.",
+   "translation_pa": "ਪੁਰਖ ਦੇ ਹੁਕਮ ਅਨੁਸਾਰ ਸਾਰੇ ਸਰੀਰ ਬਣਦੇ ਹਨ, (ਪਰ ਇਹ) ਹੁਕਮ ਦੱਸਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਕਿ ਕਿਹੋ ਜਿਹਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -269,6 +280,7 @@
    "larivaar": "ਹੁਕਮੀਹੋਵਨਿਜੀਅਹੁਕਮਿਮਿਲੈਵਡਿਆਈ॥",
    "transliteration": "hukamee hovan jeea hukam milai vaddiaaiee ||",
    "translation": "By His Command, souls come into being; by His Command, glory and greatness are obtained.",
+   "translation_pa": "ਰੱਬ ਦੇ ਹੁਕਮ ਅਨੁਸਾਰ ਹੀ ਸਾਰੇ ਜੀਵ ਜੰਮ ਪੈਂਦੇ ਹਨ ਅਤੇ ਹੁਕਮ ਅਨੁਸਾਰ ਹੀ (ਰੱਬ ਦੇ ਦਰ ’ਤੇ) ਸ਼ੋਭਾ ਮਿਲਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -291,6 +303,7 @@
    "larivaar": "ਹੁਕਮੀਉਤਮੁਨੀਚੁਹੁਕਮਿਲਿਖਿਦੁਖਸੁਖਪਾਈਅਹਿ॥",
    "transliteration": "hukamee utam neech hukam likh dhukh sukh paie'eeh ||",
    "translation": "By His Command, some are high and some are low; by His Written Command, pain and pleasure are obtained.",
+   "translation_pa": "ਰੱਬ ਦੇ ਹੁਕਮ ਵਿਚ ਕੋਈ ਮਨੁੱਖ ਚੰਗਾ (ਬਣ ਜਾਂਦਾ) ਹੈ, ਕੋਈ ਭੈੜਾ। ਉਸ ਦੇ ਹੁਕਮ ਵਿਚ ਹੀ (ਆਪਣੇ ਕੀਤੇ ਹੋਏ ਕਰਮਾਂ ਦੇ) ਲਿਖੇ ਅਨੁਸਾਰ ਦੁੱਖ ਤੇ ਸੁਖ ਭੋਗੀਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 2,
@@ -321,6 +334,7 @@
    "larivaar": "ਇਕਨਾਹੁਕਮੀਬਖਸੀਸਇਕਿਹੁਕਮੀਸਦਾਭਵਾਈਅਹਿ॥",
    "transliteration": "eikanaa hukamee bakhasees ik hukamee sadhaa bhavaie'eeh ||",
    "translation": "Some, by His Command, are blessed and forgiven; others, by His Command, wander aimlessly forever.",
+   "translation_pa": "ਹੁਕਮ ਵਿਚ ਹੀ ਕਦੀ ਮਨੁੱਖਾਂ ਉੱਤੇ (ਅਕਾਲ ਪੁਰਖ ਦੇ ਦਰ ਤੋਂ) ਬਖ਼ਸ਼ਸ਼ ਹੁੰਦੀ ਹੈ, ਅਤੇ ਉਸ ਦੇ ਹੁਕਮ ਵਿਚ ਹੀ ਕਈ ਮਨੁੱਖ ਨਿੱਤ ਜਨਮ ਮਰਨ ਦੇ ਗੇੜ ਵਿਚ ਭਵਾਈਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 2,
@@ -343,6 +357,7 @@
    "larivaar": "ਹੁਕਮੈਅੰਦਰਿਸਭੁਕੋਬਾਹਰਿਹੁਕਮਨਕੋਇ॥",
    "transliteration": "hukamai a(n)dhar sabh ko baahar hukam na koi ||",
    "translation": "Everyone is subject to His Command; no one is beyond His Command.",
+   "translation_pa": "ਹਰੇਕ ਜੀਵ ਰੱਬ ਦੇ ਹੁਕਮ ਵਿਚ ਹੀ ਹੈ, ਕੋਈ ਜੀਵ ਹੁਕਮ ਤੋਂ ਬਾਹਰ (ਭਾਵ, ਹੁਕਮ ਤੋ ਆਕੀ) ਨਹੀਂ ਹੋ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 3,
@@ -365,6 +380,7 @@
    "larivaar": "ਨਾਨਕਹੁਕਮੈਜੇਬੁਝੈਤਹਉਮੈਕਹੈਨਕੋਇ॥੨॥",
    "transliteration": "naanak hukamai je bujhai ta haumai kahai na koi ||2||",
    "translation": "O Nanak, one who understands His Command, does not speak in ego. ||2||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਜੇ ਕੋਈ ਮਨੁੱਖ ਅਕਾਲ ਪੁਰਖ ਦੇ ਹੁਕਮ ਨੂੰ ਸਮਝ ਲਏ ਤਾਂ ਫਿਰ ਉਹ ਸੁਆਰਥ ਦੀਆਂ ਗੱਲਾਂ ਨਹੀਂ ਕਰਦਾ (ਭਾਵ, ਫਿਰ ਉਹ ਸੁਆਰਥੀ ਜੀਵਨ ਛੱਡ ਦੇਂਦਾ ਹੈ) ।੨।",
    "visraam": [
     {
      "word": 3,
@@ -391,6 +407,7 @@
    "larivaar": "ਗਾਵੈਕੋਤਾਣੁਹੋਵੈਕਿਸੈਤਾਣੁ॥",
    "transliteration": "gaavai ko taan hovai kisai taan ||",
    "translation": "Some sing of His Power-who has that Power?",
+   "translation_pa": "ਜਿਸ ਕਿਸੇ ਮਨੁੱਖ ਨੂੰ ਸਮਰਥਾ ਹੁੰਦੀ ਹੈ, ਉਹ ਰੱਬ ਦੇ ਤਾਣ ਨੂੰ ਗਾਉਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -413,6 +430,7 @@
    "larivaar": "ਗਾਵੈਕੋਦਾਤਿਜਾਣੈਨੀਸਾਣੁ॥",
    "transliteration": "gaavai ko dhaat jaanai neesaan ||",
    "translation": "Some sing of His Gifts, and know His Sign and Insignia.",
+   "translation_pa": "ਕੋਈ ਮਨੁੱਖ ਉਸ ਦੀਆਂ ਦਾਤਾਂ ਨੂੰ ਹੀ ਗਾਉਂਦਾ ਹੈ, (ਕਿਉਂਕਿ ਇਹਨਾਂ ਦਾਤਾਂ ਨੂੰ ਉਹ ਰੱਬ ਦੀ ਰਹਿਮਤ ਦਾ) ਨਿਸ਼ਾਨ ਸਮਝਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -435,6 +453,7 @@
    "larivaar": "ਗਾਵੈਕੋਗੁਣਵਡਿਆਈਆਚਾਰ॥",
    "transliteration": "gaavai ko gun vaddiaaieeaa chaar ||",
    "translation": "Some sing of His Glorious Virtues, Greatness and Beauty.",
+   "translation_pa": "ਕੋਈ ਮਨੁੱਖ ਰੱਬ ਦੇ ਸੋਹਣੇ ਗੁਣ ਤੇ ਸੋਹਣੀਆਂ ਵਡਿਆਈਆਂ ਵਰਣਨ ਕਰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -457,6 +476,7 @@
    "larivaar": "ਗਾਵੈਕੋਵਿਦਿਆਵਿਖਮੁਵੀਚਾਰੁ॥",
    "transliteration": "gaavai ko vidhiaa vikham veechaar ||",
    "translation": "Some sing of knowledge obtained of Him, through difficult philosophical studies.",
+   "translation_pa": "ਕੋਈ ਮਨੁੱਖ ਵਿੱਦਿਆ ਦੇ ਬਲ ਨਾਲ ਅਕਾਲ ਪੁਰਖ ਦੇ ਕਠਨ ਗਿਆਨ ਨੂੰ ਗਾਉਂਦਾ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -479,6 +499,7 @@
    "larivaar": "ਗਾਵੈਕੋਸਾਜਿਕਰੇਤਨੁਖੇਹ॥",
    "transliteration": "gaavai ko saaj kare tan kheh ||",
    "translation": "Some sing that He fashions the body, and then again reduces it to dust.",
+   "translation_pa": "ਕੋਈ ਮਨੁੱਖ ਇਉਂ ਗਾਉਂਦਾ ਹੈ, ‘ਅਕਾਲ ਪੁਰਖ ਸਰੀਰ ਨੂੰ ਬਣਾ ਕੇ (ਫਿਰ) ਸੁਆਹ ਕਰ ਦੇਂਦਾ ਹੈ’।",
    "visraam": [
     {
      "word": 1,
@@ -501,6 +522,7 @@
    "larivaar": "ਗਾਵੈਕੋਜੀਅਲੈਫਿਰਿਦੇਹ॥",
    "transliteration": "gaavai ko jeea lai fir dheh ||",
    "translation": "Some sing that He takes life away, and then again restores it.",
+   "translation_pa": "ਕੋਈ ਇਉਂ ਗਾਉਂਦਾ ਹੈ, ‘ਹਰੀ (ਸਰੀਰਾਂ ਵਿਚੋਂ) ਜਿੰਦਾਂ ਕੱਢ ਕੇ ਫਿਰ (ਦੂਜੇ ਸਰੀਰਾਂ ਵਿਚ) ਪਾ ਦੇਂਦਾ ਹੈ’।",
    "visraam": [
     {
      "word": 1,
@@ -523,6 +545,7 @@
    "larivaar": "ਗਾਵੈਕੋਜਾਪੈਦਿਸੈਦੂਰਿ॥",
    "transliteration": "gaavai ko jaapai dhisai dhoor ||",
    "translation": "Some sing that He seems so very far away.",
+   "translation_pa": "ਕੋਈ ਮਨੁੱਖ ਆਖਦਾ ਹੈ, ‘ਅਕਾਲ ਪੁਰਖ ਦੂਰ ਜਾਪਦਾ ਹੈ, ਦੂਰ ਦਿੱਸਦਾ ਹੈ’;",
    "visraam": [
     {
      "word": 1,
@@ -545,6 +568,7 @@
    "larivaar": "ਗਾਵੈਕੋਵੇਖੈਹਾਦਰਾਹਦੂਰਿ॥",
    "transliteration": "gaavai ko vekhai haadharaa hadhoor ||",
    "translation": "Some sing that He watches over us, face to face, ever-present.",
+   "translation_pa": "ਪਰ ਕੋਈ ਆਖਦਾ ਹੈ, ‘(ਨਹੀਂ, ਨੇੜੇ ਹੈ), ਸਭ ਥਾਈਂ ਹਾਜ਼ਰ ਹੈ, ਸਭ ਨੂੰ ਵੇਖ ਰਿਹਾ ਹੈ’।",
    "visraam": [
     {
      "word": 1,
@@ -567,6 +591,7 @@
    "larivaar": "ਕਥਨਾਕਥੀਨਆਵੈਤੋਟਿ॥",
    "transliteration": "kathanaa kathee na aavai toT ||",
    "translation": "There is no shortage of those who preach and teach.",
+   "translation_pa": "ਪਰ ਹੁਕਮ ਦੇ ਵਰਣਨ ਕਰਨ ਦੀ ਤੋਟ ਨਹੀਂ ਆ ਸਕੀ ।",
    "visraam": [
     {
      "word": 1,
@@ -589,6 +614,7 @@
    "larivaar": "ਕਥਿਕਥਿਕਥੀਕੋਟੀਕੋਟਿਕੋਟਿ॥",
    "transliteration": "kath kath kathee koTee koT koT ||",
    "translation": "Millions upon millions offer millions of sermons and stories.",
+   "translation_pa": "ਕ੍ਰੋੜਾਂ ਹੀ ਜੀਵਾਂ ਨੇ ਬੇਅੰਤ ਵਾਰੀ (ਅਕਾਲ ਪੁਰਖ ਦੇ ਹੁਕਮ ਦਾ) ਵਰਣਨ ਕੀਤਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -611,6 +637,7 @@
    "larivaar": "ਦੇਦਾਦੇਲੈਦੇਥਕਿਪਾਹਿ॥",
    "transliteration": "dhedhaa dhe laidhe thak paeh ||",
    "translation": "The Great Giver keeps on giving, while those who receive grow weary of receiving.",
+   "translation_pa": "ਦਾਤਾਰ ਅਕਾਲ ਪੁਰਖ (ਸਭ ਜੀਆਂ ਨੂੰ ਰਿਜ਼ਕ) ਦੇ ਰਿਹਾ ਹੈ, ਪਰ ਜੀਵ ਲੈ ਲੈ ਕੇ ਥੱਕ ਪੈਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -633,6 +660,7 @@
    "larivaar": "ਜੁਗਾਜੁਗੰਤਰਿਖਾਹੀਖਾਹਿ॥",
    "transliteration": "jugaa juga(n)tar khaahee khaeh ||",
    "translation": "Throughout the ages, consumers consume.",
+   "translation_pa": "(ਸਭ ਜੀਵ) ਸਦਾ ਤੋਂ ਹੀ (ਰੱਬ ਦੇ ਦਿੱਤੇ ਪਦਾਰਥ) ਖਾਂਦੇ ਚਲੇ ਆ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -655,6 +683,7 @@
    "larivaar": "ਹੁਕਮੀਹੁਕਮੁਚਲਾਏਰਾਹੁ॥",
    "transliteration": "hukamee hukam chalaae raahu ||",
    "translation": "The Commander, by His Command, leads us to walk on the Path.",
+   "translation_pa": "ਹੁਕਮ ਵਾਲੇ ਰੱਬ ਦਾ ਹੁਕਮ ਹੀ (ਸੰਸਾਰ ਦੀ ਕਾਰ ਵਾਲਾ) ਰਸਤਾ ਚਲਾ ਰਿਹਾ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -677,6 +706,7 @@
    "larivaar": "ਨਾਨਕਵਿਗਸੈਵੇਪਰਵਾਹੁ॥੩॥",
    "transliteration": "naanak vigasai veparavaahu ||3||",
    "translation": "O Nanak, He blossoms forth, Carefree and Untroubled. ||3||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਉਹ ਨਿਰੰਕਾਰ ਸਦਾ ਵੇਪਰਵਾਹ ਹੈ ਤੇ ਪਰਸੰਨ ਹੈ ॥੩॥",
    "visraam": [
     {
      "word": 0,
@@ -699,6 +729,7 @@
    "larivaar": "ਸਾਚਾਸਾਹਿਬੁਸਾਚੁਨਾਇਭਾਖਿਆਭਾਉਅਪਾਰੁ॥",
    "transliteration": "saachaa saahib saach nai bhaakhiaa bhaau apaar ||",
    "translation": "True is the Master, True is His Name-speak it with infinite love.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਸਦਾ-ਥਿਰ ਰਹਿਣ ਵਾਲਾ ਹੀ ਹੈ, ਉਸ ਦਾ ਨੀਯਮ ਭੀ ਸਦਾ ਅਟੱਲ ਹੈ। ਉਸ ਦੀ ਬੋਲੀ ਪ੍ਰੇਮ ਹੈ ਅਤੇ ਉਹ ਆਪ ਅਕਾਲ ਪੁਰਖ ਬੇਅੰਤ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -725,6 +756,7 @@
    "larivaar": "ਆਖਹਿਮੰਗਹਿਦੇਹਿਦੇਹਿਦਾਤਿਕਰੇਦਾਤਾਰੁ॥",
    "transliteration": "aakheh ma(n)geh dheh dheh dhaat kare dhaataar ||",
    "translation": "People beg and pray, \"\"Give to us, give to us\"\", and the Great Giver gives His Gifts.",
+   "translation_pa": "ਅਸੀ ਜੀਵ ਉਸ ਪਾਸੋਂ ਦਾਤਾਂ ਮੰਗਦੇ ਹਾਂ ਤੇ ਆਖਦੇ ਹਾਂ,‘(ਹੇ ਹਰੀ ! ਸਾਨੂੰ ੱਦਾਤਾਂ) ਦੇਹ’। ਉਹ ਦਾਤਾਰ ਬਖ਼ਸ਼ਸ਼ਾਂ ਕਰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -751,6 +783,7 @@
    "larivaar": "ਫੇਰਿਕਿਅਗੈਰਖੀਐਜਿਤੁਦਿਸੈਦਰਬਾਰੁ॥",
    "transliteration": "fer k agai rakheeaai jit dhisai dharabaar ||",
    "translation": "So what offering can we place before Him, by which we might see the Darbaar of His Court?",
+   "translation_pa": "ਫਿਰ ਅਸੀ ਕਿਹੜੀ ਭੇਟਾ ਉਸ ਅਕਾਲ ਪੁਰਖ ਦੇ ਅੱਗੇ ਰੱਖੀਏ, ਜਿਸ ਦੇ ਸਦਕੇ ਸਾਨੂੰ ਉਸ ਦਾ ਦਰਬਾਰ ਦਿੱਸ ਪਏ ?",
    "visraam": [
     {
      "word": 3,
@@ -777,6 +810,7 @@
    "larivaar": "ਮੁਹੌਕਿਬੋਲਣੁਬੋਲੀਐਜਿਤੁਸੁਣਿਧਰੇਪਿਆਰੁ॥",
    "transliteration": "muhau k bolan boleeaai jit sun dhare piaar ||",
    "translation": "What words can we speak to evoke His Love?",
+   "translation_pa": "ਅਸੀ ਮੂੰਹੋਂ ਕਿਹੜਾ ਬਚਨ ਬੋਲੀਏ (ਭਾਵ, ਕਿਹੋ ਜਿਹੀ ਅਰਦਾਸ ਕਰੀਏ) ਜਿਸ ਨੂੰ ਸੁਣ ਕੇ ਉਹ ਹਰੀ (ਸਾਨੂੰ) ਪਿਆਰ ਕਰੇ ।",
    "visraam": [
     {
      "word": 3,
@@ -803,6 +837,7 @@
    "larivaar": "ਅੰਮ੍ਰਿਤਵੇਲਾਸਚੁਨਾਉਵਡਿਆਈਵੀਚਾਰੁ॥",
    "transliteration": "a(n)mirat velaa sach naau vaddiaaiee veechaar ||",
    "translation": "In the Amrit Vaylaa, the ambrosial hours before dawn, chant the True Name, and contemplate His Glorious Greatness.",
+   "translation_pa": "ਪੂਰਨ ਖਿੜਾਉ ਦਾ ਸਮਾਂ ਹੋਵੇ (ਭਾਵ, ਪ੍ਰਭਾਤ ਵੇਲਾ ਹੋਵੇ), ਨਾਮ (ਸਿਮਰੀਏ) ਤੇ ਉਸ ਦੀਆਂ ਵਡਿਆਈਆਂ ਦੀ ਵਿਚਾਰ ਕਰੀਏ ।",
    "visraam": [
     {
      "word": 3,
@@ -825,6 +860,7 @@
    "larivaar": "ਕਰਮੀਆਵੈਕਪੜਾਨਦਰੀਮੋਖੁਦੁਆਰੁ॥",
    "transliteration": "karamee aavai kapaRaa nadharee mokh dhuaar ||",
    "translation": "By the karma of past actions, the robe of this physical body is obtained. By His Grace, the Gate of Liberation is found.",
+   "translation_pa": "ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਨਾਲ ‘ਸਿਫਤਿ’-ਰੂਪ ਪਟੋਲਾ ਮਿਲਦਾ ਹੈ, ਉਸ ਦੀ ਕ੍ਰਿਪਾ-ਦ੍ਰਿਸ਼ਟੀ ਨਾਲ ‘ਕੂੜ ਦੀ ਪਾਲਿ’ ਤੋਂ ਖ਼ਲਾਸੀ ਹੁੰਦੀ ਹੈ ਤੇ ਰੱਬ ਦਾ ਦਰ ਪ੍ਰਾਪਤ ਹੋ ਜਾਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -847,6 +883,7 @@
    "larivaar": "ਨਾਨਕਏਵੈਜਾਣੀਐਸਭੁਆਪੇਸਚਿਆਰੁ॥੪॥",
    "transliteration": "naanak evai jaaneeaai sabh aape sachiaar ||4||",
    "translation": "O Nanak, know this well: the True One Himself is All. ||4||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਇਸ ਤਰ੍ਹਾਂ ਇਹ ਸਮਝ ਆ ਜਾਂਦੀ ਹੈ ਕਿ ਉਹ ਹੋਂਦ ਦਾ ਮਾਲਕ ਅਕਾਲ ਪੁਰਖ ਸਭ ਥਾਈਂ ਭਰਪੂਰ ਹੈ ।੪।",
    "visraam": [
     {
      "word": 2,
@@ -873,6 +910,7 @@
    "larivaar": "ਥਾਪਿਆਨਜਾਇਕੀਤਾਨਹੋਇ॥",
    "transliteration": "thaapiaa na jai keetaa na hoi ||",
    "translation": "He cannot be established, He cannot be created.",
+   "translation_pa": "ਨਾ ਉਹ ਪੈਦਾ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ ਅਤੇ ਨਾ ਹੀ ਸਾਡਾ ਬਣਾਇਆ ਬਣਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -895,6 +933,7 @@
    "larivaar": "ਆਪੇਆਪਿਨਿਰੰਜਨੁਸੋਇ॥",
    "transliteration": "aape aap nira(n)jan soi ||",
    "translation": "He Himself is Immaculate and Pure.",
+   "translation_pa": "ਉਹ ਅਕਾਲ ਪੁਰਖ ਮਾਇਆ ਦੇ ਪਰਭਾਵ ਤੋਂ ਪਰੇ ਹੈ (ਕਿਉਂਕਿ) ਉਹ ਨਿਰੋਲ ਆਪ ਹੀ ਆਪ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -917,6 +956,7 @@
    "larivaar": "ਜਿਨਿਸੇਵਿਆਤਿਨਿਪਾਇਆਮਾਨੁ॥",
    "transliteration": "jin seviaa tin paiaa maan ||",
    "translation": "Those who serve Him are honored.",
+   "translation_pa": "ਮਨੁੱਖ ਨੇ ਉਸ ਅਕਾਲ ਪੁਰਖ ਨੂੰ ਸਿਮਰਿਆ ਹੈ, ਉਸ ਨੇ ਹੀ ਵਡਿਆਈ ਪਾ ਲਈ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -939,6 +979,7 @@
    "larivaar": "ਨਾਨਕਗਾਵੀਐਗੁਣੀਨਿਧਾਨੁ॥",
    "transliteration": "naanak gaaveeaai gunee nidhaan ||",
    "translation": "O Nanak, sing of the Lord, the Treasure of Excellence.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! (ਆਓ) ਅਸੀਂ ਭੀ ਉਸ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਹਰੀ ਦੀ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਕਰੀਏ।",
    "visraam": [
     {
      "word": 1,
@@ -961,13 +1002,14 @@
    "larivaar": "ਗਾਵੀਐਸੁਣੀਐਮਨਿਰਖੀਐਭਾਉ॥",
    "transliteration": "gaaveeaai suneeaai man rakheeaai bhaau ||",
    "translation": "Sing, and listen, and let your mind be filled with love.",
+   "translation_pa": "(ਆਓ, ਅਕਾਲ ਪੁਰਖ ਦੇ ਗੁਣ) ਗਾਵੀਏ ਤੇ ਸੁਣੀਏ ਅਤੇ ਆਪਣੇ ਮਨ ਵਿਚ ਉਸਦਾ ਪ੍ਰੇਮ ਟਿਕਾਈਏ।",
    "visraam": [
     {
      "word": 1,
      "type": "v"
     },
     {
-     "word": "0",
+     "word": 0,
      "type": "y"
     }
    ],
@@ -987,6 +1029,7 @@
    "larivaar": "ਦੁਖੁਪਰਹਰਿਸੁਖੁਘਰਿਲੈਜਾਇ॥",
    "transliteration": "dhukh parahar sukh ghar lai jai ||",
    "translation": "Your pain shall be sent far away, and peace shall come to your home.",
+   "translation_pa": "(ਜੋ ਮਨੁੱਖ ਇਹ ਆਹਰ ਕਰਦਾ ਹੈ, ਉਹ) ਆਪਣਾ ਦੁੱਖ ਦੂਰ ਕਰਕੇ ਸੁੱਖ ਨੂੰ ਹਿਰਦੇ ਵਿਚ ਵਸਾ ਲੈਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -1009,6 +1052,7 @@
    "larivaar": "ਗੁਰਮੁਖਿਨਾਦੰਗੁਰਮੁਖਿਵੇਦੰਗੁਰਮੁਖਿਰਹਿਆਸਮਾਈ॥",
    "transliteration": "gurmukh naadha(n) gurmukh vedha(n) gurmukh rahiaa samaiee ||",
    "translation": "The Guru's Word is the Sound-current of the Naad; the Guru's Word is the Wisdom of the Vedas; the Guru's Word is all-pervading.",
+   "translation_pa": "ਨਾਮ ਤੇ ਗਿਆਨ ਗੁਰੂ ਦੀ ਰਾਹੀਂ (ਪ੍ਰਾਪਤ ਹੁੰਦਾ ਹੈ)। ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਹੀ (ਇਹ ਪਰਤੀਤ ਆਉਂਦੀ ਹੈ ਕਿ) ਉਹ ਹਰੀ ਸਭ ਥਾਈਂ ਵਿਆਪਕ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -1035,17 +1079,18 @@
    "larivaar": "ਗੁਰੁਈਸਰੁਗੁਰੁਗੋਰਖੁਬਰਮਾਗੁਰੁਪਾਰਬਤੀਮਾਈ॥",
    "transliteration": "gur ieesar gur gorakh baramaa gur paarabatee maiee ||",
    "translation": "The Guru is Shiva, the Guru is Vishnu and Brahma; the Guru is Paarvati and Lakhshmi.",
+   "translation_pa": "ਗੁਰੂ ਹੀ (ਸਾਡੇ ਲਈ) ਸ਼ਿਵ ਹੈ, ਗੁਰੂ ਹੀ (ਸਾਡੇ ਲਈ) ਗੋਰਖ ਤੇ ਬ੍ਰਹਮਾ ਹੈ ਅਤੇ ਗੁਰੂ ਹੀ (ਸਾਡੇ ਲਈ) ਮਾਈ ਪਾਰਬਤੀ ਹੈ।",
    "visraam": [
     {
      "word": 1,
      "type": "y"
     },
     {
-     "word": "4",
+     "word": 4,
      "type": "v"
     },
     {
-     "word": "3",
+     "word": 3,
      "type": "y"
     }
    ],
@@ -1065,6 +1110,7 @@
    "larivaar": "ਜੇਹਉਜਾਣਾਆਖਾਨਾਹੀਕਹਣਾਕਥਨੁਨਜਾਈ॥",
    "transliteration": "je hau jaanaa aakhaa naahee kahanaa kathan na jaiee ||",
    "translation": "Even knowing God, I cannot describe Him; He cannot be described in words.",
+   "translation_pa": "ਉਂਝ (ਇਸ ਅਕਾਲ ਪੁਰਖ ਦੇ ਹੁਕਮ ਨੂੰ) ਜੇ ਮੈਂ ਸਮਝ, (ਭੀ) ਲਵਾਂ, (ਤਾਂ ਭੀ) ਉਸ ਦਾ ਵਰਣਨ ਨਹੀਂ ਕਰ ਸਕਦਾ। (ਅਕਾਲ ਪੁਰਖ ਦੇ ਹੁਕਮ ਦਾ) ਕਥਨ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 4,
@@ -1091,6 +1137,7 @@
    "larivaar": "ਗੁਰਾਇਕਦੇਹਿਬੁਝਾਈ॥",
    "transliteration": "guraa ik dheh bujhaiee ||",
    "translation": "The Guru has given me this one understanding:",
+   "translation_pa": "ਹੇ ਸਤਿਗੁਰੂ ! (ਤੇਰੇ ਅੱਗੇ ਅਰਦਾਸ ਹੈ ਕਿ) ਮੈਨੂੰ ਇਕ ਸਮਝ ਦੇਹ ।",
    "visraam": [
     {
      "word": 0,
@@ -1113,6 +1160,7 @@
    "larivaar": "ਸਭਨਾਜੀਆਕਾਇਕੁਦਾਤਾਸੋਮੈਵਿਸਰਿਨਜਾਈ॥੫॥",
    "transliteration": "sabhanaa jeeaa kaa ik dhaataa so mai visar na jaiee ||5||",
    "translation": "there is only the One, the Giver of all souls. May I never forget Him! ||5||",
+   "translation_pa": "ਜਿਹੜਾ ਸਭਨਾਂ ਜੀਵਾਂ ਨੂੰ ਦਾਤਾਂ ਦੇਣ ਵਾਲਾ ਇਕ ਰੱਬ ਹੈ, ਮੈਂ ਉਸ ਨੂੰ ਭੁਲਾ ਨਾ ਦਿਆਂ ।੫।",
    "visraam": [
     {
      "word": 4,
@@ -1139,6 +1187,7 @@
    "larivaar": "ਤੀਰਥਿਨਾਵਾਜੇਤਿਸੁਭਾਵਾਵਿਣੁਭਾਣੇਕਿਨਾਇਕਰੀ॥",
    "transliteration": "teerath naavaa je tis bhaavaa vin bhaane k nai karee ||",
    "translation": "If I am pleasing to Him, then that is my pilgrimage and cleansing bath. Without pleasing Him, what good are ritual cleansings?",
+   "translation_pa": "ਮੈਂ ਤੀਰਥ ਉੱਤੇ ਜਾ ਕੇ ਤਦ ਇਸ਼ਨਾਨ ਕਰਾਂ ਜੇ ਇਉਂ ਕਰਨ ਨਾਲ ਉਸ ਪਰਮਾਤਮਾ ਨੂੰ ਖ਼ੁਸ਼ ਕਰ ਸਕਾਂ, ਪਰ ਜੇ ਇਸ ਤਰ੍ਹਾਂ ਪਰਮਾਤਮਾ ਖ਼ੁਸ਼ ਨਹੀਂ ਹੁੰਦਾ, ਤਾਂ ਮੈਂ (ਤੀਰਥ ਉੱਤੇ) ਇਸ਼ਨਾਨ ਕਰਕੇ ਕੀਹ ਖੱਟਾਂਗਾ ?",
    "visraam": [
     {
      "word": 4,
@@ -1169,6 +1218,7 @@
    "larivaar": "ਜੇਤੀਸਿਰਠਿਉਪਾਈਵੇਖਾਵਿਣੁਕਰਮਾਕਿਮਿਲੈਲਈ॥",
    "transliteration": "jetee siraTh upaiee vekhaa vin karamaa k milai liee ||",
    "translation": "I gaze upon all the created beings: without the karma of good actions, what are they given to receive?",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ ਪੈਦਾ ਕੀਤੀ ਹੋਈ ਜਿਤਨੀ ਭੀ ਦੁਨੀਆ ਮੈਂ ਵੇਖਦਾ ਹਾਂ, (ਇਸ ਵਿੱਚ) ਪਰਮਾਤਮਾ ਦੀ ਕਿਰਪਾ ਤੋਂ ਬਿਨਾ ਕਿਸੇ ਨੂੰ ਕੁਝ ਨਹੀਂ ਮਿਲਦਾ, ਕੋਈ ਕੁਝ ਨਹੀਂ ਲੈ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 3,
@@ -1195,6 +1245,7 @@
    "larivaar": "ਮਤਿਵਿਚਿਰਤਨਜਵਾਹਰਮਾਣਿਕਜੇਇਕਗੁਰਕੀਸਿਖਸੁਣੀ॥",
    "transliteration": "mat vich ratan javaahar maanik je ik gur kee sikh sunee ||",
    "translation": "Within the mind are gems, jewels and rubies, if you listen to the Guru's Teachings, even once.",
+   "translation_pa": "ਜੇ ਸਤਿਗੁਰੂ ਦੀ ਇਕ ਸਿੱਖਿਆ ਸੁਣ ਲਈ ਜਾਏ, ਤਾਂ ਮਨੱੁਖ ਦੀ ਬੁੱਧ ਦੇ ਅੰਦਰ ਰਤਨ, ਜਵਾਹਰ ਤੇ ਮੌਤੀ (ਉਪਜ ਪੈਂਦੇ ਹਨ, ਭਾਵ, ਪਰਮਾਤਮਾ ਦੇ ਗੁਣ ਪੈਦਾ ਹੋ ਜਾਂਦੇ ਹਨ) ।",
    "visraam": [
     {
      "word": 4,
@@ -1221,6 +1272,7 @@
    "larivaar": "ਗੁਰਾਇਕਦੇਹਿਬੁਝਾਈ॥",
    "transliteration": "guraa ik dheh bujhaiee ||",
    "translation": "The Guru has given me this one understanding:",
+   "translation_pa": "ਹੇ ਸਤਿਗੁਰੂ ! (ਮੇਰੀ ਤੇਰੇ ਅੱਗੇ ਇਹ ਅਰਦਾਸ ਹੈ ਕਿ) ਮੈਨੂੰ ਇਕ ਇਹ ਸਮਝ ਦੇਹ।",
    "visraam": [
     {
      "word": 0,
@@ -1243,6 +1295,7 @@
    "larivaar": "ਸਭਨਾਜੀਆਕਾਇਕੁਦਾਤਾਸੋਮੈਵਿਸਰਿਨਜਾਈ॥੬॥",
    "transliteration": "sabhanaa jeeaa kaa ik dhaataa so mai visar na jaiee ||6||",
    "translation": "there is only the One, the Giver of all souls. May I never forget Him! ||6||",
+   "translation_pa": "ਜਿਸ ਕਰਕੇ ਮੈਨੂੰ ਉਹ ਅਕਾਲ ਪੁਰਖ ਨਾ ਵਿਸਰ ਜਾਏ, ਜੋ ਸਾਰੇ ਜੀਵਾਂ ਨੂੰ ਦਾਤਾਂ ਦੇਣ ਵਾਲਾ ਹੈ।੬।",
    "visraam": [
     {
      "word": 4,
@@ -1269,6 +1322,7 @@
    "larivaar": "ਜੇਜੁਗਚਾਰੇਆਰਜਾਹੋਰਦਸੂਣੀਹੋਇ॥",
    "transliteration": "je jug chaare aarajaa hor dhasoonee hoi ||",
    "translation": "Even if you could live throughout the four ages, or even ten times more,",
+   "translation_pa": "ਜੇ ਕਿਸੇ ਮਨੁੱਖ ਦੀ ਉਮਰ ਚਾਰ ਜੁਗਾਂ ਜਿਤਨੀ ਹੋ ਜਾਏ, (ਨਿਰੀ ਇਤਨੀ ਹੀ ਨਹੀਂ, ਸਗੋਂ ਜੇ) ਇਸ ਤੋਂ ਭੀ ਦਸ ਗੁਣੀ ਹੋਰ (ਉਮਰ ) ਹੋ ਜਾਏ।",
    "visraam": [
     {
      "word": 3,
@@ -1291,6 +1345,7 @@
    "larivaar": "ਨਵਾਖੰਡਾਵਿਚਿਜਾਣੀਐਨਾਲਿਚਲੈਸਭੁਕੋਇ॥",
    "transliteration": "navaa kha(n)ddaa vich jaaneeaai naal chalai sabh koi ||",
    "translation": "and even if you were known throughout the nine continents and followed by all,",
+   "translation_pa": "ਜੇ ਉਹ ਸਾਰੇ ਸੰਸਾਰ ਵਿਚ ਭੀ ਪਰਗਟ ਹੋ ਜਾਏ ਅਤੇ ਹਰੇਕ ਮਨੱੁਖ ਉਸ ਦੇ ਪਿੱਛੇ ਲੱਗ ਕੇ ਤੁਰੇ ।",
    "visraam": [
     {
      "word": 3,
@@ -1313,6 +1368,7 @@
    "larivaar": "ਚੰਗਾਨਾਉਰਖਾਇਕੈਜਸੁਕੀਰਤਿਜਗਿਲੇਇ॥",
    "transliteration": "cha(n)gaa naau rakhai kai jas keerat jag lei ||",
    "translation": "with a good name and reputation, with praise and fame throughout the world-",
+   "translation_pa": "ਜੇ ਉਹ ਚੰਗੀ ਨਾਮਵਰੀ ਖੱਟ ਕੇ ਸਾਰੇ ਸੰਸਾਰ ਵਿਚ ਸ਼ੋਭਾ ਭੀ ਪ੍ਰਾਪਤ ਕਰ ਲਏ।",
    "visraam": [
     {
      "word": 3,
@@ -1335,6 +1391,7 @@
    "larivaar": "ਜੇਤਿਸੁਨਦਰਿਨਆਵਈਤਵਾਤਨਪੁਛੈਕੇ॥",
    "transliteration": "je tis nadhar na aaviee ta vaat na puchhai ke ||",
    "translation": "still, if the Lord does not bless you with His Glance of Grace, then who cares? What is the use?",
+   "translation_pa": "ਜੇਕਰ ਅਕਾਲ ਪੁਰਖ ਦੀ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਵਿਚ ਨਹੀਂ ਆ ਸਕਦਾ, ਤਾਂ ਉਹ ਉਸ ਬੰਦੇ ਵਰਗਾ ਹੈ ਜਿਸ ਦੀ ਕੋਈ ਖ਼ਬਰ ਭੀ ਨਹੀਂ ਪੁੱਛਦਾ ।",
    "visraam": [
     {
      "word": 4,
@@ -1357,6 +1414,7 @@
    "larivaar": "ਕੀਟਾਅੰਦਰਿਕੀਟੁਕਰਿਦੋਸੀਦੋਸੁਧਰੇ॥",
    "transliteration": "keeTaa a(n)dhar keeT kar dhosee dhos dhare ||",
    "translation": "Among worms, you would be considered a lowly worm, and even contemptible sinners would hold you in contempt.",
+   "translation_pa": "(ਸਗੋਂ ਅਜਿਹਾ ਮਨੱੁਖ ਅਕਾਲ ਪੁਰਖ ਦੇ ਸਾਹਮਣੇ) ਇਕ ਮਮੂਲੀ ਜਿਹਾ ਕੀੜਾ ਹੈ (“ਖਸਮੈ ਨਦਰੀ ਕੀੜਾ ਆਵੈ”।ਆਸਾ ਮ: ੧) ਅਕਾਲ ਪੁਰਖ ਉਸ ਨੂੰ ਦੋਸੀ ਥਾਪ ਕੇ (ਉਸ ਉੱਤੇ ਨਾਮ ਨੂੰ ਭੱੁਲਣ ਦਾ) ਦੋਸ਼ ਲਾਉਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -1379,6 +1437,7 @@
    "larivaar": "ਨਾਨਕਨਿਰਗੁਣਿਗੁਣੁਕਰੇਗੁਣਵੰਤਿਆਗੁਣੁਦੇ॥",
    "transliteration": "naanak niragun gun kare gunava(n)tiaa gun dhe ||",
    "translation": "O Nanak, God blesses the unworthy with virtue, and bestows virtue on the virtuous.",
+   "translation_pa": "ਨਾਨਕ ! ਉਹ ਅਕਾਲ ਪੁਰਖ ਗੁਣ-ਹੀਨ ਮਨੁੱਖ ਵਿੱਚ ਗੁਣ ਪੈਦਾ ਕਰ ਦੇਂਦਾ ਹੈ ਤੇ ਗੁਣੀ ਮਨੁੱਖਾਂ ਨੂੰ ਭੀ ਗੁਣ ਉਹੀ ਬਖ਼ਸ਼ਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -1405,6 +1464,7 @@
    "larivaar": "ਤੇਹਾਕੋਇਨਸੁਝਈਜਿਤਿਸੁਗੁਣੁਕੋਇਕਰੇ॥੭॥",
    "transliteration": "tehaa koi na sujhiee j tis gun koi kare ||7||",
    "translation": "No one can even imagine anyone who can bestow virtue upon Him. ||7||",
+   "translation_pa": "ਇਹੋ ਜਿਹਾ ਕੋਈ ਹੋਰ ਨਹੀਂ ਦਿੱਸਦਾ, ਜੋ ਨਿਰਗੁਣ ਜੀਵ ਨੂੰ ਕੋਈ ਗੁਣ ਦੇ ਸਕਦਾ ਹੋਵੇ। ੭।",
    "visraam": [
     {
      "word": 3,
@@ -1427,6 +1487,7 @@
    "larivaar": "ਸੁਣਿਐਸਿਧਪੀਰਸੁਰਿਨਾਥ॥",
    "transliteration": "suniaai sidh peer sur naath ||",
    "translation": "Listening-the Siddhas, the spiritual teachers, the heroic warriors, the yogic masters.",
+   "translation_pa": "(ਸਾਦਾਰਨ ਮਨੱੁਖ) ਸਿੱਧਾਂ, ਪੀਰਾਂ, ਦੇਵਤਿਆਂ ਤੇ ਨਾਥਾਂ ਦੀ ਪਦਵੀ ਪਾ ਲੈਂਦੇ ਹਨ ।",
    "visraam": [
     {
      "word": 0,
@@ -1449,6 +1510,7 @@
    "larivaar": "ਸੁਣਿਐਧਰਤਿਧਵਲਆਕਾਸ॥",
    "transliteration": "suniaai dharat dhaval aakaas ||",
    "translation": "Listening-the earth, its support and the Akaashic ethers.",
+   "translation_pa": "ਉਹਨਾਂ ਨੂੰ ਇਹ ਸੋਝੀ ਹੋ ਜਾਂਦੀ ਹੈ ਕਿ ਧਰਤੀ ਆਕਾਸ਼ ਦਾ ਆਸਰਾ ਉਹ ਪ੍ਰਭੂ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -1471,6 +1533,7 @@
    "larivaar": "ਸੁਣਿਐਦੀਪਲੋਅਪਾਤਾਲ॥",
    "transliteration": "suniaai dheep loa paataal ||",
    "translation": "Listening-the oceans, the lands of the world and the nether regions of the underworld.",
+   "translation_pa": "ਜੋ ਸਾਰੇ ਦੀਪਾਂ, ਲੋਕਾਂ, ਪਾਤਾਲਾਂ ਵਿਚ ਵਿਆਪਕ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -1493,6 +1556,7 @@
    "larivaar": "ਸੁਣਿਐਪੋਹਿਨਸਕੈਕਾਲੁ॥",
    "transliteration": "suniaai poh na sakai kaal ||",
    "translation": "Listening-Death cannot even touch you.",
+   "translation_pa": "ਇਉਂ ਹਰ ਥਾਂ ਪ੍ਰਭੂ ਦਾ ਦੀਦਾਰ ਹੋਇਆਂ ਉਹਨਾਂ ਨੂੰ ਮੌਤ ਦਾ ਡਰ ਭੀ ਪੋਹ ਨਹੀਂ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 0,
@@ -1515,6 +1579,7 @@
    "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
    "transliteration": "naanak bhagataa sadhaa vigaas ||",
    "translation": "O Nanak, the devotees are forever in bliss.",
+   "translation_pa": "ਨਾਨਕ ! (ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਵਿਚ ਸੁਰਤਿ ਜੋੜਨ ਵਾਲੇ) ਭਗਤ ਜਨਾਂ ਦੇ ਹਿਰਦੇ ਵਿਚ ਸਦਾ ਖਿੜਾਉ ਬਣਿਆ ਰਹਿੰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -1537,6 +1602,7 @@
    "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੮॥",
    "transliteration": "suniaai dhookh paap kaa naas ||8||",
    "translation": "Listening-pain and sin are erased. ||8||",
+   "translation_pa": "ਉਸ ਦੀ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਸੁਣਨ ਕਰ ਕੇ (ਮਨੱੁਖ ਦੇ) ਦੁੱਖਾਂ ਤੇ ਪਾਪਾਂ ਦਾ ਨਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ੮।",
    "visraam": [
     {
      "word": 0,
@@ -1559,6 +1625,7 @@
    "larivaar": "ਸੁਣਿਐਈਸਰੁਬਰਮਾਇੰਦੁ॥",
    "transliteration": "suniaai ieesar baramaa i(n)dh ||",
    "translation": "Listening-Shiva, Brahma and Indra.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਵਿਚ ਸੁਰਤ ਜੋੜਨ ਦਾ ਸਦਕਾ ਸਾਧਾਰਨ ਮਨੁੱਖ ਸ਼ਿਵ, ਬ੍ਰਹਮਾ ਤੇ ਇੰਦਰ ਦੀ ਪਦਵੀ ’ਤੇ ਅੱਪੜ ਜਾਂਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -1581,6 +1648,7 @@
    "larivaar": "ਸੁਣਿਐਮੁਖਿਸਾਲਾਹਣਮੰਦੁ॥",
    "transliteration": "suniaai mukh saalaahan ma(n)dh ||",
    "translation": "Listening-even foul-mouthed people praise Him.",
+   "translation_pa": "ਮੰਦਾ ਮਨੁੱਖ ਭੀ ਮੂੰਹੋਂ ਰੱਬ ਦੀਆਂ ਸਿਫ਼ਤਾਂ ਕਰਨ ਲੱਗ ਪੈਂਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -1603,6 +1671,7 @@
    "larivaar": "ਸੁਣਿਐਜੋਗਜੁਗਤਿਤਨਿਭੇਦ॥",
    "transliteration": "suniaai jog jugat tan bhedh ||",
    "translation": "Listening-the technology of Yoga and the secrets of the body.",
+   "translation_pa": "ਸਰੀਰ ਵਿਚ ਦੀਆਂ ਗੁੱਝੀਆਂ ਗੱਲਾਂ,ਦੇ ਭੇਦ ਦਾ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ, ਪ੍ਰਭੂ-ਮੇਲ ਦੀ ਜੁਗਤੀ ਦੀ ਸਮਝ ਪੈ ਜਾਂਦੀ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -1625,6 +1694,7 @@
    "larivaar": "ਸੁਣਿਐਸਾਸਤਸਿਮ੍ਰਿਤਿਵੇਦ॥",
    "transliteration": "suniaai saasat simirat vedh ||",
    "translation": "Listening-the Shaastras, the Simritees and the Vedas.",
+   "translation_pa": "ਸ਼ਾਸਤ੍ਰਾਂ ਸਿਮ੍ਰਿਤੀਆਂ ਤੇ ਵੇਦਾਂ ਦੀ ਸਮਝ ਪੈ ਜਾਂਦੀ ਹੈ ,",
    "visraam": [
     {
      "word": 0,
@@ -1647,6 +1717,7 @@
    "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
    "transliteration": "naanak bhagataa sadhaa vigaas ||",
    "translation": "O Nanak, the devotees are forever in bliss.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਭਗਤ ਜਨਾਂ ਦੇ ਹਿਰਦੇ ਵਿਚ ਸਦਾ ਖਿੜਾਉ ਬਣਿਆ ਰਹਿੰਦਾ ਹੈ;",
    "visraam": [
     {
      "word": 0,
@@ -1669,6 +1740,7 @@
    "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੯॥",
    "transliteration": "suniaai dhookh paap kaa naas ||9||",
    "translation": "Listening-pain and sin are erased. ||9||",
+   "translation_pa": "ਰੱਬ ਦੀ ਸਿਫ਼ਤਿ ਸਾਲਾਹ ਸੁਣਨ ਕਰਕੇ (ਮਨੁੱਖ ਦੇ) ਦੁਖਾਂ ਤੇ ਪਾਪਾਂ ਦਾ ਨਾਸ਼ ਹੋ ਜਾਂਦਾ ਹੈ।੯।",
    "visraam": [
     {
      "word": 0,
@@ -1691,6 +1763,7 @@
    "larivaar": "ਸੁਣਿਐਸਤੁਸੰਤੋਖੁਗਿਆਨੁ॥",
    "transliteration": "suniaai sat sa(n)tokh giaan ||",
    "translation": "Listening-truth, contentment and spiritual wisdom.",
+   "translation_pa": "ਰੱਬ ਦੇ ਨਾਮ ਵਿਚ ਜੁੜਨ ਨਾਲ (ਹਿਰਦੇ ਵਿਚ) ਦਾਨ (ਦੇਣ ਦਾ ਸੁਭਾਉ), ਸੰਤੋਖ ਤੇ ਪ੍ਰਕਾਸ਼ ਪਰਗਟ ਹੋ ਜਾਂਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -1713,6 +1786,7 @@
    "larivaar": "ਸੁਣਿਐਅਠਸਠਿਕਾਇਸਨਾਨੁ॥",
    "transliteration": "suniaai aThasaTh kaa isanaan ||",
    "translation": "Listening-take your cleansing bath at the sixty-eight places of pilgrimage.",
+   "translation_pa": "ਮਾਨੋ, ਅਠਾਹਠ ਤੀਰਥਾਂ ਦਾ ਇਸ਼ਨਾਨ (ਹੀ) ਹੋ ਜਾਂਦਾ ਹੈ ,",
    "visraam": [
     {
      "word": 0,
@@ -1735,6 +1809,7 @@
    "larivaar": "ਸੁਣਿਐਪੜਿਪੜਿਪਾਵਹਿਮਾਨੁ॥",
    "transliteration": "suniaai paR paR paaveh maan ||",
    "translation": "Listening-reading and reciting, honor is obtained.",
+   "translation_pa": "ਜੋ ਸਤਕਾਰ (ਮਨੱੁਖ ਵਿੱਦਿਆ) ਪੜ੍ਹ ਕੇ ਪਾਂਦੇ ਹਨ ਉਹ ਭਗਤ ਜਨਾਂ ਨੂੰ ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਵਿਚ ਜੁੜ ਕੇ ਹੀ ਮਿਲ ਜਾਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -1757,6 +1832,7 @@
    "larivaar": "ਸੁਣਿਐਲਾਗੈਸਹਜਿਧਿਆਨੁ॥",
    "transliteration": "suniaai laagai sahaj dhiaan ||",
    "translation": "Listening-intuitively grasp the essence of meditation.",
+   "translation_pa": "ਨਾਮ ਸੁਣਨ ਦਾ ਸਦਕਾ ਅਡੋਲਤਾ ਵਿਚ ਚਿੱਤ ਦੀ ਬ੍ਰਿਤੀ ਟਿਕ ਜਾਂਦੀ ਹੈ ।",
    "visraam": [
     {
      "word": 0,
@@ -1779,6 +1855,7 @@
    "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
    "transliteration": "naanak bhagataa sadhaa vigaas ||",
    "translation": "O Nanak, the devotees are forever in bliss.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਭਗਤ ਜਨਾਂ ਦੇ ਹਿਰਦੇ ਵਿਚ ਸਦਾ ਖਿੜਾਉ ਬਣਿਆ ਰਹਿੰਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -1801,6 +1878,7 @@
    "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੧੦॥",
    "transliteration": "suniaai dhookh paap kaa naas ||10||",
    "translation": "Listening-pain and sin are erased. ||10||",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਸੁਣਨ ਨਾਲ (ਮਨੱੁਖ ਦੇ) ਦੱਖਾਂ ਤੇ ਪਾਪਾਂ ਦਾ ਨਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ੧੦",
    "visraam": [
     {
      "word": 0,
@@ -1823,6 +1901,7 @@
    "larivaar": "ਸੁਣਿਐਸਰਾਗੁਣਾਕੇਗਾਹ॥",
    "transliteration": "suniaai saraa gunaa ke gaeh ||",
    "translation": "Listening-dive deep into the ocean of virtue.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਵਿਚ ਸੁਰਤਿ ਜੋੜਨ ਨਾਲ (ਸਾਧਾਰਨ ਮਨੁੱਖ) ਬੇਅੰਤ ਗੁਣਾਂ ਦੀ ਸੂਝ ਵਾਲੇ ਹੋ ਜਾਂਦੇ ਹਨ,",
    "visraam": [
     {
      "word": 0,
@@ -1845,6 +1924,7 @@
    "larivaar": "ਸੁਣਿਐਸੇਖਪੀਰਪਾਤਿਸਾਹ॥",
    "transliteration": "suniaai sekh peer paatisaeh ||",
    "translation": "Listening-the Shaykhs, religious scholars, spiritual teachers and emperors.",
+   "translation_pa": "ਸ਼ੇਖ ਪੀਰ ਤੇ ਪਾਤਿਸ਼ਾਹਾਂ ਦੀ ਪਦਵੀ ਪਾ ਲੈਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 0,
@@ -1867,6 +1947,7 @@
    "larivaar": "ਸੁਣਿਐਅੰਧੇਪਾਵਹਿਰਾਹੁ॥",
    "transliteration": "suniaai a(n)dhe paaveh raahu ||",
    "translation": "Listening-even the blind find the Path.",
+   "translation_pa": "ਇਹ ਨਾਮ ਸੁਣਨ ਦੀ ਹੀ ਬਰਕਤਿ ਹੈ ਕਿ ਅੰਨ੍ਹੇ ਗਿਆਨ-ਹੀਣ ਮਨੁੱਖ ਭੀ ਰਾਹ ਲੱਭ ਲੈਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 0,
@@ -1889,6 +1970,7 @@
    "larivaar": "ਸੁਣਿਐਹਾਥਹੋਵੈਅਸਗਾਹੁ॥",
    "transliteration": "suniaai haath hovai asagaahu ||",
    "translation": "Listening-the Unreachable comes within your grasp.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਵਿਚ ਜੁੜਨ ਦਾ ਸਦਕਾ ਇਸ ਡੂੰਘੇ ਸੰਸਾਰ-ਸਮੁੰਦਰ ਦੀ ਅਸਲੀਅਤ ਸਮਝ ਵਿਚ ਆ ਜਾਂਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -1911,6 +1993,7 @@
    "larivaar": "ਨਾਨਕਭਗਤਾਸਦਾਵਿਗਾਸੁ॥",
    "transliteration": "naanak bhagataa sadhaa vigaas ||",
    "translation": "O Nanak, the devotees are forever in bliss.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਭਗਤ ਜਨਾਂ ਦੇ ਹਿਰਦੇ ਵਿਚ ਸਦਾ ਖਿੜਾਉ ਬਣਿਆ ਰਹਿੰਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -1933,6 +2016,7 @@
    "larivaar": "ਸੁਣਿਐਦੂਖਪਾਪਕਾਨਾਸੁ॥੧੧॥",
    "transliteration": "suniaai dhookh paap kaa naas ||11||",
    "translation": "Listening-pain and sin are erased. ||11||",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਸੁਣਨ ਨਾਲ (ਮਨੱੁਖ ਦੇ) ਦੱਖਾਂ ਤੇ ਪਾਪਾਂ ਦਾ ਨਾਸ ਹੋ ਜਾਂਦਾ ਹੈ। ੧੧",
    "visraam": [
     {
      "word": 0,
@@ -1955,6 +2039,7 @@
    "larivaar": "ਮੰਨੇਕੀਗਤਿਕਹੀਨਜਾਇ॥",
    "transliteration": "ma(n)ne kee gat kahee na jai ||",
    "translation": "The state of the faithful cannot be described.",
+   "translation_pa": "ਉਸ ਮਨੁੱਖ ਦੀ (ਉੱਚੀ) ਆਤਮਕ ਅਵਸਥਾ ਦੱਸੀ ਨਹੀਂ ਜਾ ਸਕਦੀ, ਜਿਸ ਨੇ (ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਨੂੰ) ਮੰਨ ਲਿਆ ਹੈ,",
    "visraam": [
     {
      "word": 2,
@@ -1977,6 +2062,7 @@
    "larivaar": "ਜੇਕੋਕਹੈਪਿਛੈਪਛੁਤਾਇ॥",
    "transliteration": "je ko kahai pichhai pachhutai ||",
    "translation": "One who tries to describe this shall regret the attempt.",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੁੱਖ ਬਿਆਨ ਕਰੇ ਭੀ, ਤਾਂ ਉਹ ਪਿਛੋਂ ਪਛਤਾਉਂਦਾ ਹੈ ,",
    "visraam": [
     {
      "word": 2,
@@ -1999,6 +2085,7 @@
    "larivaar": "ਕਾਗਦਿਕਲਮਨਲਿਖਣਹਾਰੁ॥",
    "transliteration": "kaagadh kalam na likhanahaar ||",
    "translation": "No paper, no pen, no scribe",
+   "translation_pa": "ਪਰ ਕਾਗਜ਼ ਉੱਤੇ ਕਲਮ ਨਾਲ ਕੋਈ ਮਨੁੱਖ ਲਿਖਣ ਦੇ ਸਮਰੱਥ ਨਹੀਂ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -2021,6 +2108,7 @@
    "larivaar": "ਮੰਨੇਕਾਬਹਿਕਰਨਿਵੀਚਾਰੁ॥",
    "transliteration": "ma(n)ne kaa beh karan veechaar ||",
    "translation": "can record the state of the faithful.",
+   "translation_pa": "(ਮਨੁੱਖ) ਰਲ ਕੇ (ਨਾਮ ਵਿਚ) ਪਤੀਜੇ ਹੋਏ ਦੀ ਆਤਮਕ ਅਵਸਥਾ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਂਦੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -2043,6 +2131,7 @@
    "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
    "transliteration": "aaisaa naam nira(n)jan hoi ||",
    "translation": "Such is the Name of the Immaculate Lord.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਮ ਬਹੁਤ (ਉੱਚਾ) ਹੈ ਤੇ ਮਾਇਆ ਦੇ ਪਰਭਾਵ ਤੋਂ ਪਰੇ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -2065,6 +2154,7 @@
    "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੨॥",
    "transliteration": "je ko ma(n)n jaanai man koi ||12||",
    "translation": "Only one who has faith comes to know such a state of mind. ||12||",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੁੱਖ ਆਪਣੇ ਅੰਦਰ ਲਗਨ ਲਾ ਕੇ ਵੇਖੇ ।੧੨।",
    "visraam": [
     {
      "word": 3,
@@ -2087,6 +2177,7 @@
    "larivaar": "ਮੰਨੈਸੁਰਤਿਹੋਵੈਮਨਿਬੁਧਿ॥",
    "transliteration": "ma(n)nai surat hovai man budh ||",
    "translation": "The faithful have intuitive awareness and intelligence.",
+   "translation_pa": "ਜੇ ਮਨੁੱਖ ਦੇ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਦੀ ਲਗਨ ਲੱਗ ਜਾਏ, ਤਾਂ ਉਸ ਦੀ ਸੁਰਤਿ ਉੱਚੀ ਹੋ ਜਾਂਦੀ ਹੈ, ਉਸ ਦੇ ਮਨ ਵਿਚ ਜਾਗ੍ਰਤ ਆ ਜਾਂਦੀ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -2109,6 +2200,7 @@
    "larivaar": "ਮੰਨੈਸਗਲਭਵਣਕੀਸੁਧਿ॥",
    "transliteration": "ma(n)nai sagal bhavan kee sudh ||",
    "translation": "The faithful know about all worlds and realms.",
+   "translation_pa": "ਸਾਰੇ ਭਵਨਾਂ ਦੀ ਉਸ ਨੂੰ ਸੋਝੀ ਹੋ ਜਾਂਦੀ ਹੈ ,",
    "visraam": [
     {
      "word": 0,
@@ -2131,6 +2223,7 @@
    "larivaar": "ਮੰਨੈਮੁਹਿਚੋਟਾਨਾਖਾਇ॥",
    "transliteration": "ma(n)nai muh choTaa naa khai ||",
    "translation": "The faithful shall never be struck across the face.",
+   "translation_pa": "ਉਹ ਮਨੁੱਖ (ਸੰਸਾਰ ਦੇ ਵਿਕਾਰਾਂ ਦੀਆਂ) ਸੱਟਾਂ ਮੂੰਹ ਉੱਤੇ ਨਹੀਂ ਖਾਦਾ,",
    "visraam": [
     {
      "word": 0,
@@ -2153,6 +2246,7 @@
    "larivaar": "ਮੰਨੈਜਮਕੈਸਾਥਿਨਜਾਇ॥",
    "transliteration": "ma(n)nai jam kai saath na jai ||",
    "translation": "The faithful do not have to go with the Messenger of Death.",
+   "translation_pa": "ਜਮਾਂ ਨਾਲ ਉਸ ਨੂੰ ਵਾਹ ਨਹੀਂ ਪੈਂਦਾ ,",
    "visraam": [
     {
      "word": 0,
@@ -2175,6 +2269,7 @@
    "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
    "transliteration": "aaisaa naam nira(n)jan hoi ||",
    "translation": "Such is the Name of the Immaculate Lord.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਮ ਬਹੁਤ (ਉੱਚਾ) ਹੈ ਤੇ ਮਾਇਆ ਦੇ ਪਰਭਾਵ ਤੋਂ ਪਰੇ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -2197,6 +2292,7 @@
    "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੩॥",
    "transliteration": "je ko ma(n)n jaanai man koi ||13||",
    "translation": "Only one who has faith comes to know such a state of mind. ||13||",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੁੱਖ ਆਪਣੇ ਅੰਦਰ ਲਗਨ ਲਾ ਕੇ ਵੇਖੇ ।੧੩।",
    "visraam": [
     {
      "word": 3,
@@ -2219,6 +2315,7 @@
    "larivaar": "ਮੰਨੈਮਾਰਗਿਠਾਕਨਪਾਇ॥",
    "transliteration": "ma(n)nai maarag Thaak na pai ||",
    "translation": "The path of the faithful shall never be blocked.",
+   "translation_pa": "ਮਨੁੱਖ ਦਾ ਮਨ ਨਾਮ ਵਿਚ ਪਤੀਜ ਜਾਏ ਤਾਂ ਜ਼ਿਦੰਗੀ ਦੇ ਸਫ਼ਰ ਵਿਚ ਵਿਚਾਰ ਆਦਿਕ ਦੀ ਕੋਈ ਰੋਕ ਨਹੀਂ ਪੈਂਦੀ,",
    "visraam": [
     {
      "word": 0,
@@ -2241,6 +2338,7 @@
    "larivaar": "ਮੰਨੈਪਤਿਸਿਉਪਰਗਟੁਜਾਇ॥",
    "transliteration": "ma(n)nai pat siau paragaT jai ||",
    "translation": "The faithful shall depart with honor and fame.",
+   "translation_pa": "ਉਹ (ਸੰਸਾਰ ਵਿਚ) ਸ਼ੋਭਾ ਖੱਟ ਕੇ ਇੱਜ਼ਤ ਨਾਲ ਜਾਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -2263,6 +2361,7 @@
    "larivaar": "ਮੰਨੈਮਗੁਨਚਲੈਪੰਥੁ॥",
    "transliteration": "ma(n)nai mag na chalai pa(n)th ||",
    "translation": "The faithful do not follow empty religious rituals.",
+   "translation_pa": "ਉਹ ਫਿਰ (ਦੁਨੀਆਂ ਦੇ ਵੱਖੋ-ਵੱਖਰੇ ਮਜ਼ਹਬਾਂ ਦੇ ਦੱਸੇ) ਰਸਤਿਆਂ ’ਤੇ ਨਹੀਂ ਤੁਰਦਾ ,",
    "visraam": [
     {
      "word": 0,
@@ -2285,6 +2384,7 @@
    "larivaar": "ਮੰਨੈਧਰਮਸੇਤੀਸਨਬੰਧੁ॥",
    "transliteration": "ma(n)nai dharam setee sanaba(n)dh ||",
    "translation": "The faithful are firmly bound to the Dharma.",
+   "translation_pa": "ਉਸ ਮਨੁੱਖ ਦਾ ਧਰਮ ਨਾਲ (ਸਿੱਧਾ) ਜੋੜ ਬਣ ਜਾਂਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -2307,6 +2407,7 @@
    "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
    "transliteration": "aaisaa naam nira(n)jan hoi ||",
    "translation": "Such is the Name of the Immaculate Lord.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਮ ਬਹੁਤ (ਉੱਚਾ) ਹੈ ਤੇ ਮਾਇਆ ਦੇ ਪਰਭਾਵ ਤੋਂ ਪਰੇ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -2329,6 +2430,7 @@
    "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੪॥",
    "transliteration": "je ko ma(n)n jaanai man koi ||14||",
    "translation": "Only one who has faith comes to know such a state of mind. ||14||",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੁੱਖ ਆਪਣੇ ਅੰਦਰ ਲਗਨ ਲਾ ਕੇ ਵੇਖੇ ।੧੪।",
    "visraam": [
     {
      "word": 3,
@@ -2351,6 +2453,7 @@
    "larivaar": "ਮੰਨੈਪਾਵਹਿਮੋਖੁਦੁਆਰੁ॥",
    "transliteration": "ma(n)nai paaveh mokh dhuaar ||",
    "translation": "The faithful find the Door of Liberation.",
+   "translation_pa": "ਜੇ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਦੀ ਲਗਨ ਲੱਗ ਜਾਏ, ਤਾਂ (ਮਨੁੱਖ) ‘ਕੂੜ’ ਤੋਂ ਖ਼ਲਾਸੀ ਪਾਣ ਦਾ ਰਾਹ ਲੱਭ ਲੈਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 0,
@@ -2373,6 +2476,7 @@
    "larivaar": "ਮੰਨੈਪਰਵਾਰੈਸਾਧਾਰੁ॥",
    "transliteration": "ma(n)nai paravaarai saadhaar ||",
    "translation": "The faithful uplift and redeem their family and relations.",
+   "translation_pa": "ਆਪਣੇ ਪਰਵਾਰ ਨੂੰ ਭੀ (ਅਕਾਲ ਪੁਰਖ ਦੀ) ਟੇਕ ਦ੍ਰਿੜ੍ਹ ਕਰਾਉਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -2395,6 +2499,7 @@
    "larivaar": "ਮੰਨੈਤਰੈਤਾਰੇਗੁਰੁਸਿਖ॥",
    "transliteration": "ma(n)nai tarai taare gur sikh ||",
    "translation": "The faithful are saved, and carried across with the Sikhs of the Guru.",
+   "translation_pa": "ਨਾਮ ਵਿਚ ਮਨ ਪਤੀਜਣ ਕਰਕੇ ਹੀ, ਸਤਿਗੁਰੂ (ਭੀ ਆਪ ਸੰਸਾਰ-ਸਾਗਰ ਤੋਂ) ਪਾਰ ਲੰਘ ਜਾਂਦਾ ਹੈ ਤੇ ਸਿੱਖਾਂ ਨੂੰ ਪਾਰ ਲੰਘਾਉਂਦਾ ਹੈ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -2412,6 +2517,7 @@
    "larivaar": "ਮੰਨੈਨਾਨਕਭਵਹਿਨਭਿਖ॥",
    "transliteration": "ma(n)nai naanak bhaveh na bhikh ||",
    "translation": "The faithful, O Nanak, do not wander around begging.",
+   "translation_pa": "ਨਾਮ ਵਿਚ ਮਨ ਜੁੜਨ ਕਰ ਕੇ, ਹੇ ਨਾਨਕ ! ਮਨੁੱਖ ਧਿਰ ਧਿਰ ਦੀ ਮੁਥਾਜੀ ਨਹੀਂ ਕਰਦੇ ਫਿਰਦੇ।",
    "visraam": [
     {
      "word": 0,
@@ -2438,6 +2544,7 @@
    "larivaar": "ਐਸਾਨਾਮੁਨਿਰੰਜਨੁਹੋਇ॥",
    "transliteration": "aaisaa naam nira(n)jan hoi ||",
    "translation": "Such is the Name of the Immaculate Lord.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਮ ਬਹੁਤ (ਉੱਚਾ) ਹੈ ਤੇ ਮਾਇਆ ਦੇ ਪਰਭਾਵ ਤੋਂ ਪਰੇ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -2460,6 +2567,7 @@
    "larivaar": "ਜੇਕੋਮੰਨਿਜਾਣੈਮਨਿਕੋਇ॥੧੫॥",
    "transliteration": "je ko ma(n)n jaanai man koi ||15||",
    "translation": "Only one who has faith comes to know such a state of mind. ||15||",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੁੱਖ ਆਪਣੇ ਅੰਦਰ ਲਗਨ ਲਾ ਕੇ ਵੇਖੇ ।੧੫।",
    "visraam": [
     {
      "word": 3,
@@ -2482,6 +2590,7 @@
    "larivaar": "ਪੰਚਪਰਵਾਣਪੰਚਪਰਧਾਨੁ॥",
    "transliteration": "pa(n)ch paravaan pa(n)ch paradhaan ||",
    "translation": "The chosen ones, the self-elect, are accepted and approved.",
+   "translation_pa": "ਜਿਨ੍ਹਾਂ ਦੇ ਅੰਦਰ ਪ੍ਰਭੂ ਵਾਸਤੇ ਲਗਨ ਬਣ ਜਾਂਦੀ ਹੈ ਉਹੀ ਮਨੱੁਖ (ਇੱਥੇ ਜਗਤ ਵਿਚ) ਮੰਨੇ-ਪ੍ਰਮੰਨੇ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਸਭ ਦੇ ਆਗੂ ਹੰੁਦੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -2504,6 +2613,7 @@
    "larivaar": "ਪੰਚੇਪਾਵਹਿਦਰਗਹਿਮਾਨੁ॥",
    "transliteration": "pa(n)che paaveh dharageh maan ||",
    "translation": "The chosen ones are honored in the Court of the Lord.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ ਦਰਗਾਹ ਵਿਚ ਭੀ ਉਹ ਪੰਚ ਜਨ ਹੀ ਆਦਰ ਪਾਂਦੇ ਹਨ ।",
    "visraam": [
     {
      "word": 1,
@@ -2526,6 +2636,7 @@
    "larivaar": "ਪੰਚੇਸੋਹਹਿਦਰਿਰਾਜਾਨੁ॥",
    "transliteration": "pa(n)che soheh dhar raajaan ||",
    "translation": "The chosen ones look beautiful in the courts of kings.",
+   "translation_pa": "ਰਾਜ-ਦਰਬਾਰਾਂ ਵਿਚ ਭੀ ਉਹ ਪਂਚ ਜਨ ਹੀ ਸੋਭਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -2548,6 +2659,7 @@
    "larivaar": "ਪੰਚਾਕਾਗੁਰੁਏਕੁਧਿਆਨੁ॥",
    "transliteration": "pa(n)chaa kaa gur ek dhiaan ||",
    "translation": "The chosen ones meditate single-mindedly on the Guru.",
+   "translation_pa": "ਇਹਨਾਂ ਪੰਚ ਜਨਾਂ ਦੀ ਸੁਰਤ ਦਾ ਨਿਸ਼ਾਨਾ ਕੇਵਲ ਇਕ ਗੁਰੂ ਹੀ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -2570,6 +2682,7 @@
    "larivaar": "ਜੇਕੋਕਹੈਕਰੈਵੀਚਾਰੁ॥",
    "transliteration": "je ko kahai karai veechaar ||",
    "translation": "No matter how much anyone tries to explain and describe them,",
+   "translation_pa": "ਭਾਵੇਂ ਕੋਈ ਕਥਨ ਕਰ ਵੇਖੇ ਤੇ ਵਿਚਾਰ ਕਰ ਲਏ ।",
    "visraam": [
     {
      "word": 2,
@@ -2592,6 +2705,7 @@
    "larivaar": "ਕਰਤੇਕੈਕਰਣੈਨਾਹੀਸੁਮਾਰੁ॥",
    "transliteration": "karate kai karanai naahee sumaar ||",
    "translation": "the actions of the Creator cannot be counted.",
+   "translation_pa": "ਅਕਾਲ-ਪੁਰਖ ਦੀ ਕੁਦਰਤਿ ਦਾ ਕੋਈ ਲੇਖਾ ਹੀ ਨਹੀਂ।",
    "visraam": [
     {
      "word": 2,
@@ -2614,6 +2728,7 @@
    "larivaar": "ਧੌਲੁਧਰਮੁਦਇਆਕਾਪੂਤੁ॥",
    "transliteration": "dhaual dharam dhiaa kaa poot ||",
    "translation": "The mythical bull is Dharma, the son of compassion;",
+   "translation_pa": "ਧਰਮ-ਰੂਪੀ ਬੱਝਵਾਂ ਨੀਯਮ ਹੀ ਬਲਦ ਹੈ (ਜੋ ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਕਾਇਮ ਰੱਖ ਰਿਹਾ ਹੈ)। (ਇਹ ਧਰਮ) ਦਇਆ ਦਾ ਪੁੱਤਰ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -2636,6 +2751,7 @@
    "larivaar": "ਸੰਤੋਖੁਥਾਪਿਰਖਿਆਜਿਨਿਸੂਤਿ॥",
    "transliteration": "sa(n)tokh thaap rakhiaa jin soot ||",
    "translation": "this is what patiently holds the earth in its place.",
+   "translation_pa": "ਇਸ ਧਰਮ ਨੇ ਆਪਣੀ ਮਰਯਾਦਾ ਅਨੁਸਾਰ ਸੰਤੋਖੁ ਨੂੰ ਜਨਮ ਦੇ ਦਿੱਤਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -2658,6 +2774,7 @@
    "larivaar": "ਜੇਕੋਬੁਝੈਹੋਵੈਸਚਿਆਰੁ॥",
    "transliteration": "je ko bujhai hovai sachiaar ||",
    "translation": "One who understands this becomes truthful.",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੱੁਖ (ਇਸ ਉਪਰ-ਦੱਸੀ ਵਿਚਾਰ ਨੂੰ) ਸਮਝ ਲਏ, ਤਾਂ ਉਹ ਇਸ ਯੋਗ ਹੋ ਜਾਂਦਾ ਹੈ ਕਿ ਉਸ ਦੇ ਅੰਦਰ ਅਕਾਲ ਪੁਰਖ ਦਾ ਪਰਕਾਸ਼ ਹੋ ਜਾਏ।",
    "visraam": [
     {
      "word": 2,
@@ -2680,6 +2797,7 @@
    "larivaar": "ਧਵਲੈਉਪਰਿਕੇਤਾਭਾਰੁ॥",
    "transliteration": "dhavalai upar ketaa bhaar ||",
    "translation": "What a great load there is on the bull!",
+   "translation_pa": "ਬਲਦ ਉੱਤੇ ਧਰਤੀ ਦਾ ਕਿਤਨਾ ਕੁ ਬੇਅੰਤ ਭਾਰ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -2702,6 +2820,7 @@
    "larivaar": "ਧਰਤੀਹੋਰੁਪਰੈਹੋਰੁਹੋਰੁ॥",
    "transliteration": "dharatee hor parai hor hor ||",
    "translation": "So many worlds beyond this world-so very many!",
+   "translation_pa": "ਧਰਤੀ ਦੇ ਹੋਰ ਬਲਦ, ਉਸ ਤੋਂ ਹੇਠਾਂ (ਧਰਤੀ ਦੇ ਹੇਠ) ਹੋਰ ਬਲਦ, ਫੇਰ ਹੋਰ ਬਲਦ,",
    "visraam": [
     {
      "word": 2,
@@ -2724,6 +2843,7 @@
    "larivaar": "ਤਿਸਤੇਭਾਰੁਤਲੈਕਵਣੁਜੋਰੁ॥",
    "transliteration": "tis te bhaar talai kavan jor ||",
    "translation": "What power holds them, and supports their weight?",
+   "translation_pa": "(ਇਸੇ ਤਰ੍ਹਾਂ ਅਖ਼ੀਰਲੇ) ਬਲਦ ਤੋਂ ਭਾਰ (ਸਹਾਰਨ ਲਈ ਉਸ ਦੇ) ਹੇਠ ਕਿਹੜਾ ਆਸਰਾ ਹੋਵੇਗਾ ?",
    "visraam": [
     {
      "word": 3,
@@ -2746,6 +2866,7 @@
    "larivaar": "ਜੀਅਜਾਤਿਰੰਗਾਕੇਨਾਵ॥",
    "transliteration": "jeea jaat ra(n)gaa ke naav ||",
    "translation": "The names and the colors of the assorted species of beings",
+   "translation_pa": "(ਸ੍ਰਿਸ਼ਟੀ ਵਿਚ) ਕਈ ਜ਼ਾਤਾਂ ਦੇ, ਕਈ ਕਿਸਮਾਂ ਦੇ ਅਤੇ ਕਈ ਨਾਵਾਂ ਦੇ ਜੀਵ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -2768,6 +2889,7 @@
    "larivaar": "ਸਭਨਾਲਿਖਿਆਵੁੜੀਕਲਾਮ॥",
    "transliteration": "sabhanaa likhiaa vuRee kalaam ||",
    "translation": "were all inscribed by the Ever-flowing Pen of God.",
+   "translation_pa": "ਇਹਨਾਂ ਸਭਨਾਂ ਨੇ ਇਕ-ਤਾਰ ਚਲਦੀ ਕਲਮ ਨਾਲ (ਅਕਾਲ ਪੁਰਖ ਦੀ ਕੁਦਰਤ ਦਾ) ਲੇਖਾ ਲਿਖਿਆ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -2790,6 +2912,7 @@
    "larivaar": "ਏਹੁਲੇਖਾਲਿਖਿਜਾਣੈਕੋਇ॥",
    "transliteration": "eh lekhaa likh jaanai koi ||",
    "translation": "Who knows how to write this account?",
+   "translation_pa": "ਕੋਈ ਵਿਰਲਾ ਮਨੱੁਖ ਇਹ ਲੇਖਾ ਲਿਖਣਾ ਜਾਣਦਾ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -2812,6 +2935,7 @@
    "larivaar": "ਲੇਖਾਲਿਖਿਆਕੇਤਾਹੋਇ॥",
    "transliteration": "lekhaa likhiaa ketaa hoi ||",
    "translation": "Just imagine what a huge scroll it would take!",
+   "translation_pa": "(ਜੇ) ਲੇਖਾ ਲਿਖਿਆ (ਭੀ ਜਾਏ ਤਾਂ ਇਹ ਅੰਦਾਜ਼ਾ ਨਹੀਂ ਲੱਗ ਸਕਦਾ ਕਿ ਲੇਖਾ) ਕੇਡਾ ਵੱਡਾ ਹੋ ਜਾਏ।",
    "visraam": [
     {
      "word": 1,
@@ -2834,6 +2958,7 @@
    "larivaar": "ਕੇਤਾਤਾਣੁਸੁਆਲਿਹੁਰੂਪੁ॥",
    "transliteration": "ketaa taan suaalih roop ||",
    "translation": "What power! What fascinating beauty!",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਬੇਅੰਤ ਬਲ ਹੈ, ਬੇਅੰਤ ਸੰੁਦਰ ਰੂਪ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -2856,6 +2981,7 @@
    "larivaar": "ਕੇਤੀਦਾਤਿਜਾਣੈਕੌਣੁਕੂਤੁ॥",
    "transliteration": "ketee dhaat jaanai kauan koot ||",
    "translation": "And what gifts! Who can know their extent?",
+   "translation_pa": "ਬੇਅੰਤ ਉਸ ਦੀ ਦਾਤ ਹੈ-ਇਸ ਦਾ ਕੌਣ ਅੰਦਾਜ਼ਾ ਲਾ ਸਕਦਾ ਹੈ?",
    "visraam": [
     {
      "word": 1,
@@ -2878,6 +3004,7 @@
    "larivaar": "ਕੀਤਾਪਸਾਉਏਕੋਕਵਾਉ॥",
    "transliteration": "keetaa pasaau eko kavaau ||",
    "translation": "You created the vast expanse of the Universe with One Word!",
+   "translation_pa": "(ਅਕਾਲ ਪੁਰਖ ਨੇ) ਆਪਣੇ ਹੁਕਮ ਨਾਲ ਸਾਰਾ ਸੰਸਾਰ ਬਣਾ ਦਿੱਤਾ,",
    "visraam": [
     {
      "word": 1,
@@ -2900,6 +3027,7 @@
    "larivaar": "ਤਿਸਤੇਹੋਏਲਖਦਰੀਆਉ॥",
    "transliteration": "tis te hoe lakh dhareeaau ||",
    "translation": "Hundreds of thousands of rivers began to flow.",
+   "translation_pa": "ਉਸ ਹੁਕਮ ਨਾਲ (ਹੀ ਜ਼ਿੰਦਗੀ ਦੇ) ਲੱਖਾਂ ਦਰੀਆ ਬਣ ਗਏ।",
    "visraam": [
     {
      "word": 2,
@@ -2922,6 +3050,7 @@
    "larivaar": "ਕੁਦਰਤਿਕਵਣਕਹਾਵੀਚਾਰੁ॥",
    "transliteration": "kudharat kavan kahaa veechaar ||",
    "translation": "How can Your Creative Potency be described?",
+   "translation_pa": "(ਸੋ) ਮੇਰੀ ਕੀਹ ਤਾਕਤ ਹੈ ਕਿ (ਕਰਤਾਰ ਦੀ ਕੁਦਰਤਿ ਦੀ) ਵਿਚਾਰ ਕਰ ਸਕਾਂ?",
    "visraam": [
     {
      "word": 1,
@@ -2944,6 +3073,7 @@
    "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
    "transliteration": "vaariaa na jaavaa ek vaar ||",
    "translation": "I cannot even once be a sacrifice to You.",
+   "translation_pa": "(ਹੇ ਅਕਾਲ ਪੁਰਖ!) ਮੈਂ ਤਾਂ ਤੇਰੇ ਉੱਤੋਂ ਇਕ ਵਾਰੀ ਭੀ ਸਦਕੇ ਹੋਣ ਜੋਗਾ ਨਹੀਂ ਹਾਂ।",
    "visraam": [
     {
      "word": 2,
@@ -2966,6 +3096,7 @@
    "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
    "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
    "translation": "Whatever pleases You is the only good done,",
+   "translation_pa": "ਜੋ ਤੈਨੂੰ ਚੰਗਾ ਲੱਗਦਾ ਹੈ, ਉਹ ਕੰਮ ਭਲਾ ਹੈ ।",
    "visraam": [
     {
      "word": 2,
@@ -2988,6 +3119,7 @@
    "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੬॥",
    "transliteration": "too sadhaa salaamat nira(n)kaar ||16||",
    "translation": "You, Eternal and Formless One! ||16||",
+   "translation_pa": "ਹੇ ਨਿਰੰਕਾਰ ! ਤੂੰ ਸਦਾ ਅਟੱਲ ਰਹਿਣ ਵਾਲਾ ਹੈਂ । ੧੬।",
    "visraam": [
     {
      "word": 2,
@@ -3010,6 +3142,7 @@
    "larivaar": "ਅਸੰਖਜਪਅਸੰਖਭਾਉ॥",
    "transliteration": "asa(n)kh jap asa(n)kh bhaau ||",
    "translation": "Countless meditations, countless loves.",
+   "translation_pa": "(ਅਕਾਲ ਪੁਰਖ ਦੀ ਰਚਨਾ ਵਿਚ) ਅਨਗਿਣਤ ਜੀਵ ਜਪ ਕਰਦੇ ਹਨ, ਬੇਅੰਤ ਜੀਵ (ਹੋਰਨਾਂ ਨਾਲ) ਪਿਆਰ (ਦਾ ਵਰਤਾਉ) ਕਰ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3032,6 +3165,7 @@
    "larivaar": "ਅਸੰਖਪੂਜਾਅਸੰਖਤਪਤਾਉ॥",
    "transliteration": "asa(n)kh poojaa asa(n)kh tap taau ||",
    "translation": "Countless worship services, countless austere disciplines.",
+   "translation_pa": "ਕਈ ਜੀਵ ਪੂਜਾ ਕਰ ਰਹੇ ਹਨ। ਅਤੇ ਅਨਗਿਣਤ ਹੀ ਜੀਵ ਤਪ ਸਾਧ ਕਰ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3054,6 +3188,7 @@
    "larivaar": "ਅਸੰਖਗਰੰਥਮੁਖਿਵੇਦਪਾਠ॥",
    "transliteration": "asa(n)kh gara(n)th mukh vedh paaTh ||",
    "translation": "Countless scriptures, and ritual recitations of the Vedas.",
+   "translation_pa": "ਬੇਅੰਤ ਜੀਵ ਵੇਦਾਂ ਅਤੇ ਹੋਰ ਧਾਰਮਿਕ ਪੁਸਤਕਾਂ ਦੇ ਪਾਠ ਮੂੰਹ ਨਾਲ ਕਰ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3076,6 +3211,7 @@
    "larivaar": "ਅਸੰਖਜੋਗਮਨਿਰਹਹਿਉਦਾਸ॥",
    "transliteration": "asa(n)kh jog man raheh udhaas ||",
    "translation": "Countless Yogis, whose minds remain detached from the world.",
+   "translation_pa": "ਜੋਗ ਦੇ ਸਾਧਨ ਕਰਨ ਵਾਲੇ ਬੇਅੰਤ ਮਨੱੁਖ ਆਪਣੇ ਮਨ ਵਿਚ (ਮਾਇਆ ਵਲੋ) ਉਪਰਾਮ ਰਹਿੰਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3098,6 +3234,7 @@
    "larivaar": "ਅਸੰਖਭਗਤਗੁਣਗਿਆਨਵੀਚਾਰ॥",
    "transliteration": "asa(n)kh bhagat gun giaan veechaar ||",
    "translation": "Countless devotees contemplate the Wisdom and Virtues of the Lord.",
+   "translation_pa": "ਅਣਗਿਣਤ ਭਗਤ ਹਨ, ਜੋ ਅਕਾਲ ਪੁਰਖ ਦੇ ਗੁਣਾਂ ਅਤੇ ਗਿਆਨ ਦੀ ਵਿਚਾਰ ਕਰ ਰਹੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -3120,6 +3257,7 @@
    "larivaar": "ਅਸੰਖਸਤੀਅਸੰਖਦਾਤਾਰ॥",
    "transliteration": "asa(n)kh satee asa(n)kh dhaataar ||",
    "translation": "Countless the holy, countless the givers.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਦਾਨੀ ਤੇ ਦਾਤੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3142,6 +3280,7 @@
    "larivaar": "ਅਸੰਖਸੂਰਮੁਹਭਖਸਾਰ॥",
    "transliteration": "asa(n)kh soor muh bhakh saar ||",
    "translation": "Countless heroic spiritual warriors, who bear the brunt of the attack in battle (who with their mouths eat steel).",
+   "translation_pa": "ਬੇਅੰਤ ਸੂਰਮੇ ਹਨ ਜੋ ਆਪਣੇ ਮੂੰਹਾਂ ਉੱਤੇ (ਭਾਵ ਸਨਮੁਖ ਹੋ ਕੇ) ਸ਼ਾਸਤ੍ਰਾਂ ਦੇ ਵਾਰ ਸਹਿੰਦੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -3164,6 +3303,7 @@
    "larivaar": "ਅਸੰਖਮੋਨਿਲਿਵਲਾਇਤਾਰ॥",
    "transliteration": "asa(n)kh mon liv lai taar ||",
    "translation": "Countless silent sages, vibrating the String of His Love.",
+   "translation_pa": "ਅਨੇਕਾਂ ਮੋਨੀ ਹਨ, ਜੋ ਇਕ-ਰਸ ਬ੍ਰਿਤੀ ਜੋੜ ਕੇ ਬੈਠ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3186,6 +3326,7 @@
    "larivaar": "ਕੁਦਰਤਿਕਵਣਕਹਾਵੀਚਾਰੁ॥",
    "transliteration": "kudharat kavan kahaa veechaar ||",
    "translation": "How can Your Creative Potency be described?",
+   "translation_pa": "ਮੇਰੀ ਕੀਹ ਤਾਕਤ ਹੈ ਕਿ ਕਰਤਾਰ ਦੀ ਕੁਦਰਤਿ ਦੀ ਵਿਚਾਰ ਕਰ ਸਕਾਂ?",
    "visraam": [
     {
      "word": 1,
@@ -3208,6 +3349,7 @@
    "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
    "transliteration": "vaariaa na jaavaa ek vaar ||",
    "translation": "I cannot even once be a sacrifice to You.",
+   "translation_pa": "(ਹੇ ਅਕਾਲ ਪੁਰਖ!) ਮੈਂ ਤਾਂ ਤੇਰੇ ਉੱਤੋਂ ਇਕ ਵਾਰੀ ਭੀ ਸਦਕੇ ਹੋਣ ਜੋਗਾ ਨਹੀਂ ਹਾਂ ।",
    "visraam": [
     {
      "word": 2,
@@ -3230,6 +3372,7 @@
    "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
    "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
    "translation": "Whatever pleases You is the only good done,",
+   "translation_pa": "ਜੋ ਤੈਨੂੰ ਚੰਗਾ ਲਗਦਾ ਹੈ ਉਹੀ ਕੰਮ ਭਲਾ ਹੈ ।",
    "visraam": [
     {
      "word": 2,
@@ -3252,6 +3395,7 @@
    "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੭॥",
    "transliteration": "too sadhaa salaamat nira(n)kaar ||17||",
    "translation": "You, Eternal and Formless One. ||17||",
+   "translation_pa": "ਹੇ ਨਿਰੰਕਾਰ ! ਤੂੰ ਸਦਾ ਅਟੱਲ ਰਹਿਣ ਵਾਲਾ ਹੈਂ।੧੭।",
    "visraam": [
     {
      "word": 2,
@@ -3274,6 +3418,7 @@
    "larivaar": "ਅਸੰਖਮੂਰਖਅੰਧਘੋਰ॥",
    "transliteration": "asa(n)kh moorakh a(n)dh ghor ||",
    "translation": "Countless fools, blinded by ignorance.",
+   "translation_pa": "(ਨਿਰੰਕਾਰ ਦੀ ਰਚੀ ਹੋਈ ਸ੍ਰਿਸ਼ਟੀ ਵਿਚ) ਅਨੇਕਾਂ ਹੀ ਮਹਾਂ ਮੂਰਖ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -3296,6 +3441,7 @@
    "larivaar": "ਅਸੰਖਚੋਰਹਰਾਮਖੋਰ॥",
    "transliteration": "asa(n)kh chor haraamakhor ||",
    "translation": "Countless thieves and embezzlers.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਚੋਰ ਹਨ, ਜੋ ਪਰਾਇਆ ਮਾਲ (ਚੁਰਾ ਚੁਰਾ ਕੇ) ਵਰਤ ਰਹੇ ਹਨ ।",
    "visraam": [
     {
      "word": 1,
@@ -3318,6 +3464,7 @@
    "larivaar": "ਅਸੰਖਅਮਰਕਰਿਜਾਹਿਜੋਰ॥",
    "transliteration": "asa(n)kh amar kar jaeh jor ||",
    "translation": "Countless impose their will by force.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਇਹੋ ਜਿਹੇ ਮਨੱੁਖ ਹਨ, ਜੋ (ਦੂਜਿਆਂ ਉੱਤੇ) ਹੁਕਮ ਤੇ ਵਧੀਕੀਆਂ ਕਰ ਕਰ ਕੇ (ਅੰਤ ਨੂੰ ਇਸ ਸੰਸਾਰ ਤੋਂ) ਚਲੇ ਜਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3340,6 +3487,7 @@
    "larivaar": "ਅਸੰਖਗਲਵਢਹਤਿਆਕਮਾਹਿ॥",
    "transliteration": "asa(n)kh galavadd hatiaa kamaeh ||",
    "translation": "Countless cut-throats and ruthless killers.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਖ਼ੂਨੀ ਮਨੱੁਖ ਲੋਕਾਂ ਦੇ ਗਲ ਵੱਢ ਰਹੇ ਹਨ ।",
    "visraam": [
     {
      "word": 1,
@@ -3362,6 +3510,7 @@
    "larivaar": "ਅਸੰਖਪਾਪੀਪਾਪੁਕਰਿਜਾਹਿ॥",
    "transliteration": "asa(n)kh paapee paap kar jaeh ||",
    "translation": "Countless sinners who keep on sinning.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਪਾਪੀ ਮਨੱੁਖ ਪਾਪ ਕਮਾ ਕੇ (ਆਖ਼ਰ) ਇਸ ਦੁਨੀਆ ਤੋਂ ਤੁਰ ਜਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3384,6 +3533,7 @@
    "larivaar": "ਅਸੰਖਕੂੜਿਆਰਕੂੜੇਫਿਰਾਹਿ॥",
    "transliteration": "asa(n)kh kooRiaar kooRe firaeh ||",
    "translation": "Countless liars, wandering lost in their lies.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਝੂਠ ਬੋਲਣ ਦੇ ਸੁਭਾਉ ਵਾਲੇ ਮਨੱੁਖ ਝੂਠ ਵਿਚ ਹੀ ਰੱੁਝੇ ਪਏ ਹਨ ।",
    "visraam": [
     {
      "word": 1,
@@ -3406,6 +3556,7 @@
    "larivaar": "ਅਸੰਖਮਲੇਛਮਲੁਭਖਿਖਾਹਿ॥",
    "transliteration": "asa(n)kh malechh mal bhakh khaeh ||",
    "translation": "Countless wretches, eating filth as their ration.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਖੋਟੀ ਬੁੱਧੀ ਵਾਲੇ ਮਨੱੁਖ ਮਲ (ਭਾਵ, ਅਖਾਜ) ਹੀ ਖਾਈ ਜਾ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3428,6 +3579,7 @@
    "larivaar": "ਅਸੰਖਨਿੰਦਕਸਿਰਿਕਰਹਿਭਾਰੁ॥",
    "transliteration": "asa(n)kh ni(n)dhak sir kareh bhaar ||",
    "translation": "Countless slanderers, carrying the weight of their stupid mistakes on their heads.",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੀ ਨਿਦੰਕ (ਨਿੰਦਾ ਕਰ ਕੇ ) ਆਪਣੇ ਸਿਰ ਉੱਤੇ (ਨਿੰਦਿਆ ਦਾ) ਭਾਰ ਚੁੱਕ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3450,6 +3602,7 @@
    "larivaar": "ਨਾਨਕੁਨੀਚੁਕਹੈਵੀਚਾਰੁ॥",
    "transliteration": "naanak neech kahai veechaar ||",
    "translation": "Nanak describes the state of the lowly.",
+   "translation_pa": "ਨਾਨਕ ਵਿਚਾਰਾ (ਤਾਂ) ਇਹ (ਉਪਰਲੀ ਤੱੁਛ ਜਿਹੀ) ਵਿਚਾਰ ਪੇਸ਼ ਕਰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -3472,6 +3625,7 @@
    "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
    "transliteration": "vaariaa na jaavaa ek vaar ||",
    "translation": "I cannot even once be a sacrifice to You.",
+   "translation_pa": "(ਹੇ ਅਕਾਲ ਪੁਰਖ!) ਮੈਂ ਤਾਂ ਤੇਰੇ ਉੱਤੋਂ ਇਕ ਵਾਰੀ ਭੀ ਸਦਕੇ ਹੋਣ ਜੋਗਾ ਨਹੀਂ ਹਾਂ",
    "visraam": [
     {
      "word": 2,
@@ -3494,6 +3648,7 @@
    "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
    "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
    "translation": "Whatever pleases You is the only good done,",
+   "translation_pa": "ਜੋ ਤੈਨੂੰ ਚੰਗਾ ਲਗਦਾ ਹੈ ਉਹੀ ਕੰਮ ਭਲਾ ਹੈ",
    "visraam": [
     {
      "word": 2,
@@ -3516,6 +3671,7 @@
    "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੮॥",
    "transliteration": "too sadhaa salaamat nira(n)kaar ||18||",
    "translation": "You, Eternal and Formless One. ||18||",
+   "translation_pa": "ਹੇ ਨਿਰੰਕਾਰ ! ਤੂੰ ਸਦਾ ਅਟੱਲ ਰਹਿਣ ਵਾਲਾ ਹੈਂ।੧੮।",
    "visraam": [
     {
      "word": 2,
@@ -3538,6 +3694,7 @@
    "larivaar": "ਅਸੰਖਨਾਵਅਸੰਖਥਾਵ॥",
    "transliteration": "asa(n)kh naav asa(n)kh thaav ||",
    "translation": "Countless names, countless places.",
+   "translation_pa": "ਅਸੰਖਾਂ ਹੀ ਨਾਮ ਹਨ ਤੇ ਅਸੰਖਾਂ ਹੀ (ਉਹਨਾਂ ਦੇ) ਥਾਂ ਟਿਕਾਣੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3560,6 +3717,7 @@
    "larivaar": "ਅਗੰਮਅਗੰਮਅਸੰਖਲੋਅ॥",
    "transliteration": "aga(n)m aga(n)m asa(n)kh loa ||",
    "translation": "Inaccessible, unapproachable, countless celestial realms.",
+   "translation_pa": "ਅਸੰਖਾਂ ਹੀ ਭਵਣ ਹਨ ਜਿਨ੍ਹਾਂ ਤਕ ਮਨੱੁਖ ਦੀ ਪਹੁੰਚ ਹੀ ਨਹੀਂ ਹੋ ਸਕਦੀ।",
    "visraam": [
     {
      "word": 1,
@@ -3582,6 +3740,7 @@
    "larivaar": "ਅਸੰਖਕਹਹਿਸਿਰਿਭਾਰੁਹੋਇ॥",
    "transliteration": "asa(n)kh kaheh sir bhaar hoi ||",
    "translation": "Even to call them countless is to carry the weight on your head.",
+   "translation_pa": "ਅਸੰਖ’ (ਭੀ) ਆਖਦੇ ਹਨ, (ਉਹਨਾਂ ਦੇ) ਸਿਰ ਉੱਤੇ ਭੀ ਭਾਰ ਹੁੰਦਾ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -3604,6 +3763,7 @@
    "larivaar": "ਅਖਰੀਨਾਮੁਅਖਰੀਸਾਲਾਹ॥",
    "transliteration": "akharee naam akharee saalaeh ||",
    "translation": "From the Word, comes the Naam; from the Word, comes Your Praise.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਮ ਭੀ ਅੱਖਰਾਂ ਦੀ ਰਾਹੀਂ ਹੀ (ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ), ਉਸ ਦੀ ਸਿਫ਼ਿਤ-ਸਾਲਾਹ ਭੀ ਅੱਖਰਾਂ ਦੀ ਰਾਹੀਂ ਹੀ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -3626,6 +3786,7 @@
    "larivaar": "ਅਖਰੀਗਿਆਨੁਗੀਤਗੁਣਗਾਹ॥",
    "transliteration": "akharee giaan geet gun gaeh ||",
    "translation": "From the Word, comes spiritual wisdom, singing the Songs of Your Glory.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦਾ ਗਿਆਨ ਭੀ ਅੱਖਰਾਂ ਦੀ ਰਾਹੀਂ ਹੀ (ਵਿਚਾਰਿਆ ਜਾ ਸਕਦਾ ਹੈ)। ਅੱਖਰਾਂ ਦੀ ਰਾਹੀਂ ਹੀ ਉਸਦੇ ਗੀਤ ਅਤੇ ਗੁਣਾਂ ਦਾ ਵਾਕਫ਼ ਹੋ ਸਕੀਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -3648,6 +3809,7 @@
    "larivaar": "ਅਖਰੀਲਿਖਣੁਬੋਲਣੁਬਾਣਿ॥",
    "transliteration": "akharee likhan bolan baan ||",
    "translation": "From the Word, come the written and spoken words and hymns.",
+   "translation_pa": "ਬੋਲੀ ਦਾ ਲਿਖਣਾ ਤੇ ਬੋਲਣਾ ਭੀ ਅੱਖਰਾਂ ਦੀ ਰਾਹੀਂ ਹੀ ਦੱਸਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 0,
@@ -3670,6 +3832,7 @@
    "larivaar": "ਅਖਰਾਸਿਰਿਸੰਜੋਗੁਵਖਾਣਿ॥",
    "transliteration": "akharaa sir sa(n)jog vakhaan ||",
    "translation": "From the Word, comes destiny, written on one's forehead.",
+   "translation_pa": "ਜਿਸ ਅਕਾਲ ਪੁਰਖ ਨੇ (ਜੀਵਾਂ ਦੇ ਸੰਜੋਗ ਦੇ) ਇਹ ਅੱਖਰ ਲਿਖੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -3692,6 +3855,7 @@
    "larivaar": "ਜਿਨਿਏਹਿਲਿਖੇਤਿਸੁਸਿਰਿਨਾਹਿ॥",
    "transliteration": "jin eh likhe tis sir naeh ||",
    "translation": "But the One who wrote these Words of Destiny-no words are written on His Forehead.",
+   "translation_pa": "ਜਿਸ ਅਕਾਲ ਪੁਰਖ ਨੇ ਇਹ ਅੱਖਰ ਲਿਖੇ ਹਨ, ਉਸ ਦੇ ਸਿਰ ਉੱਤੇ ਕੋਈ ਲੇਖ ਕਹੀਂ ਹੈ",
    "visraam": [
     {
      "word": 2,
@@ -3714,6 +3878,7 @@
    "larivaar": "ਜਿਵਫੁਰਮਾਏਤਿਵਤਿਵਪਾਹਿ॥",
    "transliteration": "jiv furamaae tiv tiv paeh ||",
    "translation": "As He ordains, so do we receive.",
+   "translation_pa": "ਜਿਸ ਜਿਸ ਤਰ੍ਹਾਂ ਉਹ ਅਕਾਲ ਪੁਰਖ ਹੁਕਮ ਕਰਦਾ ਹੈ ਉਸੇ ਤਰ੍ਹਾਂ (ਜੀਵ ਆਪਣੇ ਸੰਜੋਗ) ਭੋਗਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -3736,6 +3901,7 @@
    "larivaar": "ਜੇਤਾਕੀਤਾਤੇਤਾਨਾਉ॥",
    "transliteration": "jetaa keetaa tetaa naau ||",
    "translation": "The created universe is the manifestation of Your Name.",
+   "translation_pa": "ਇਹ ਸਾਰਾ ਸੰਸਾਰ, ਜੋ ਅਕਾਲ ਪੁਰਖ ਨੇ ਬਣਾਇਆ ਹੈ, ਇਹ ਉਸ ਦਾ ਸਰੂਪ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -3758,6 +3924,7 @@
    "larivaar": "ਵਿਣੁਨਾਵੈਨਾਹੀਕੋਥਾਉ॥",
    "transliteration": "vin naavai naahee ko thaau ||",
    "translation": "Without Your Name, there is no place at all.",
+   "translation_pa": "ਕੋਈ ਥਾਂ ਅਕਾਲ ਪੁਰਖ ਦੇ ਸਰੂਪ ਤੋਂ ਖ਼ਾਲੀ ਨਹੀਂ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -3780,6 +3947,7 @@
    "larivaar": "ਕੁਦਰਤਿਕਵਣਕਹਾਵੀਚਾਰੁ॥",
    "transliteration": "kudharat kavan kahaa veechaar ||",
    "translation": "How can I describe Your Creative Power?",
+   "translation_pa": "ਮੇਰੀ ਕੀਹ ਤਾਕਤ ਹੈ ਕਿ ਕਰਤਾਰ ਦੀ ਕੁਦਰਤਿ ਦੀ ਵੀਚਾਰ ਕਰ ਸਕਾਂ?",
    "visraam": [
     {
      "word": 1,
@@ -3802,6 +3970,7 @@
    "larivaar": "ਵਾਰਿਆਨਜਾਵਾਏਕਵਾਰ॥",
    "transliteration": "vaariaa na jaavaa ek vaar ||",
    "translation": "I cannot even once be a sacrifice to You.",
+   "translation_pa": "(ਹੇ ਅਕਾਲ ਪੁਰਖ!) ਮੈਂ ਤਾਂ ਤੇਰੇ ਉੱਤੋਂ ਇਕ ਵਾਰੀ ਭੀ ਸਦਕੇ ਹੋਣ ਜੋਗਾ ਨਹੀਂ ਹਾਂ ।",
    "visraam": [
     {
      "word": 2,
@@ -3824,6 +3993,7 @@
    "larivaar": "ਜੋਤੁਧੁਭਾਵੈਸਾਈਭਲੀਕਾਰ॥",
    "transliteration": "jo tudh bhaavai saiee bhalee kaar ||",
    "translation": "Whatever pleases You is the only good done,",
+   "translation_pa": "ਜੋ ਤੈਨੂੰ ਚੰਗਾ ਲਗਦਾ ਹੈ ਉਹੀ ਕੰਮ ਭਲਾ ਹੈ",
    "visraam": [
     {
      "word": 2,
@@ -3846,6 +4016,7 @@
    "larivaar": "ਤੂਸਦਾਸਲਾਮਤਿਨਿਰੰਕਾਰ॥੧੯॥",
    "transliteration": "too sadhaa salaamat nira(n)kaar ||19||",
    "translation": "You, Eternal and Formless One. ||19||",
+   "translation_pa": "ਹੇ ਨਿਰੰਕਾਰ ! ਤੂੰ ਸਦਾ ਅਟੱਲ ਰਹਿਣ ਵਾਲਾ ਹੈਂ।੧੯।",
    "visraam": [
     {
      "word": 2,
@@ -3868,6 +4039,7 @@
    "larivaar": "ਭਰੀਐਹਥੁਪੈਰੁਤਨੁਦੇਹ॥",
    "transliteration": "bhareeaai hath pair tan dheh ||",
    "translation": "When the hands and the feet and the body are dirty,",
+   "translation_pa": "ਜੇ ਹੱਥ ਜਾਂ ਪੈਰ ਜਾਂ ਸਰੀਰ ਲਿੱਬੜ ਜਾਏ,",
    "visraam": [
     {
      "word": 0,
@@ -3890,6 +4062,7 @@
    "larivaar": "ਪਾਣੀਧੋਤੈਉਤਰਸੁਖੇਹ॥",
    "transliteration": "paanee dhotai utaras kheh ||",
    "translation": "water can wash away the dirt.",
+   "translation_pa": "ਪਾਣੀ ਨਾਲ ਧੋਤਿਆਂ ਉਹ ਮੈਲ ਉਤਰ ਜਾਂਦੀ ਹੈ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -3907,6 +4080,7 @@
    "larivaar": "ਮੂਤਪਲੀਤੀਕਪੜੁਹੋਇ॥",
    "transliteration": "moot paleetee kapaR hoi ||",
    "translation": "When the clothes are soiled and stained by urine,",
+   "translation_pa": "ਜੇ (ਕੋਈ) ਕੱਪੜਾ ਮੂਤਰ ਨਾਲ ਗੰਦਾ ਹੋ ਜਾਏ,",
    "visraam": [
     {
      "word": 1,
@@ -3929,6 +4103,7 @@
    "larivaar": "ਦੇਸਾਬੂਣੁਲਈਐਓਹੁਧੋਇ॥",
    "transliteration": "dhe saaboon lieeaai oh dhoi ||",
    "translation": "soap can wash them clean.",
+   "translation_pa": "ਸਾਬੁਣ ਲਾ ਕੇ ਉਸ ਨੂੰ ਧੋ ਲਈਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -3951,6 +4126,7 @@
    "larivaar": "ਭਰੀਐਮਤਿਪਾਪਾਕੈਸੰਗਿ॥",
    "transliteration": "bhareeaai mat paapaa kai sa(n)g ||",
    "translation": "But when the intellect is stained and polluted by sin,",
+   "translation_pa": "(ਪਰ) ਜੇ (ਮਨੱੁਖ ਦੀ) ਬੱੁਧੀ ਪਾਪਾਂ ਨਾਲ ਮਲੀਨ ਹੋ ਜਾਏ,",
    "visraam": [
     {
      "word": 1,
@@ -3973,6 +4149,7 @@
    "larivaar": "ਓਹੁਧੋਪੈਨਾਵੈਕੈਰੰਗਿ॥",
    "transliteration": "oh dhopai naavai kai ra(n)g ||",
    "translation": "it can only be cleansed by the Love of the Name.",
+   "translation_pa": "ਉਹ ਪਾਪ ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਵਿਚ ਪਿਆਰ ਕਰਨ ਨਾਲ ਹੀ ਧੋਇਆ ਜਾ ਸਕਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -3995,6 +4172,7 @@
    "larivaar": "ਪੁੰਨੀਪਾਪੀਆਖਣੁਨਾਹਿ॥",
    "transliteration": "pu(n)nee paapee aakhan naeh ||",
    "translation": "Virtue and vice do not come by mere words;",
+   "translation_pa": "‘ਪੰਨੀ’ ਜਾਂ ‘ਪਾਪ’ ਨਿਰਾ ਨਾਮ ਹੀ ਨਹੀਂ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -4017,6 +4195,7 @@
    "larivaar": "ਕਰਿਕਰਿਕਰਣਾਲਿਖਿਲੈਜਾਹੁ॥",
    "transliteration": "kar kar karanaa likh lai jaahu ||",
    "translation": "actions repeated, over and over again, are engraved on the soul.",
+   "translation_pa": "ਤੂੰ ਜਿਹੋ ਜਿਹੇ ਕਰਮ ਕਰੇਂਗਾ ਤਿਹੋ ਜਿਹੇ ਸੰਸਕਾਰ ਆਪਣੇ ਅੰਦਰ ਉੱਕਰ ਕੇ ਨਾਲ ਲੈ ਜਾਹਿਂਗਾ।",
    "visraam": [
     {
      "word": 2,
@@ -4039,6 +4218,7 @@
    "larivaar": "ਆਪੇਬੀਜਿਆਪੇਹੀਖਾਹੁ॥",
    "transliteration": "aape beej aape hee khaahu ||",
    "translation": "You shall harvest what you plant.",
+   "translation_pa": "ਜੋ ਕੁਝ ਤੂੰ ਬੀਜੇਂਗਾ, ਉਸ ਦਾ ਫਲ ਆਪ ਹੀ ਖਾਹਿਂਗਾ ।",
    "visraam": [
     {
      "word": 1,
@@ -4061,6 +4241,7 @@
    "larivaar": "ਨਾਨਕਹੁਕਮੀਆਵਹੁਜਾਹੁ॥੨੦॥",
    "transliteration": "naanak hukamee aavahu jaahu ||20||",
    "translation": "O Nanak, by the Hukam of God's Command, we come and go in reincarnation. ||20||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਅਕਾਲ ਪੁਰਖ ਦੇ ਹੁਕਮ ਵਿਚ ਜਨਮ ਮਰਨ ਦੇ ਗੇੜ ਵਿਚ ਪਿਆ ਰਹੇਂਗਾ।੨੦।",
    "visraam": [
     {
      "word": 1,
@@ -4083,6 +4264,7 @@
    "larivaar": "ਤੀਰਥੁਤਪੁਦਇਆਦਤੁਦਾਨੁ॥",
    "transliteration": "teerath tap dhiaa dhat dhaan ||",
    "translation": "Pilgrimages, austere discipline, compassion and charity",
+   "translation_pa": "ਤੀਰਥ ਜਾਤ੍ਰਾ, ਤਪਾਂ ਦੀ ਸਾਧਨਾ, (ਜੀਆਂ ਤੇ) ਦਇਆ ਕਰਨੀ, ਦਿੱਤਾ ਹੋਇਆ ਦਾਨ ਦੀ",
    "visraam": [
     {
      "word": 1,
@@ -4105,6 +4287,7 @@
    "larivaar": "ਜੇਕੋਪਾਵੈਤਿਲਕਾਮਾਨੁ॥",
    "transliteration": "je ko paavai til kaa maan ||",
    "translation": "these, by themselves, bring only an iota of merit.",
+   "translation_pa": "ਜੇ ਕਿਸੇ ਮਨੱੁਖ ਨੂੰ ਕੋਈ ਵਡਿਆਈ ਮਿਲ ਭੀ ਜਾਏ, ਤਾਂ ਰਤਾ-ਮਾਤਰ ਹੀ ਮਿਲਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -4127,6 +4310,7 @@
    "larivaar": "ਸੁਣਿਆਮੰਨਿਆਮਨਿਕੀਤਾਭਾਉ॥",
    "transliteration": "suniaa ma(n)niaa man keetaa bhaau ||",
    "translation": "Listening and believing with love and humility in your mind,",
+   "translation_pa": "ਜਿਸ ਮਨੱੁਖ ਨੇ ਅਕਾਲ ਪੁਰਖ ਦੇ ਨਾਮ ਵਿਚ) ਸੁਰਤ ਜੋੜੀ ਹੈ, (ਜਿਸ ਦਾ ਮਨ ਨਾਮ ਵਿਚ) ਪਤੀਜ ਗਿਆ ਹੈ. (ਅਤੇ ਜਿਸ ਨੇ ਆਪਣੇ ਮਨ) ਵਿਚ (ਅਕਾਲ ਪੁਰਖ ਦਾ) ਪਿਆਰ ਜਮਾਇਆ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -4149,6 +4333,7 @@
    "larivaar": "ਅੰਤਰਗਤਿਤੀਰਥਿਮਲਿਨਾਉ॥",
    "transliteration": "a(n)taragat teerath mal naau ||",
    "translation": "cleanse yourself with the Name, at the sacred shrine deep within.",
+   "translation_pa": "ਉਸ ਮਨੱੁਖ ਨੇ (ਮਾਨੋ) ਆਪਣੇ ਅੰਦਰਲੇ ਤੀਰਥ ਵਿਚ ਮਲ ਮਲ ਕੇ ਇਸ਼ਨਾਨ ਕਰ ਲਿਆ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -4171,6 +4356,7 @@
    "larivaar": "ਸਭਿਗੁਣਤੇਰੇਮੈਨਾਹੀਕੋਇ॥",
    "transliteration": "sabh gun tere mai naahee koi ||",
    "translation": "All virtues are Yours, Lord, I have none at all.",
+   "translation_pa": "ਮੇਰੀ ਕੋਈ ਪਾਂਇਆਂ ਨਹੀਂ (ਕਿ ਮੈਂ ਤੇਰੇ ਗੁਣ ਗਾ ਸਕਾਂ), ਇਹ ਸਭ ਤੇਰੀਆਂ ਹੀ ਵਡਿਆਈਆਂ ਹਨ।",
    "visraam": [
     {
      "word": 2,
@@ -4193,6 +4379,7 @@
    "larivaar": "ਵਿਣੁਗੁਣਕੀਤੇਭਗਤਿਨਹੋਇ॥",
    "transliteration": "vin gun keete bhagat na hoi ||",
    "translation": "Without virtue, there is no devotional worship.",
+   "translation_pa": "(ਹੇ ਅਕਾਲ ਪੁਰਖ !) ਜੇ ਤੂੰ (ਆਪ ਆਪਣੇ) ਗੁਣ (ਮੇਰੇ ਵਿਚ) ਪੈਦਾ ਨਾਹ ਕਰੇਂ ਤਾਂ ਮੈਥੋਂ ਤੇਰੀ ਭਗਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ।",
    "visraam": [
     {
      "word": 2,
@@ -4215,6 +4402,7 @@
    "larivaar": "ਸੁਅਸਤਿਆਥਿਬਾਣੀਬਰਮਾਉ॥",
    "transliteration": "suasat aath baanee baramaau ||",
    "translation": "I bow to the Lord of the World, to His Word, to Brahma the Creator.",
+   "translation_pa": "(ਹੇ ਨਿਰੰਕਾਰ !) ਤੇਰੀ ਸਦਾ ਜੈ ਹੋਵੇ ! ਤੂੰ ਆਪ ਹੀ ਮਾਇਆ ਹੈਂ, ਤੂੰ ਆਪ ਹੀ ਬਾਣੀ ਹੈਂ, ਤੂੰ ਆਪ ਹੀ ਬ੍ਰਹਮਾ ਹੈਂ ।",
    "visraam": [
     {
      "word": 1,
@@ -4237,6 +4425,7 @@
    "larivaar": "ਸਤਿਸੁਹਾਣੁਸਦਾਮਨਿਚਾਉ॥",
    "transliteration": "sat suhaan sadhaa man chaau ||",
    "translation": "He is Beautiful, True and Eternally Joyful.",
+   "translation_pa": "ਤੂੰ ਸਦਾ-ਥਿਰ ਹੈਂ, ਸੋਹਣਾ ਹੈਂ, ਤੇਰੇ ਮਨ ਵਿਚ ਸਦਾ ਖਿੜਾਉ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -4259,6 +4448,7 @@
    "larivaar": "ਕਵਣੁਸੁਵੇਲਾਵਖਤੁਕਵਣੁਕਵਣਥਿਤਿਕਵਣੁਵਾਰੁ॥",
    "transliteration": "kavanu su velaa vakhat kavan kavan thit kavan vaar ||",
    "translation": "What was that time, and what was that moment? What was that day, and what was that date?",
+   "translation_pa": "ਕਿਹੜਾ ਉਹ ਵੇਲਾ ਤੇ ਵਕਤ ਸੀ, ਕਿਹੜੀ ਥਿਤ ਸੀ, ਕਿਹੜਾ ਦਿਨ ਸੀ,",
    "visraam": [
     {
      "word": 4,
@@ -4289,6 +4479,7 @@
    "larivaar": "ਕਵਣਿਸਿਰੁਤੀਮਾਹੁਕਵਣੁਜਿਤੁਹੋਆਆਕਾਰੁ॥",
    "transliteration": "kavan s rutee maahu kavan jit hoaa aakaar ||",
    "translation": "What was that season, and what was that month, when the Universe was created?",
+   "translation_pa": "ਕਿਹੜੀਆਂ ਉਹ ਰੁੱਤਾਂ ਸਨ ਅਤੇ ਕਿਹੜਾ ਉਹ ਮਹੀਨਾ ਸੀ, ਜਦੋਂ ਇਹ ਸੰਸਾਰ ਬਣਿਆ ਸੀ ?",
    "visraam": [
     {
      "word": 2,
@@ -4315,6 +4506,7 @@
    "larivaar": "ਵੇਲਨਪਾਈਆਪੰਡਤੀਜਿਹੋਵੈਲੇਖੁਪੁਰਾਣੁ॥",
    "transliteration": "vel na paieeaa pa(n)ddatee j hovai lekh puraan ||",
    "translation": "The Pandits, the religious scholars, cannot find that time, even if it is written in the Puraanas.",
+   "translation_pa": "ਉਸ ਸਮੇੰ ਦਾ ਪੰਡਤਾਂ ਨੂੰ ਭੀ ਪਤਾ ਨਾਹ ਲੱਗਾ, ਤਾਂ (ਇਸ ਮਜ਼ਮੂਨ ਉੱਤੇ ਭੀ) ਇਕ ਪੁਰਾਣ ਲਿਖਿਆ ਹੁੰਦਾ ।",
    "visraam": [
     {
      "word": 3,
@@ -4337,6 +4529,7 @@
    "larivaar": "ਵਖਤੁਨਪਾਇਓਕਾਦੀਆਜਿਲਿਖਨਿਲੇਖੁਕੁਰਾਣੁ॥",
    "transliteration": "vakhat na paio kaadheeaa j likhan lekh kuraan ||",
    "translation": "That time is not known to the Qazis, who study the Koran.",
+   "translation_pa": "ਉਸ ਸਮੇਂ ਦੀ ਕਾਜ਼ੀਆਂ ਨੂੰ ਖ਼ਬਰ ਨਾਹ ਲੱਗ ਸਕੀ, ਨਹੀਂ ਤਾਂ ਉਹ ਲੇਖ ਲਿਖ ਦੇਂਦੇ ਜਿਵੇਂ ਉਹਨਾਂ (ਆਇਤਾਂ ਇਕੱਠੀਆਂ ਕਰ ਕੇ) ਕੁਰਾਨ (ਲਿਖਿਆ ਸੀ)।",
    "visraam": [
     {
      "word": 3,
@@ -4359,6 +4552,7 @@
    "larivaar": "ਥਿਤਿਵਾਰੁਨਾਜੋਗੀਜਾਣੈਰੁਤਿਮਾਹੁਨਾਕੋਈ॥",
    "transliteration": "thit vaar naa jogee jaanai rut maahu naa koiee ||",
    "translation": "The day and the date are not known to the Yogis, nor is the month or the season.",
+   "translation_pa": "ਕਿਹੜੀ ਥਿੱਤ ਸੀ, (ਕਿਹੜਾ) ਵਾਰ ਸੀ, ਇਹ ਗੱਲ ਕੋਈ ਜੋਗੀ ਭੀ ਨਹੀਂ ਜਾਣਦਾ। ਕੋਈ ਮਨੁੱਖ ਨਹੀਂ (ਦੱਸ ਨਹੀਂ ਸਕਦਾ) ਕਿ ਤਦੋਂ ਕਿਹੜੀ ਰੱੁਤ ਸੀ ਅਤੇ ਕਿਹੜਾ ਮਹੀਨਾ ਸੀ।",
    "visraam": [
     {
      "word": 4,
@@ -4381,6 +4575,7 @@
    "larivaar": "ਜਾਕਰਤਾਸਿਰਠੀਕਉਸਾਜੇਆਪੇਜਾਣੈਸੋਈ॥",
    "transliteration": "jaa karataa siraThee kau saaje aape jaanai soiee ||",
    "translation": "The Creator who created this creation-only He Himself knows.",
+   "translation_pa": "ਜੋ ਸਿਰਜਣਹਾਰ ਇਸ ਜਗਤ ਨੂੰ ਪੈਦਾ ਕਰਦਾ ਹੈ, ਉਹ ਆਪ ਹੀ ਜਾਣਦਾ ਹੈ (ਕਿ ਜਗਤ ਕਦੋਂ ਰਚਿਆ)।",
    "visraam": [
     {
      "word": 4,
@@ -4403,6 +4598,7 @@
    "larivaar": "ਕਿਵਕਰਿਆਖਾਕਿਵਸਾਲਾਹੀਕਿਉਵਰਨੀਕਿਵਜਾਣਾ॥",
    "transliteration": "kiv kar aakhaa kiv saalaahee kiau varanee kiv jaanaa ||",
    "translation": "How can we speak of Him? How can we praise Him? How can we describe Him? How can we know Him?",
+   "translation_pa": "ਮੈਂ ਕਿਸ ਤਰ੍ਹਾਂ (ਅਕਾਲ ਪੁਰਖ ਦੀ ਵਡਿਆਈ) ਦੱਸਾਂ, ਕਿਸ ਤਰ੍ਹਾਂ ਅਕਾਲ ਪੁਰਖ ਦੀ ਸਿਫਤਿ-ਸਾਲਾਹ ਕਰਾਂ, ਕਿਸ ਤਰ੍ਹਾਂ (ਅਕਾਲ ਪੁਰਖ ਦੀ ਵਡਿਆਈ) ਵਰਣਨ ਕਰਾਂ ਅਤੇ ਕਿਸ ਤਰ੍ਹਾਂ ਸਮਝ ਸਕਾਂ ?",
    "visraam": [
     {
      "word": 4,
@@ -4433,6 +4629,7 @@
    "larivaar": "ਨਾਨਕਆਖਣਿਸਭੁਕੋਆਖੈਇਕਦੂਇਕੁਸਿਆਣਾ॥",
    "transliteration": "naanak aakhan sabh ko aakhai ik dhoo ik siaanaa ||",
    "translation": "O Nanak, everyone speaks of Him, each one wiser than the rest.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਹਰੇਕ ਜੀਵ ਆਪਣੇ ਆਪ ਨੂੰ ਦੂਜੇ ਨਾਲੋਂ ਸਿਆਣਾ ਸਮਝ ਕੇ (ਅਕਾਲ ਪੁਰਖ ਦੀ ਵਡਿਆਈ) ਦੱਸਣ ਦਾ ਜਤਨ ਕਰਦਾ ਹੈ, (ਪਰ ਦੱਸ ਨਹੀਂ ਸਕਦਾ)।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -4450,6 +4647,7 @@
    "larivaar": "ਵਡਾਸਾਹਿਬੁਵਡੀਨਾਈਕੀਤਾਜਾਕਾਹੋਵੈ॥",
    "transliteration": "vaddaa saahib vaddee naiee keetaa jaa kaa hovai ||",
    "translation": "Great is the Master, Great is His Name. Whatever happens is according to His Will.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ (ਸਭ ਤੋਂ) ਵੱਡਾ ਹੈ, ਉਸ ਦੀ ਵਡਿਆਈ ਉੱਚੀ ਹੈ। ਜੋ ਕੁਝ ਜਗਤ ਵਿਚ ਹੋ ਰਿਹਾ ਹੈ, ਉਸੇ ਦਾ ਕੀਤਾ ਹੋ ਰਿਹਾ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -4476,6 +4674,7 @@
    "larivaar": "ਨਾਨਕਜੇਕੋਆਪੌਜਾਣੈਅਗੈਗਇਆਨਸੋਹੈ॥੨੧॥",
    "transliteration": "naanak je ko aapau jaanai agai giaa na sohai ||21||",
    "translation": "O Nanak, one who claims to know everything shall not be decorated in the world hereafter. ||21||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਜੇ ਕੋਈ ਮਨੁੱਖ ਆਪਣੀ ਅਕਲ ਦੇ ਆਸਰੇ (ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਦਾ ਅੰਤ ਪਾਣ ਦਾ) ਜਤਨ ਕਰੇ, ਉਹ ਅਕਾਲ ਪੁਰਖ ਦੇ ਦਰ ’ਤੇ ਜਾ ਕੇ ਆਦਰ ਨਹੀਂ ਪਾਂਦਾ ।੨੧।",
    "visraam": [
     {
      "word": 4,
@@ -4502,6 +4701,7 @@
    "larivaar": "ਪਾਤਾਲਾਪਾਤਾਲਲਖਆਗਾਸਾਆਗਾਸ॥",
    "transliteration": "paataalaa paataal lakh aagaasaa aagaas ||",
    "translation": "There are nether worlds beneath nether worlds, and hundreds of thousands of heavenly worlds above.",
+   "translation_pa": "“ਪਾਤਾਲਾਂ ਦੇ ਹੇਠ ਹੋਰ ਲੱਖਾਂ ਪਾਤਾਲ ਹਨ ਅਤੇ ਆਕਾਸ਼ਾਂ ਦੇ ਉੱਤੇ ਹੋਰ ਲੱਖਾਂ ਆਕਾਸ਼ ਹਨ,",
    "visraam": [
     {
      "word": 2,
@@ -4524,6 +4724,7 @@
    "larivaar": "ਓੜਕਓੜਕਭਾਲਿਥਕੇਵੇਦਕਹਨਿਇਕਵਾਤ॥",
    "transliteration": "oRak oRak bhaal thake vedh kahan ik vaat ||",
    "translation": "The Vedas say that you can search and search for them all, until you grow weary.",
+   "translation_pa": "(ਸਾਰੇ) ਵੇਦ ਇੱਕ-ਜ਼ਬਾਨ ਹੋ ਕੇ ਆਖਦੇ ਹਨ, ਅਖ਼ੀਰਲੇ ਬੰਨਿਆਂ ਦੀ ਭਾਲ ਕਰਕੇ ਥੱਕ ਗਏ ਹਨ, (ਪਰ ਲੱਭ ਨਹੀਂ ਸਕੇ)”।",
    "visraam": [
     {
      "word": 3,
@@ -4546,6 +4747,7 @@
    "larivaar": "ਸਹਸਅਠਾਰਹਕਹਨਿਕਤੇਬਾਅਸੁਲੂਇਕੁਧਾਤੁ॥",
    "transliteration": "sahas aThaareh kahan katebaa asuloo ik dhaat ||",
    "translation": "The scriptures say that there are 18,000 worlds, but in reality, there is only One Universe.",
+   "translation_pa": "ਕਤੇਬਾਂ ਆਖਦੀਆਂ ਹਨ, “ਕੁੱਲ ਅਠਾਰਹ ਹਜ਼ਾਰ ਆਲਮ ਹਨ, ਜਿਨ੍ਹਾਂ ਦਾ ਮੁੱਢ ਇਕ ਅਕਾਲ ਪੁਰਖ ਹੈ”।",
    "visraam": [
     {
      "word": 3,
@@ -4572,6 +4774,7 @@
    "larivaar": "ਲੇਖਾਹੋਇਤਲਿਖੀਐਲੇਖੈਹੋਇਵਿਣਾਸੁ॥",
    "transliteration": "lekhaa hoi ta likheeaai lekhai hoi vinaas ||",
    "translation": "If you try to write an account of this, you will surely finish yourself before you finish writing it.",
+   "translation_pa": "ਹਜ਼ਾਰਾਂ’ ਤੇ ‘ਲੱਖਾਂ’ ਭੀ ਕੁਦਰਤ ਦੀ ਗਿਣਤੀ ਵਿਚ ਵਰਤੇ ਨਹੀਂ ਜਾ ਸਕਦੇ, ਅਕਾਲ ਪੁਰਖ ਦੀ ਕੁਦਰਤ ਦਾ) ਲੇਖਾ ਤਦੋਂ ਹੀ ਲਿੱਖ ਸਕੀਦਾ ਹੈ, ਜੇ ਲੇਖਾ ਹੋ ਹੀ ਸਕੇ, (ਇਹ ਲੇਖਾ ਤਾਂ ਹੋ ਹੀ ਨਹੀਂ ਸਕਦਾ, ਲੇਖਾ ਕਰਦਿਆਂ ਕਰਦਿਆਂ) ਲੇਖੇ ਦਾ ਹੀ ਖ਼ਾਤਮਾ ਹੋ ਜਾਂਦਾ ਹੈ",
    "visraam": [
     {
      "word": 3,
@@ -4594,6 +4797,7 @@
    "larivaar": "ਨਾਨਕਵਡਾਆਖੀਐਆਪੇਜਾਣੈਆਪੁ॥੨੨॥",
    "transliteration": "naanak vaddaa aakheeaai aape jaanai aap ||22||",
    "translation": "O Nanak, call Him Great! He Himself knows Himself. ||22||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਜਿਸ ਅਕਾਲ ਪੁਰਖ ਨੂੰ (ਸਾਰੇ ਜਗਤ ਵਿਚ) ਵੱਡਾ ਆਖਿਆ ਜਾ ਰਿਹਾ ਹੈ, ਉਹ ਆਪ ਹੀ ਆਪਣੇ ਆਪ ਨੂੰ ਜਾਣਦਾ ਹੈ (ਉਹ ਆਪਣੀ ਵਡਿਆਈ ਆਪ ਹੀ ਜਾਣਦਾ ਹੈ।੨੨।",
    "visraam": [
     {
      "word": 2,
@@ -4620,6 +4824,7 @@
    "larivaar": "ਸਾਲਾਹੀਸਾਲਾਹਿਏਤੀਸੁਰਤਿਨਪਾਈਆ॥",
    "transliteration": "saalaahee saalaeh etee surat na paieeaa ||",
    "translation": "The praisers praise the Lord, but they do not obtain intuitive understanding",
+   "translation_pa": "ਸਲਾਹੁਣ-ਜੋਗ ਅਕਾਲ ਪੁਰਖ ਦੀਆਂ ਵਡਿਆਈਆਂ ਆਖ ਆਖ ਕੇ ਕਿਸੇ ਮਨੁੱਖ ਨੇ ਇਤਨੀ ਸਮਝ ਨਹੀਂ ਪਾਈ ਕਿ ਅਕਾਲ ਪੁਰਖ ਕੇਡਾ ਵੱਡਾ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -4642,6 +4847,7 @@
    "larivaar": "ਨਦੀਆਅਤੈਵਾਹਪਵਹਿਸਮੁੰਦਿਨਜਾਣੀਅਹਿ॥",
    "transliteration": "nadheeaa atai vaeh paveh samu(n)dh na jaane'eeh ||",
    "translation": "the streams and rivers flowing into the ocean do not know its vastness.",
+   "translation_pa": "ਨਦੀਆਂ ਤੇ ਨਾਲੇ ਸਮੁੰਦਰ ਵਿਚ ਪੈਂਦੇ ਹਨ, (ਪਰ ਫਿਰ ਵੱਖਰੇ) ਉਹ ਪਛਾਣੇ ਨਹੀਂ ਜਾ ਸਕਦੇ ।",
    "visraam": [
     {
      "word": 2,
@@ -4668,6 +4874,7 @@
    "larivaar": "ਸਮੁੰਦਸਾਹਸੁਲਤਾਨਗਿਰਹਾਸੇਤੀਮਾਲੁਧਨੁ॥",
    "transliteration": "samu(n)dh saeh sulataan girahaa setee maal dhan ||",
    "translation": "Even kings and emperors, with mountains of property and oceans of wealth",
+   "translation_pa": "ਸਮੁੰਦਰਾਂ ਦੇ ਪਾਤਸ਼ਾਹ ਤੇ ਸੁਲਤਾਨ (ਜਿਨ੍ਹਾਂ ਦੇ ਖ਼ਜ਼ਾਨਿਆਂ ਵਿੱਚ) ਪਹਾੜ ਜੇਡੇ ਧਨ ਪਦਾਰਥਾਂ (ਦੇ ਢੇਰ ਹੋਣ) ,",
    "visraam": [
     {
      "word": 2,
@@ -4690,6 +4897,7 @@
    "larivaar": "ਕੀੜੀਤੁਲਿਨਹੋਵਨੀਜੇਤਿਸੁਮਨਹੁਨਵੀਸਰਹਿ॥੨੩॥",
    "transliteration": "keeRee tul na hovanee je tis manahu na veesareh ||23||",
    "translation": "-these are not even equal to an ant, who does not forget God. ||23||",
+   "translation_pa": "ਇਕ ਕੀੜੀ ਦੇ ਭੀ ਬਰਾਬਰ ਨਹੀਂ ਹੁੰਦੇ, ਜੇ (ਹੇ ਅਕਾਲ ਪੁਰਖ !) ਉਸ ਕੀੜੀ ਦੇ ਮਨ ਵਿਚੋਂ ਤੂੰ ਨਾਹ ਵਿਸਰ ਜਾਏਂ ।੨੩।",
    "visraam": [
     {
      "word": 3,
@@ -4712,6 +4920,7 @@
    "larivaar": "ਅੰਤੁਨਸਿਫਤੀਕਹਣਿਨਅੰਤੁ॥",
    "transliteration": "a(n)t na sifatee kahan na a(n)t ||",
    "translation": "Endless are His Praises, endless are those who speak them.",
+   "translation_pa": "(ਅਕਾਲ ਪੁਰਖ ਦੇ) ਗੁਣਾਂ ਦਾ ਕੋਈ ਹੱਦ-ਬੰਨਾ ਨਹੀਂ ਹੈ, ਗਿਣਨ ਨਾਲ ਭੀ (ਗੁਣਾਂ ਦਾ) ਅੰਤ ਨਹੀਂ ਪੈ ਸਕਦਾ। (ਗਿਣੇ ਨਹੀਂ ਜਾ ਸਕਦੇ)।",
    "visraam": [
     {
      "word": 2,
@@ -4734,6 +4943,7 @@
    "larivaar": "ਅੰਤੁਨਕਰਣੈਦੇਣਿਨਅੰਤੁ॥",
    "transliteration": "a(n)t na karanai dhen na a(n)t ||",
    "translation": "Endless are His Actions, endless are His Gifts.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ ਰਚਨਾ ਤੇ ਦਾਤਾਂ ਦਾ ਅੰਤ ਨਹੀਂ ਪੈ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 2,
@@ -4756,6 +4966,7 @@
    "larivaar": "ਅੰਤੁਨਵੇਖਣਿਸੁਣਣਿਨਅੰਤੁ॥",
    "transliteration": "a(n)t na vekhan sunan na a(n)t ||",
    "translation": "Endless is His Vision, endless is His Hearing.",
+   "translation_pa": "ਵੇਖਣ ਤੇ ਸੁਣਨ ਨਾਲ ਭੀ ਉਸ ਦੇ ਗੁਣਾਂ ਦਾ ਪਾਰ ਨਹੀਂ ਪਾ ਸਕੀਦਾ।",
    "visraam": [
     {
      "word": 2,
@@ -4778,6 +4989,7 @@
    "larivaar": "ਅੰਤੁਨਜਾਪੈਕਿਆਮਨਿਮੰਤੁ॥",
    "transliteration": "a(n)t na jaapai kiaa man ma(n)t ||",
    "translation": "His limits cannot be perceived. What is the Mystery of His Mind?",
+   "translation_pa": "ਉਸ ਅਕਾਲ ਪੁਰਖ ਦੇ ਮਨ ਵਿਚ ਕਿਹੜੀ ਸਲਾਹ ਹੈ-ਇਸ ਗੱਲ ਦਾ ਭੀ ਅੰਤ ਨਹੀਂ ਪਾਇਆ ਜਾ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 2,
@@ -4800,6 +5012,7 @@
    "larivaar": "ਅੰਤੁਨਜਾਪੈਕੀਤਾਆਕਾਰੁ॥",
    "transliteration": "a(n)t na jaapai keetaa aakaar ||",
    "translation": "The limits of the created universe cannot be perceived.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਨੇ ਇਹ ਜਗਤ (ਜੋ ਦਿੱਸ ਰਿਹਾ ਹੈ) ਬਣਾਇਆ ਹੈ,",
    "visraam": [
     {
      "word": 2,
@@ -4822,6 +5035,7 @@
    "larivaar": "ਅੰਤੁਨਜਾਪੈਪਾਰਾਵਾਰੁ॥",
    "transliteration": "a(n)t na jaapai paaraavaar ||",
    "translation": "Its limits here and beyond cannot be perceived.",
+   "translation_pa": "ਪਰ ਇਸ ਦਾ ਅਖ਼ੀਰ, ਇਸ ਦਾ ਉਰਲਾ ਤੇ ਪਾਰਲਾ ਬੰਨਾ ਕੋਈ ਨਹੀਂ ਦਿੱਸਦਾ।",
    "visraam": [
     {
      "word": 2,
@@ -4844,6 +5058,7 @@
    "larivaar": "ਅੰਤਕਾਰਣਿਕੇਤੇਬਿਲਲਾਹਿ॥",
    "transliteration": "a(n)t kaaran kete bilalaeh ||",
    "translation": "Many struggle to know His limits,",
+   "translation_pa": "ਕਈ ਮਨੁੱਖ ਅਕਾਲ ਪੁਰਖ ਦਾ ਹੱਦ-ਬੰਨਾ ਲੱਭਣ ਲਈ ਤਰਲੈ ਲੈ ਰਹੇ ਸਨ,",
    "visraam": [
     {
      "word": 1,
@@ -4866,6 +5081,7 @@
    "larivaar": "ਤਾਕੇਅੰਤਨਪਾਏਜਾਹਿ॥",
    "transliteration": "taa ke a(n)t na paae jaeh ||",
    "translation": "but His limits cannot be found.",
+   "translation_pa": "ਪਰ ਉਸ ਦੇ ਹੱਦ-ਬੰਨੇ ਲੱਭੇ ਨਹੀਂ ਜਾ ਸਕਦੇ।",
    "visraam": [
     {
      "word": 2,
@@ -4888,6 +5104,7 @@
    "larivaar": "ਏਹੁਅੰਤੁਨਜਾਣੈਕੋਇ॥",
    "transliteration": "eh a(n)t na jaanai koi ||",
    "translation": "No one can know these limits.",
+   "translation_pa": "ਇਹ ਹੱਦ-ਬੰਨਾ (ਜਿਸ ਦੀ ਬੇਅੰਤ ਜੀਵ ਭਾਲ ਕਰ ਰਹੇ ਹਨ) ਕੋਈ ਮਨੁੱਖ ਨਹੀਂ ਪਾ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 1,
@@ -4910,6 +5127,7 @@
    "larivaar": "ਬਹੁਤਾਕਹੀਐਬਹੁਤਾਹੋਇ॥",
    "transliteration": "bahutaa kaheeaai bahutaa hoi ||",
    "translation": "The more you say about them, the more there still remains to be said.",
+   "translation_pa": "ਜਿਉਂ ਜਿਉਂ ਇਹ ਗੱਲ ਆਖੀ ਜਾਵੀਏ ਕਿ ਉਹ ਵੱਡਾ ਹੈ, ਤਿਉਂ ਤਿਉਂ ਉਹ ਹੋਰ ਵੱਡਾ, ਹੋਰ ਵੱਡਾ ਪਰਤੀਤ ਹੋਣ ਲੱਗ ਪੈਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -4932,6 +5150,7 @@
    "larivaar": "ਵਡਾਸਾਹਿਬੁਊਚਾਥਾਉ॥",
    "transliteration": "vaddaa saahib uoochaa thaau ||",
    "translation": "Great is the Master, High is His Heavenly Home.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰੱਖ ਵੱਡਾ ਹੈ, ਉਸ ਦਾ ਟਿਕਾਣਾ ਉੱਚਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -4954,6 +5173,7 @@
    "larivaar": "ਊਚੇਉਪਰਿਊਚਾਨਾਉ॥",
    "transliteration": "uooche upar uoochaa naau ||",
    "translation": "Highest of the High, above all is His Name.",
+   "translation_pa": "ਉਸ ਦਾ ਨਾਮਣਾ ਭੀ ਉੱਚਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -4976,6 +5196,7 @@
    "larivaar": "ਏਵਡੁਊਚਾਹੋਵੈਕੋਇ॥",
    "transliteration": "evadd uoochaa hovai koi ||",
    "translation": "Only one as Great and as High as God",
+   "translation_pa": "ਜੇ ਕੋਈ ਹੋਰ ਉਸ ਜੇਡਾ ਵੱਡਾ ਹੋਵੇ,",
    "visraam": [
     {
      "word": 1,
@@ -4998,6 +5219,7 @@
    "larivaar": "ਤਿਸੁਊਚੇਕਉਜਾਣੈਸੋਇ॥",
    "transliteration": "tis uooche kau jaanai soi ||",
    "translation": "can know His Lofty and Exalted State.",
+   "translation_pa": "ਉਹ ਹੀ ਉਸ ਉੱਚੇ ਅਕਾਲ ਪੁਰਖ ਨੂੰ ਸਮਝ ਸਕਦਾ ਹੈ (ਕਿ ਉਹ ਕੇਡਾ ਵੱਡਾ ਹੈ)।",
    "visraam": [
     {
      "word": 2,
@@ -5020,6 +5242,7 @@
    "larivaar": "ਜੇਵਡੁਆਪਿਜਾਣੈਆਪਿਆਪਿ॥",
    "transliteration": "jevadd aap jaanai aap aap ||",
    "translation": "Only He Himself is that Great. He Himself knows Himself.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਆਪ ਹੀ ਜਾਣਦਾ ਹੈ ਕਿ ਉਹ ਆਪ ਕੇਡਾ ਵੱਡਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -5042,6 +5265,7 @@
    "larivaar": "ਨਾਨਕਨਦਰੀਕਰਮੀਦਾਤਿ॥੨੪॥",
    "transliteration": "naanak nadharee karamee dhaat ||24||",
    "translation": "O Nanak, by His Glance of Grace, He bestows His Blessings. ||24||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! (ਹਰੇਕ) ਦਾਤ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਕਰਨ ਵਾਲੇ ਅਕਾਲ ਪੁਰਖ ਦੀ ਬਖ਼ਸ਼ਸ਼ ਨਾਲ ਮਿਲਦੀ ਹੈ।੨੪।",
    "visraam": [
     {
      "word": 1,
@@ -5064,6 +5288,7 @@
    "larivaar": "ਬਹੁਤਾਕਰਮੁਲਿਖਿਆਨਾਜਾਇ॥",
    "transliteration": "bahutaa karam likhiaa naa jai ||",
    "translation": "His Blessings are so abundant that there can be no written account of them.",
+   "translation_pa": "ਉਸ ਦੀ ਬਖ਼ਸ਼ਸ਼ ਏਡੀ ਵੱਡੀ ਹੈ ਕਿ ਲਿਖਣ ਵਿਚ ਲਿਆਂਦੀ ਨਹੀਂ ਜਾ ਸਕਦੀ।",
    "visraam": [
     {
      "word": 1,
@@ -5086,6 +5311,7 @@
    "larivaar": "ਵਡਾਦਾਤਾਤਿਲੁਨਤਮਾਇ॥",
    "transliteration": "vaddaa dhaataa til na tamai ||",
    "translation": "The Great Giver does not hold back anything.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਬੜੀਆਂ ਦਾਤਾਂ ਦੇਣ ਵਾਲਾ ਹੈ, ਉਸ ਨੂੰ ਰਤਾ ਭੀ ਲਾਲਚ ਨਹੀਂ।",
    "visraam": [
     {
      "word": 1,
@@ -5108,6 +5334,7 @@
    "larivaar": "ਕੇਤੇਮੰਗਹਿਜੋਧਅਪਾਰ॥",
    "transliteration": "kete ma(n)geh jodh apaar ||",
    "translation": "There are so many great, heroic warriors begging at the Door of the Infinite Lord.",
+   "translation_pa": "ਬੇਅੰਤ ਸੂਰਮੇ ਅਤੇ ਕਈ ਹੋਰ ਅਜਿਹੇ, (ਅਕਾਲ ਪੁਰਖ ਦੇ ਦਰ ’ਤੇ) ਮੰਗ ਰਹੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -5130,6 +5357,7 @@
    "larivaar": "ਕੇਤਿਆਗਣਤਨਹੀਵੀਚਾਰੁ॥",
    "transliteration": "ketiaa ganat nahee veechaar ||",
    "translation": "So many contemplate and dwell upon Him, that they cannot be counted.",
+   "translation_pa": "ਬੇਅੰਤ ਸੂਰਮੇ ਅਤੇ ਕਈ ਹੋਰ ਅਜਿਹੇ, ਜਿਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ’ਤੇ ਵਿਚਾਰ ਨਹੀਂ ਹੋ ਸਕਦੀ,",
    "visraam": [
     {
      "word": 0,
@@ -5152,6 +5380,7 @@
    "larivaar": "ਕੇਤੇਖਪਿਤੁਟਹਿਵੇਕਾਰ॥",
    "transliteration": "kete khap tuTeh vekaar ||",
    "translation": "So many waste away to death engaged in corruption.",
+   "translation_pa": "ਕਈ ਜੀਵ (ਉਸ ਦੀਆਂ ਦਾਤਾਂ ਵਰਤ ਕੇ) ਵਿਕਾਰਾਂ ਵਿਚ (ਹੀ) ਖਪ ਖਪ ਕੇ ਨਾਸ ਹੁੰਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 0,
@@ -5174,6 +5403,7 @@
    "larivaar": "ਕੇਤੇਲੈਲੈਮੁਕਰੁਪਾਹਿ॥",
    "transliteration": "kete lai lai mukar paeh ||",
    "translation": "So many take and take again, and then deny receiving.",
+   "translation_pa": "ਬੇਅੰਤ ਜੀਵ (ਅਕਾਲ ਪੁਰਖ ਦੇ ਦਰ ਤੋਂ ਪਦਾਰਥ) ਪਰਾਪਤ ਕਰ ਕੇ ਮੁਕਰ ਪੈਂਦੇ ਹਨ ,",
    "visraam": [
     {
      "word": 0,
@@ -5196,6 +5426,7 @@
    "larivaar": "ਕੇਤੇਮੂਰਖਖਾਹੀਖਾਹਿ॥",
    "transliteration": "kete moorakh khaahee khaeh ||",
    "translation": "So many foolish consumers keep on consuming.",
+   "translation_pa": "ਅਨੇਕਾਂ ਮੂਰਖ (ਪਦਾਰਥ ਲੈ ਕੇ) ਖਾਹੀ ਹੀ ਜਾਂਦੇ ਹਨ (ਪਰ ਦਾਤਾਰ ਨੂੰ ਚੇਤੇ ਨਹੀਂ ਰੱਖਦੇ)।",
    "visraam": [
     {
      "word": 1,
@@ -5218,6 +5449,7 @@
    "larivaar": "ਕੇਤਿਆਦੂਖਭੂਖਸਦਮਾਰ॥",
    "transliteration": "ketiaa dhookh bhookh sadh maar ||",
    "translation": "So many endure distress, deprivation and constant abuse.",
+   "translation_pa": "ਅਨੇਕਾਂ ਜੀਵਾਂ ਨੂੰ ਸਦਾ ਮਾਰ, ਕਲੇਸ਼ ਅਤੇ ਭੁਖ (ਹੀ ਭਾਗਾਂ ਵਿਚ ਲਿਖੇ ਹਨ)।",
    "visraam": [
     {
      "word": 0,
@@ -5240,6 +5472,7 @@
    "larivaar": "ਏਹਿਭਿਦਾਤਿਤੇਰੀਦਾਤਾਰ॥",
    "transliteration": "eh bh dhaat teree dhaataar ||",
    "translation": "Even these are Your Gifts, O Great Giver!",
+   "translation_pa": "(ਪਰ) ਹੇ ਦੇਣਹਾਰ ਅਕਾਲ ਪੁਰਖ ! ਇਹ ਭੀ ਤੇਰੀ ਬਖ਼ਸ਼ਸ਼ ਹੀ ਹੈ ,",
    "visraam": [
     {
      "word": 3,
@@ -5262,6 +5495,7 @@
    "larivaar": "ਬੰਦਿਖਲਾਸੀਭਾਣੈਹੋਇ॥",
    "transliteration": "ba(n)dh khalaasee bhaanai hoi ||",
    "translation": "Liberation from bondage comes only by Your Will.",
+   "translation_pa": "(ਮਾਇਆ ਦੇ ਮੋਹ ਰੂਪ) ਬੰਧਨ ਤੋਂ ਛੁਟਕਾਰਾ ਅਕਾਲ ਪੁਰਖ ਦੀ ਰਜ਼ਾ ਵਿਚ ਤੁਰਿਆਂ ਹੀ ਹੁੰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -5284,6 +5518,7 @@
    "larivaar": "ਹੋਰੁਆਖਿਨਸਕੈਕੋਇ॥",
    "transliteration": "hor aakh na sakai koi ||",
    "translation": "No one else has any say in this.",
+   "translation_pa": "ਰਜ਼ਾ ਤੋਂ ਬਿਨਾ ਕੋਈ ਹੋਰ ਤਰੀਕਾ ਕੋਈ ਮਨੁੱਖ ਨਹੀਂ ਦੱਸ ਸਕਦਾ ।",
    "visraam": [
     {
      "word": 0,
@@ -5306,6 +5541,7 @@
    "larivaar": "ਜੇਕੋਖਾਇਕੁਆਖਣਿਪਾਇ॥",
    "transliteration": "je ko khaik aakhan pai ||",
    "translation": "If some fool should presume to say that he does,",
+   "translation_pa": "(ਪਰ) ਜੇ ਕੋਈ ਮੂਰਖ (ਮਾਇਆ ਦੇ ਮੋਹ ਤੋਂ ਛੁਟਕਾਰੇ ਦਾ ਕੋਈ ਹੋਰ ਵਸੀਲਾ) ਦੱਸਣ ਦਾ ਜਤਨ ਕਰੇ ,",
    "visraam": [
     {
      "word": 2,
@@ -5328,6 +5564,7 @@
    "larivaar": "ਓਹੁਜਾਣੈਜੇਤੀਆਮੁਹਿਖਾਇ॥",
    "transliteration": "oh jaanai jeteeaa muh khai ||",
    "translation": "he shall learn, and feel the effects of his folly.",
+   "translation_pa": "ਉਹੀ ਜਾਣਦਾ ਹੈ ਜਿਤਨੀਆਂ ਚੋਟਾਂ ਉਹ (ਇਸ ਮੂਰਖਤਾ ਦੇ ਕਾਰਨ) ਆਪਣੇ ਮੂੰਹ ਉੱਤੇ ਖਾਂਦਾ ਹੈ",
    "visraam": [
     {
      "word": 1,
@@ -5350,6 +5587,7 @@
    "larivaar": "ਆਪੇਜਾਣੈਆਪੇਦੇਇ॥",
    "transliteration": "aape jaanai aape dhei ||",
    "translation": "He Himself knows, He Himself gives.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਆਪ ਹੀ (ਜੀਵਾਂ ਦੀਆਂ ਲੋੜਾਂ) ਜਾਣਦਾ ਹੈ ਤੇ ਆਪ ਹੀ (ਦਾਤਾਂ) ਦੇਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -5372,6 +5610,7 @@
    "larivaar": "ਆਖਹਿਸਿਭਿਕੇਈਕੇਇ॥",
    "transliteration": "aakheh s bh keiee kei ||",
    "translation": "Few, very few are those who acknowledge this.",
+   "translation_pa": "(ਸਾਰੇ ਨ-ਸ਼ੁਕਰੇ ਹੀ ਨਹੀਂ ਹਨ) ਅਨੇਕਾਂ ਮਨੁੱਖ ਇਹ ਗੱਲ ਭੀ ਆਖਦੇ ਹਨ",
    "visraam": [
     {
      "word": 1,
@@ -5394,6 +5633,7 @@
    "larivaar": "ਜਿਸਨੋਬਖਸੇਸਿਫਤਿਸਾਲਾਹ॥",
    "transliteration": "jis no bakhase sifat saalaeh ||",
    "translation": "One who is blessed to sing the Praises of the Lord,",
+   "translation_pa": "ਜਿਸ ਮਨੁੱਖ ਨੂੰ ਅਕਾਲ ਪੁਰਖ ਆਪਣੀ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਬਖਸ਼ਦਾ ਹੈ,",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -5411,6 +5651,7 @@
    "larivaar": "ਨਾਨਕਪਾਤਿਸਾਹੀਪਾਤਿਸਾਹੁ॥੨੫॥",
    "transliteration": "naanak paatisaahee paatisaahu ||25||",
    "translation": "O Nanak, is the king of kings. ||25||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਉਹ ਪਾਤਸ਼ਾਹਾਂ ਦਾ ਪਾਤਸ਼ਾਹ (ਬਣ ਜਾਂਦਾ) ਹੈ (ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਹੀ ਸਭ ਤੋਂ ਉੱਚੀ ਦਾਤਿ ਹੈ)।੨੫।",
    "visraam": [
     {
      "word": 0,
@@ -5433,6 +5674,7 @@
    "larivaar": "ਅਮੁਲਗੁਣਅਮੁਲਵਾਪਾਰ॥",
    "transliteration": "amul gun amul vaapaar ||",
    "translation": "Priceless are His Virtues, Priceless are His Dealings.",
+   "translation_pa": "(ਅਕਾਲ ਪੁਰਖ ਦੇ) ਗੁਣ ਅਮੋਲਕ ਹਨ (ਭਾਵ, ਗੁਣਾਂ ਦਾ ਮੁੱਲ ਨਹੀਂ ਪੈ ਸਕਦਾ), (ਇਹਨਾਂ ਗੁਣਾਂ ਦੇ) ਵਪਾਰ ਕਰਨੇ ਭੀ ਅਮੋਲਕ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5455,6 +5697,7 @@
    "larivaar": "ਅਮੁਲਵਾਪਾਰੀਏਅਮੁਲਭੰਡਾਰ॥",
    "transliteration": "amul vaapaare'e amul bha(n)ddaar ||",
    "translation": "Priceless are His Dealers, Priceless are His Treasures.",
+   "translation_pa": "ਉਹਨਾਂ ਮਨੁੱਖਾਂ ਦਾ (ਭੀ) ਮੁੱਲ ਨਹੀਂ ਪੈ ਸਕਦਾ, ਜੋ (ਅਕਾਲ ਪੁਰਖ ਦੇ ਗੁਣਾਂ ਦੇ) ਵਪਾਰ ਕਰਦੇ ਹਨ, (ਗੁਣਾਂ ਦੇ) ਖ਼ਜ਼ਾਨੇ (ਭੀ) ਅਮੋਲਕ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5477,6 +5720,7 @@
    "larivaar": "ਅਮੁਲਆਵਹਿਅਮੁਲਲੈਜਾਹਿ॥",
    "transliteration": "amul aaveh amul lai jaeh ||",
    "translation": "Priceless are those who come to Him, Priceless are those who buy from Him.",
+   "translation_pa": "ਉਹਨਾਂ ਮਨੁੱਖਾਂ ਦਾ ਮੁੱਲ ਨਹੀਂ ਪੈ ਸਕਦਾ, ਜੋ (ਇਸ ਵਪਾਰ ਲਈ ਜਗਤ ਵਿਚ) ਆਉਂਦੇ ਹਨ। ਉਹ ਭੀ ਵੱਡੇ ਭਾਗਾਂ ਵਾਲੇ ਹਨ, ਜੋ (ਇਹ ਸੌਦਾ ਖ਼ਰੀਦ ਕੇ) ਲੈ ਜਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5499,6 +5743,7 @@
    "larivaar": "ਅਮੁਲਭਾਇਅਮੁਲਾਸਮਾਹਿ॥",
    "transliteration": "amul bhai amulaa samaeh ||",
    "translation": "Priceless is Love for Him, Priceless is absorption into Him.",
+   "translation_pa": "ਜੋ ਮਨੁੱਖ ਅਕਾਲ ਪੁਰਖ ਦੇ ਪ੍ਰੇਮ ਵਿਚ ਹਨ ਅਤੇ ਜੋ ਮਨੁੱਖ ਉਸ ਅਕਾਲ ਪੁਰਖ ਵਿਚ ਲੀਨ ਹੋਏ ਹੋਏ ਹਨ, ਉਹ ਭੀ ਅਮੋਲਕ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5521,6 +5766,7 @@
    "larivaar": "ਅਮੁਲੁਧਰਮੁਅਮੁਲੁਦੀਬਾਣੁ॥",
    "transliteration": "amul dharam amul dheebaan ||",
    "translation": "Priceless is the Divine Law of Dharma, Priceless is the Divine Court of Justice.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੇ ਕਨੂੰਨ ਤੇ ਰਾਜ-ਦਰਬਾਰ ਅਮੋਲਕ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5543,6 +5789,7 @@
    "larivaar": "ਅਮੁਲੁਤੁਲੁਅਮੁਲੁਪਰਵਾਣੁ॥",
    "transliteration": "amul tul amul paravaan ||",
    "translation": "Priceless are the scales, priceless are the weights.",
+   "translation_pa": "ਉਹ ਤੱਕੜ ਅਮੋਲਕ ਹਨ ਤੇ ਉਹ ਵੱਟਾ ਅਮੋਲਕ ਹੈ ,(ਜਿਸ ਨਾਲ ਜੀਵਾਂ ਦੇ ਚੰਗੇ-ਮੰਦੇ ਕੰਮਾਂ ਨੂੰ ਤੋਲਦਾ ਹੈ)।",
    "visraam": [
     {
      "word": 1,
@@ -5565,6 +5812,7 @@
    "larivaar": "ਅਮੁਲੁਬਖਸੀਸਅਮੁਲੁਨੀਸਾਣੁ॥",
    "transliteration": "amul bakhasees amul neesaan ||",
    "translation": "Priceless are His Blessings, Priceless is His Banner and Insignia.",
+   "translation_pa": "ਉਸ ਦੀ ਬਖ਼ਸ਼ਸ਼ ਤੇ ਬਖ਼ਸ਼ਸ਼ ਦੇ ਨਿਸ਼ਾਨ ਭੀ ਅਮੋਲਕ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5587,6 +5835,7 @@
    "larivaar": "ਅਮੁਲੁਕਰਮੁਅਮੁਲੁਫੁਰਮਾਣੁ॥",
    "transliteration": "amul karam amul furamaan ||",
    "translation": "Priceless is His Mercy, Priceless is His Royal Command.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ ਬਖਸ਼ਸ਼ ਤੇ ਹੁਕਮ ਭੀ ਮੁੱਲ ਤੋਂ ਪਰੇ ਹਨ (ਕਿਸੇ ਦਾ ਭੀ ਅੰਦਾਜ਼ਾ ਨਹੀਂ ਲੱਗ ਸਕਦਾ)।",
    "visraam": [
     {
      "word": 1,
@@ -5609,6 +5858,7 @@
    "larivaar": "ਅਮੁਲੋਅਮੁਲੁਆਖਿਆਨਜਾਇ॥",
    "transliteration": "amulo amul aakhiaa na jai ||",
    "translation": "Priceless, O Priceless beyond expression!",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਸਭ ਅੰਦਾਜ਼ਿਆਂ ਤੋਂ ਪਰੇ ਹੈ, ਉਸ ਦਾ ਕੋਈ ਅੰਦਾਜ਼ਾ ਨਹੀਂ ਲੱਗ ਸਕਦਾ।",
    "visraam": [
     {
      "word": 1,
@@ -5631,6 +5881,7 @@
    "larivaar": "ਆਖਿਆਖਿਰਹੇਲਿਵਲਾਇ॥",
    "transliteration": "aakh aakh rahe liv lai ||",
    "translation": "Speak of Him continually, and remain absorbed in His Love.",
+   "translation_pa": "ਜੋ ਮਨੱੁਖ ਧਿਆਨ ਜੋੜ ਜੋੜ ਕੇ ਅਕਾਲ ਪੁਰਖ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਂਦੇ ਹਨ, ਉਹ (ਅੰਤ ਨੂੰ) ਰਹਿ ਜਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5653,6 +5904,7 @@
    "larivaar": "ਆਖਹਿਵੇਦਪਾਠਪੁਰਾਣ॥",
    "transliteration": "aakheh vedh paaTh puraan ||",
    "translation": "The Vedas and the Puraanas speak.",
+   "translation_pa": "ਵੇਦਾਂ ਦੇ ਮੰਤਰ ਤੇ ਪੁਰਾਣ ਅਕਾਲ ਪੁਰਖ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 0,
@@ -5675,6 +5927,7 @@
    "larivaar": "ਆਖਹਿਪੜੇਕਰਹਿਵਖਿਆਣ॥",
    "transliteration": "aakheh paRe kareh vakhiaan ||",
    "translation": "The scholars speak and lecture.",
+   "translation_pa": "ਵਿਦਵਾਨ ਮਨੱੁਖ ਭੀ, ਜੋ (ਹੋਰਨਾਂ ਨੂੰ) ਉਪਦੇਸ਼ ਕਰਦੇ ਹਨ, (ਅਕਾਲ ਪੁਰਖ ਦਾ) ਬਿਆਨ ਕਰਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 0,
@@ -5697,6 +5950,7 @@
    "larivaar": "ਆਖਹਿਬਰਮੇਆਖਹਿਇੰਦ॥",
    "transliteration": "aakheh barame aakheh i(n)dh ||",
    "translation": "Brahma speaks, Indra speaks.",
+   "translation_pa": "ਕਈ ਬ੍ਰਹਮਾ, ਕਈ ਇੰਦਰ,",
    "visraam": [
     {
      "word": 1,
@@ -5719,6 +5973,7 @@
    "larivaar": "ਆਖਹਿਗੋਪੀਤੈਗੋਵਿੰਦ॥",
    "transliteration": "aakheh gopee tai govi(n)dh ||",
    "translation": "The Gopis and Krishna speak.",
+   "translation_pa": "ਗੋਪੀਆਂ ਤੇ ਕਈ ਕਾਨ੍ਹ ਅਕਾਲ ਪੁਰਖ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 1,
@@ -5741,6 +5996,7 @@
    "larivaar": "ਆਖਹਿਈਸਰਆਖਹਿਸਿਧ॥",
    "transliteration": "aakheh ieesar aakheh sidh ||",
    "translation": "Shiva speaks, the Siddhas speak.",
+   "translation_pa": "ਕਈ ਸ਼ਿਵ ਤੇ ਸਿੱਧ,",
    "visraam": [
     {
      "word": 1,
@@ -5763,6 +6019,7 @@
    "larivaar": "ਆਖਹਿਕੇਤੇਕੀਤੇਬੁਧ॥",
    "transliteration": "aakheh kete keete budh ||",
    "translation": "The many created Buddhas speak.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੇ ਪੈਦਾ ਕੀਤੇ ਹੋਏ ਬੇਅੰਤ ਬੁੱਧ,",
    "visraam": [
     {
      "word": 0,
@@ -5785,6 +6042,7 @@
    "larivaar": "ਆਖਹਿਦਾਨਵਆਖਹਿਦੇਵ॥",
    "transliteration": "aakheh dhaanav aakheh dhev ||",
    "translation": "The demons speak, the demi-gods speak.",
+   "translation_pa": "ਰਾਖਸ਼ ਤੇ ਦੇਵਤੇ, ਦੇਵਤਾ-ਸੁਭਾਉ ਮਨੱੁਖ,",
    "visraam": [
     {
      "word": 1,
@@ -5807,6 +6065,7 @@
    "larivaar": "ਆਖਹਿਸੁਰਿਨਰਮੁਨਿਜਨਸੇਵ॥",
    "transliteration": "aakheh sur nar mun jan sev ||",
    "translation": "The spiritual warriors, the heavenly beings, the silent sages, the humble and serviceful speak.",
+   "translation_pa": "ਮੁਨੀ ਲੋਕ ਤੇ ਸੇਵਕ ਅਕਾਲ ਪੁਰਖ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 2,
@@ -5829,6 +6088,7 @@
    "larivaar": "ਕੇਤੇਆਖਹਿਆਖਣਿਪਾਹਿ॥",
    "transliteration": "kete aakheh aakhan paeh ||",
    "translation": "Many speak and try to describe Him.",
+   "translation_pa": "ਬੇਅੰਤ ਜੀਵ ਅਕਾਲ ਪੁਰਖ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾ ਰਹੇ ਹਨ, ਅਤੇ ਬੇਅੰਤ ਹੀ ਲਾਉਣ ਦਾ ਜਤਨ ਕਰ ਰਹੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -5851,6 +6111,7 @@
    "larivaar": "ਕੇਤੇਕਹਿਕਹਿਉਠਿਉਠਿਜਾਹਿ॥",
    "transliteration": "kete keh keh uTh uTh jaeh ||",
    "translation": "Many have spoken of Him over and over again, and have then arisen and departed.",
+   "translation_pa": "ਬੇਅੰਤ ਜੀਵ ਅੰਦਾਜ਼ਾ ਲਾ ਲਾ ਕੇ ਇਸ ਜਗਤ ਤੋਂ ਤੁਰੇ ਜਾ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 2,
@@ -5873,6 +6134,7 @@
    "larivaar": "ਏਤੇਕੀਤੇਹੋਰਿਕਰੇਹਿ॥",
    "transliteration": "ete keete hor kareh ||",
    "translation": "If He were to create as many again as there already are,",
+   "translation_pa": "ਜਗਤ ਵਿਚ ਇਤਨੇ (ਬੇਅੰਤ) ਜੀਵ ਪੈਦਾ ਕੀਤੇ ਹੋਏ ਹਨ (ਜੋ ਬਿਆਨ ਕਰ ਰਹੇ ਹਨ),",
    "visraam": [
     {
      "word": 1,
@@ -5895,6 +6157,7 @@
    "larivaar": "ਤਾਆਖਿਨਸਕਹਿਕੇਈਕੇਇ॥",
    "transliteration": "taa aakh na sakeh keiee kei ||",
    "translation": "even then, they could not describe Him.",
+   "translation_pa": "(ਪਰ ਹੇ ਹਰੀ !) ਜੇ ਤੂੰ ਹੋਰ ਭੀ (ਬੇਅੰਤ ਜੀਵ) ਪੈਦਾ ਕਰ ਦੇਵੇਂ ਤਾਂ ਭੀ ਕੋਈ ਜੀਵ ਤੇਰਾ ਅੰਦਾਜ਼ਾ ਨਹੀਂ ਲਾ ਸਕਦੇ ।",
    "visraam": [
     {
      "word": 3,
@@ -5917,6 +6180,7 @@
    "larivaar": "ਜੇਵਡੁਭਾਵੈਤੇਵਡੁਹੋਇ॥",
    "transliteration": "jevadd bhaavai tevadd hoi ||",
    "translation": "He is as Great as He wishes to be.",
+   "translation_pa": "ਪਰਮਾਤਮਾ ਜਿਤਨਾ ਚਾਹੁੰਦਾ ਹੈ ਉਤਨਾ ਹੀ ਵੱਡਾ ਹੋ ਜਾਂਦਾ ਹੈ (ਆਪਣੀ ਕੁਦਰਤ ਵਧਾ ਲੈਂਦਾ ਹੈ)।",
    "visraam": [
     {
      "word": 1,
@@ -5939,6 +6203,7 @@
    "larivaar": "ਨਾਨਕਜਾਣੈਸਾਚਾਸੋਇ॥",
    "transliteration": "naanak jaanai saachaa soi ||",
    "translation": "O Nanak, the True Lord knows.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਉਹ ਸਦਾ-ਥਿਰ ਰਹਿਣ ਵਾਲਾ ਹਰੀ ਆਪ ਹੀ ਜਾਣਦਾ ਹੈ (ਕਿ ਉਹ ਕੇਡਾ ਵੱਡਾ ਹੈ)।",
    "visraam": [
     {
      "word": 1,
@@ -5961,6 +6226,7 @@
    "larivaar": "ਜੇਕੋਆਖੈਬੋਲੁਵਿਗਾੜੁ॥",
    "transliteration": "je ko aakhai boluvigaaR ||",
    "translation": "If anyone presumes to describe God,",
+   "translation_pa": "ਜੇ ਕੋਈ ਬੜਬੋਲਾ ਮਨੁੱਖ ਦੱਸਣ ਲੱਗੇ (ਕਿ ਅਕਾਲ ਪੁਰਖ ਕਿਤਨਾ ਵੱਡਾ ਹੈ) ,",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -5978,6 +6244,7 @@
    "larivaar": "ਤਾਲਿਖੀਐਸਿਰਿਗਾਵਾਰਾਗਾਵਾਰੁ॥੨੬॥",
    "transliteration": "taa likheeaai sir gaavaaraa gaavaar ||26||",
    "translation": "he shall be known as the greatest fool of fools! ||26||",
+   "translation_pa": "ਤਾਂ ਉਹ ਮਨੁੱਖ ਮੁੂਰਖਾਂ-ਸਿਰ-ਮੂਰਖ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।੨੬।",
    "visraam": [
     {
      "word": 1,
@@ -6000,6 +6267,7 @@
    "larivaar": "ਸੋਦਰੁਕੇਹਾਸੋਘਰੁਕੇਹਾਜਿਤੁਬਹਿਸਰਬਸਮਾਲੇ॥",
    "transliteration": "so dhar kehaa so ghar kehaa jit beh sarab samaale ||",
    "translation": "Where is that Gate, and where is that Dwelling, in which You sit and take care of all?",
+   "translation_pa": "ਉਹ ਦਰ-ਘਰ ਬੜਾ ਹੀ ਅਸਚਰਜ ਹੈ ਜਿੱਥੇ ਬਹਿ ਕੇ, (ਹੇ ਨਿਰੰਕਾਰ !) ਤੂੰ ਸਾਰੇ ਜੀਵਾਂ ਦੀ ਸੰਭਾਲ ਕਰ ਰਿਹਾ ਹੈਂ।",
    "visraam": [
     {
      "word": 5,
@@ -6030,6 +6298,7 @@
    "larivaar": "ਵਾਜੇਨਾਦਅਨੇਕਅਸੰਖਾਕੇਤੇਵਾਵਣਹਾਰੇ॥",
    "transliteration": "vaaje naadh anek asa(n)khaa kete vaavanahaare ||",
    "translation": "The Sound-current of the Naad vibrates there, and countless musicians play on all sorts of instruments there.",
+   "translation_pa": "ਅਨੇਕਾਂ ਤੇ ਅਣਗਿਣਤ ਵਾਜੇ ਤੇ ਰਾਗ ਹਨ; ਬੇਅੰਤ ਹੀ ਜੀਵ (ਉਹਨਾਂ ਵਾਜਿਆਂ ਨੂੰ) ਵਜਾਣ ਵਾਲੇ ਹਨ,",
    "visraam": [
     {
      "word": 3,
@@ -6052,6 +6321,7 @@
    "larivaar": "ਕੇਤੇਰਾਗਪਰੀਸਿਉਕਹੀਅਨਿਕੇਤੇਗਾਵਣਹਾਰੇ॥",
    "transliteration": "kete raag paree siau kaheean kete gaavanahaare ||",
    "translation": "So many Ragas, so many musicians singing there.",
+   "translation_pa": "ਰਾਗਣੀਆਂ ਸਣੇ ਬੇਅੰਤ ਹੀ ਰਾਗ ਕਹੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਅਨੇਕਾਂ ਹੀ ਜੀਵ (ਇਹਨਾਂ ਰਾਗਾਂ ਦੇ) ਗਾਉਣ ਵਾਲੇ ਹਨ (ਜੋ ਤੈਨੂੰ ਗਾ ਰਹੇ ਹਨ) !",
    "visraam": [
     {
      "word": 4,
@@ -6074,6 +6344,7 @@
    "larivaar": "ਗਾਵਹਿਤੁਹਨੋਪਉਣੁਪਾਣੀਬੈਸੰਤਰੁਗਾਵੈਰਾਜਾਧਰਮੁਦੁਆਰੇ॥",
    "transliteration": "gaaveh tuhano paun paanee baisa(n)tar gaavai raajaa dharam dhuaare ||",
    "translation": "The praanic wind, water and fire sing; the Righteous Judge of Dharma sings at Your Door.",
+   "translation_pa": "ਹੇ ਨਿਰੰਕਾਰ !) ਪਉਣ, ਪਾਣੀ, ਅਗਨੀ ਤੇਰੇ ਗੁਣ ਗਾ ਰਹੇ ਹਨ। ਧਰਮ-ਰਾਜ ਤੇਰੇ ਦਰ ’ਤੇ (ਖਲੋ ਕੇ) ਤੈਨੂੰ ਵਡਿਆਇ ਰਿਹਾ ਹੈ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -6091,6 +6362,7 @@
    "larivaar": "ਗਾਵਹਿਚਿਤੁਗੁਪਤੁਲਿਖਿਜਾਣਹਿਲਿਖਿਲਿਖਿਧਰਮੁਵੀਚਾਰੇ॥",
    "transliteration": "gaaveh chit gupat likh jaaneh likh likh dharam veechaare ||",
    "translation": "Chitr and Gupt, the angels of the conscious and the subconscious who record actions, and the Righteous Judge of Dharma who judges this record sing.",
+   "translation_pa": "ਉਹ ਚਿੱਤਰ-ਗੁਪਤ ਭੀ ਜੋ (ਜੀਵਾਂ ਦੇ ਚੰਗੇ-ਮੰਦੇ ਕਰਮਾਂ ਦੇ ਲੇਖੇ) ਲਿਖਣੇ ਜਾਣਦੇ ਹਨ, ਅਤੇ ਜਿਨ੍ਹਾਂ ਦੇ ਲਿਖੇ ਹੋਏ ਨੂੰ ਧਰਮ-ਰਾਜ ਵਿਚਾਰਦਾ ਹੈ, ਤੇਰੀਆਂ ਵਡਿਆਈਆਂ ਕਰ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 4,
@@ -6117,6 +6389,7 @@
    "larivaar": "ਗਾਵਹਿਈਸਰੁਬਰਮਾਦੇਵੀਸੋਹਨਿਸਦਾਸਵਾਰੇ॥",
    "transliteration": "gaaveh ieesar baramaa dhevee sohan sadhaa savaare ||",
    "translation": "Shiva, Brahma and the Goddess of Beauty, ever adorned, sing.",
+   "translation_pa": "(ਹੇ ਅਕਾਲ ਪੁਰਖ !) ਦੇਵੀਆਂ, ਸ਼ਿਵ ਤੇ ਬ੍ਰਹਮਾ, ਜੋ ਤੇਰੇ ਸਵਾਰੇ ਹੋਏ ਹਨ, ਤੈਨੂੰ ਗਾ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6139,6 +6412,7 @@
    "larivaar": "ਗਾਵਹਿਇੰਦਇਦਾਸਣਿਬੈਠੇਦੇਵਤਿਆਦਰਿਨਾਲੇ॥",
    "transliteration": "gaaveh i(n)dh idhaasan baiThe dhevatiaa dhar naale ||",
    "translation": "Indra, seated upon His Throne, sings with the deities at Your Door.",
+   "translation_pa": "ਕਈ ਇੰਦਰ ਆਪਣੇ ਤਖ਼ਤ ’ਤੇ ਬੈਠੇ ਹੋਏ ਦੇਵਤਿਆਂ ਸਮੇਤ ਤੇਰੇ ਦਰ ’ਤੇ ਤੈਨੂੰ ਸਲਾਹ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6165,6 +6439,7 @@
    "larivaar": "ਗਾਵਹਿਸਿਧਸਮਾਧੀਅੰਦਰਿਗਾਵਨਿਸਾਧਵਿਚਾਰੇ॥",
    "transliteration": "gaaveh sidh samaadhee a(n)dhar gaavan saadh vichaare ||",
    "translation": "The Siddhas in Samaadhi sing; the Saadhus sing in contemplation.",
+   "translation_pa": "ਸਿੱਧ ਲੋਕ ਸਮਾਧੀਆਂ ਲਾ ਕੇ ਤੈਨੂੰ ਗਾ ਰਹੇ ਹਨ, ਸਾਧ ਵਿਚਾਰ ਕਰ ਕਰ ਕੇ ਤੈਨੂੰ ਸਲਾਹ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6191,6 +6466,7 @@
    "larivaar": "ਗਾਵਨਿਜਤੀਸਤੀਸੰਤੋਖੀਗਾਵਹਿਵੀਰਕਰਾਰੇ॥",
    "transliteration": "gaavan jatee satee sa(n)tokhee gaaveh veer karaare ||",
    "translation": "The celibates, the fanatics, the peacefully accepting and the fearless warriors sing.",
+   "translation_pa": "ਜਤ-ਧਾਰੀ, ਦਾਨ ਕਰਨ ਵਾਲੇ ਤੇ ਸੰਤੋਖ ਵਾਲੇ ਪੁਰਸ਼ ਤੇਰੇ ਗੁਣ ਗਾ ਰਹੇ ਹਨ ਅਤੇ (ਬੇਅੰਤ) ਤਕੜੇ ਸੂਰਮੇ ਤੇਰੀਆਂ ਵਡਿਆਈਆਂ ਕਰ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6213,6 +6489,7 @@
    "larivaar": "ਗਾਵਨਿਪੰਡਿਤਪੜਨਿਰਖੀਸਰਜੁਗੁਜੁਗੁਵੇਦਾਨਾਲੇ॥",
    "transliteration": "gaavan pa(n)ddit paRan rakheesar jug jug vedhaa naale ||",
    "translation": "The Pandits, the religious scholars who recite the Vedas, with the supreme sages of all the ages, sing.",
+   "translation_pa": "(ਹੇ ਅਕਾਲ ਪੁਰਖ !) ਪੰਡਿਤ ਤੇ ਮਹਾਂਰਿਖੀ ਜੋ (ਵੇਦਾਂ ਨੂੰ) ਪੜ੍ਹਦੇ ਹਨ। ਵੇਦਾਂ ਸਣੇ ਤੈਨੂੰ ਗਾ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6235,6 +6512,7 @@
    "larivaar": "ਗਾਵਹਿਮੋਹਣੀਆਮਨੁਮੋਹਨਿਸੁਰਗਾਮਛਪਇਆਲੇ॥",
    "transliteration": "gaaveh mohaneeaa man mohan suragaa machh piaale ||",
    "translation": "The Mohinis, the enchanting heavenly beauties who entice hearts in this world, in paradise, and in the underworld of the subconscious sing.",
+   "translation_pa": "ਸੁੰਦਰ ਇਸਤ੍ਰੀਆਂ, ਜੋ ਸੁਰਗ, ਮਾਤ-ਲੋਕ ਤੇ ਪਾਤਾਲ ਵਿਚ (ਭਾਵ, ਹਰ ਥਾਂ) ਮਨੱੁਖ ਦੇ ਮਨ ਨੂੰ ਮੋਹ ਲੈਂਦੀਆਂ ਹਨ, ਤੈਨੂੰ ਗਾ ਰਹੀਆਂ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6257,6 +6535,7 @@
    "larivaar": "ਗਾਵਨਿਰਤਨਉਪਾਏਤੇਰੇਅਠਸਠਿਤੀਰਥਨਾਲੇ॥",
    "transliteration": "gaavan ratan upaae tere aThasaTh teerath naale ||",
    "translation": "The celestial jewels created by You, and the sixty-eight holy places of pilgrimage sing.",
+   "translation_pa": "(ਹੇ ਨਿਰੰਕਾਰ !) ਤੇਰੇ ਪੈਦਾ ਕੀਤੇ ਹੋਏ ਰਤਨ ਅਠਾਹਠ ਤੀਰਥਾਂ ਸਮੇਤ ਤੈਨੂੰ ਗਾ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6279,6 +6558,7 @@
    "larivaar": "ਗਾਵਹਿਜੋਧਮਹਾਬਲਸੂਰਾਗਾਵਹਿਖਾਣੀਚਾਰੇ॥",
    "transliteration": "gaaveh jodh mahaabal sooraa gaaveh khaanee chaare ||",
    "translation": "The brave and mighty warriors sing; the spiritual heroes and the four sources of creation sing.",
+   "translation_pa": "ਵੱਡੇ ਬਲ ਵਾਲੇ ਜੋਧੇ ਤੇ ਸੂਰਮੇ ਤੇਰੀ ਸਿਫ਼ਤ ਕਰ ਰਹੇ ਹਨ। ਚੌਹਾਂ ਹੀ ਖਾਣੀਆਂ ਦੇ ਜੀਅ ਜੰਤ ਤੈਨੂੰ ਗਾ ਰਹੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6301,6 +6581,7 @@
    "larivaar": "ਗਾਵਹਿਖੰਡਮੰਡਲਵਰਭੰਡਾਕਰਿਕਰਿਰਖੇਧਾਰੇ॥",
    "transliteration": "gaaveh kha(n)dd ma(n)ddal varabha(n)ddaa kar kar rakhe dhaare ||",
    "translation": "The planets, solar systems and galaxies, created and arranged by Your Hand, sing.",
+   "translation_pa": "ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ, ਸ੍ਰਿਸ਼ਟੀ ਦੇ ਸਾਰੇ ਖੰਡ ਅਤੇ ਚੱਕਰ, ਜੋ ਤੂੰ ਪੈਦਾ ਕਰ ਕੇ ਟਿਕਾ ਰਖੇ ਹਨ, ਤੈਨੂੰ ਗਾਉਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -6323,6 +6604,7 @@
    "larivaar": "ਸੇਈਤੁਧੁਨੋਗਾਵਹਿਜੋਤੁਧੁਭਾਵਨਿਰਤੇਤੇਰੇਭਗਤਰਸਾਲੇ॥",
    "transliteration": "seiee tudhuno gaaveh jo tudh bhaavan rate tere bhagat rasaale ||",
    "translation": "They alone sing, who are pleasing to Your Will. Your devotees are imbued with the Nectar of Your Essence.",
+   "translation_pa": "ਹੇ ਅਕਾਲ ਪੁਰਖ !) (ਅਸਲ ਵਿਚ ਤਾਂ) ਉਹੋ ਤੇਰੇ ਪ੍ਰੇਮ ਵਿਚ ਰੱਤੇ ਰਸੀਏ ਭਗਤ ਜਨ ਤੈਨੂੰ ਗਾਉਂਦੇ ਹਨ (ਭਾਵ, ਉਹਨਾਂ ਦਾ ਹੀ ਗਾਉਣਾ ਸਫਲ ਹੈ) ਜੋ ਤੈਨੂੰ ਚੰਗੇ ਲੱਗਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 5,
@@ -6349,6 +6631,7 @@
    "larivaar": "ਹੋਰਿਕੇਤੇਗਾਵਨਿਸੇਮੈਚਿਤਿਨਆਵਨਿਨਾਨਕੁਕਿਆਵੀਚਾਰੇ॥",
    "transliteration": "hor kete gaavan se mai chit na aavan naanak kiaa veechaare ||",
    "translation": "So many others sing, they do not come to mind. O Nanak, how can I consider them all?",
+   "translation_pa": "ਅਨੇਕਾਂ ਹੋਰ ਜੀਵ ਤੈਨੂੰ ਗਾ ਰਹੇ ਹਨ, ਜਿਹੜੇ ਮੈਥੋਂ ਗਿਣੇ ਭੀ ਨਹੀਂ ਜਾ ਸਕਦੇ। (ਭਲਾ) ਨਾਨਕ (ਵਿਚਾਰਾ) ਕੀਹ ਵਿਚਾਰ ਕਰ ਸਕਦਾ ਹੈ ?",
    "visraam": [
     {
      "word": 7,
@@ -6375,6 +6658,7 @@
    "larivaar": "ਸੋਈਸੋਈਸਦਾਸਚੁਸਾਹਿਬੁਸਾਚਾਸਾਚੀਨਾਈ॥",
    "transliteration": "soiee soiee sadhaa sach saahib saachaa saachee naiee ||",
    "translation": "That True Lord is True, Forever True, and True is His Name.",
+   "translation_pa": "ਉਹ ਅਕਾਲ ਪੁਰਖ ਸਦਾ-ਥਿਰ ਹੈ, ਉਹ ਮਾਲਕ ਸੱਚਾ ਹੈ, ਉਸ ਦੀ ਵਡਿਆਈ ਭੀ ਸਦਾ ਅਟੱਲ ਹੈ।",
    "visraam": [
     {
      "word": 4,
@@ -6397,6 +6681,7 @@
    "larivaar": "ਹੈਭੀਹੋਸੀਜਾਇਨਜਾਸੀਰਚਨਾਜਿਨਿਰਚਾਈ॥",
    "transliteration": "hai bhee hosee jai na jaasee rachanaa jin rachaiee ||",
    "translation": "He is, and shall always be. He shall not depart, even when this Universe which He has created departs.",
+   "translation_pa": "ਜਿਸ ਅਕਾਲ ਪੁਰਖ ਨੇ ਇਹ ਸ੍ਰਿਸ਼ਟੀ ਪੈਦਾ ਕੀਤੀ ਹੈ, ਉਹ ਐਸ ਵੇਲੇ ਮੌਜੂਦ ਹੈ, ਸਦਾ ਰਹੇਗਾ, ਨਾਹ ਉਹ ਜੰਮਿਆ ਹੈ ਅਤੇ ਨਾਹ ਹੀ ਮਰੇਗਾ।",
    "visraam": [
     {
      "word": 5,
@@ -6423,6 +6708,7 @@
    "larivaar": "ਰੰਗੀਰੰਗੀਭਾਤੀਕਰਿਕਰਿਜਿਨਸੀਮਾਇਆਜਿਨਿਉਪਾਈ॥",
    "transliteration": "ra(n)gee ra(n)gee bhaatee kar kar jinasee maiaa jin upaiee ||",
    "translation": "He created the world, with its various colors, species of beings, and the variety of Maya.",
+   "translation_pa": "ਜਿਸ ਅਕਾਲ ਪੁਰਖ ਨੇ ਕਈ ਰੰਗਾਂ, ਕਿਸਮਾਂ ਅਤੇ ਜਿਨਸਾਂ ਦੀ ਮਾਇਆ ਰਚ ਦਿੱਤੀ ਹੈ,",
    "visraam": [
     {
      "word": 5,
@@ -6449,6 +6735,7 @@
    "larivaar": "ਕਰਿਕਰਿਵੇਖੈਕੀਤਾਆਪਣਾਜਿਵਤਿਸਦੀਵਡਿਆਈ॥",
    "transliteration": "kar kar vekhai keetaa aapanaa jiv tis dhee vaddiaaiee ||",
    "translation": "Having created the creation, He watches over it Himself, by His Greatness.",
+   "translation_pa": "ਉਹ ਜਿਵੇਂ ਉਸ ਦੀ ਰਜ਼ਾ ਹੈ, (ਭਾਵ, ਜੇਡਾ ਵੱਡਾ ਆਪ ਹੈ ਓਡੇ ਵੱਡੇ ਜਿਗਰੇ ਨਾਲ ਜਗਤ ਨੂੰ ਰਚ ਕੇ) ਆਪਣੇ ਪੈਦਾ ਕੀਤੇ ਹੋਏ ਦੀ ਸੰਭਾਲ ਭੀ ਕਰ ਰਿਹਾ ਹੈ।",
    "visraam": [
     {
      "word": 4,
@@ -6475,6 +6762,7 @@
    "larivaar": "ਜੋਤਿਸੁਭਾਵੈਸੋਈਕਰਸੀਹੁਕਮੁਨਕਰਣਾਜਾਈ॥",
    "transliteration": "jo tis bhaavai soiee karasee hukam na karanaa jaiee ||",
    "translation": "He does whatever He pleases. No order can be issued to Him.",
+   "translation_pa": "ਜੋ ਕੁਝ ਅਕਾਲ ਪੁਰਖ ਨੂੰ ਭਾਉਂਦਾ ਹੈ, ਉਹੋ ਹੀ ਕਰੇਗਾ, ਕਿਸੇ ਜੀਵ ਪਾਸੋਂ ਅਕਾਲ ਪੁਰਖ ਅੱਗੇ ਹੁਕਮ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ (ਉਸ ਨੂੰ ਇਹ ਨਹੀਂ ਆਖ ਸਕਦੇ-‘ਇਉਂ ਨ ਕਰੀਂ, ਇਉਂ ਕਰ’)।",
    "visraam": [
     {
      "word": 4,
@@ -6497,6 +6785,7 @@
    "larivaar": "ਸੋਪਾਤਿਸਾਹੁਸਾਹਾਪਾਤਿਸਾਹਿਬੁਨਾਨਕਰਹਣੁਰਜਾਈ॥੨੭॥",
    "transliteration": "so paatisaahu saahaa paatisaahib naanak rahan rajaiee ||27||",
    "translation": "He is the King, the King of kings, the Supreme Lord and Master of kings. Nanak remains subject to His Will. ||27||",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਪਾਤਿਸ਼ਾਹ ਹੈ, ਪਾਤਿਸ਼ਾਹਾਂ ਦਾ ਭੀ ਪਾਤਿਸ਼ਾਹ ਹੈ। ਹੇ ਨਾਨਕ ! (ਜੀਵਾਂ ਨੂੰ) ਉਸ ਦੀ ਰਜ਼ਾ ਵਿਚ ਰਹਿਣਾ (ਹੀ ਫਬਦਾ ਹੈ) ।੨੭।",
    "visraam": [
     {
      "word": 3,
@@ -6519,6 +6808,7 @@
    "larivaar": "ਮੁੰਦਾਸੰਤੋਖੁਸਰਮੁਪਤੁਝੋਲੀਧਿਆਨਕੀਕਰਹਿਬਿਭੂਤਿ॥",
    "transliteration": "mu(n)dhaa sa(n)tokh saram pat jholee dhiaan kee kareh bibhoot ||",
    "translation": "Make contentment your ear-rings, humility your begging bowl, and meditation the ashes you apply to your body.",
+   "translation_pa": "(ਹੇ ਜੋਗੀ !) ਜੇ ਤੂੰ ਸੰਤੋਖ ਨੂੰ ਆਪਣੀਆਂ ਮੁੰਦਰਾਂ ਬਣਾਵੇ, ਮਿਹਨਤ ਨੂੰ ਖੱਪਰ ਤੇ ਝੋਲੀ, ਅਤੇ ਅਕਾਲ ਪੁਰਖ ਦੇ ਧਿਆਨ ਦੀ ਸੁਆਹ (ਪਿੰਡੇ ਤੇ ਮਲੇਂ),",
    "visraam": [
     {
      "word": 4,
@@ -6545,6 +6835,7 @@
    "larivaar": "ਖਿੰਥਾਕਾਲੁਕੁਆਰੀਕਾਇਆਜੁਗਤਿਡੰਡਾਪਰਤੀਤਿ॥",
    "transliteration": "khi(n)thaa kaal kuaaree kaiaa jugat dda(n)ddaa parateet ||",
    "translation": "Let the remembrance of death be the patched coat you wear, let the purity of virginity be your way in the world, and let faith in the Lord be your walking stick.",
+   "translation_pa": "ਮੌਤ (ਦਾ ਭਉ) ਤੇਰੀ ਗੋਦੜੀ ਹੋਵੇ, ਸਰੀਰ ਨੂੰ ਵਿਕਾਰਾਂ ਤੋਂ ਬਚਾ ਕੇ ਰੱਖਣਾ ਤੇਰੇ ਲਈ ਜੋਗ ਦੀ ਰਹਿਤ ਹੋਵੇ ਅਤੇ ਸ਼ਰਧਾ ਨੂੰ ਡੰਡਾ ਬਣਾਵੇਂ (ਤਾਂ ਅੰਦਰੋਂ ਕੂੜ ਦੀ ਕੰਧ ਟੁੱਟ ਸਕਦੀ ਹੈ)।",
    "visraam": [
     {
      "word": 3,
@@ -6571,6 +6862,7 @@
    "larivaar": "ਆਈਪੰਥੀਸਗਲਜਮਾਤੀਮਨਿਜੀਤੈਜਗੁਜੀਤੁ॥",
    "transliteration": "aaiee pa(n)thee sagal jamaatee man jeetai jag jeet ||",
    "translation": "See the brotherhood of all mankind as the highest order of Yogis; conquer your own mind, and conquer the world.",
+   "translation_pa": "ਜੋ ਮਨੁੱਖ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਦੇ ਜੀਵਾਂ ਨੂੰ ਆਪਣੇ ਸੱਜਣ ਮਿੱਤਰ ਸਮਝਦਾ ਹੈ (ਅਸਲ ਵਿਚ) ਉਹੀ ਆਈ ਪੰਥ ਵਾਲਾ ਹੈ। ਜੇ ਆਪਣਾ ਮਨ ਜਿੱਤਿਆ ਜਾਏ, ਤਾਂ ਸਾਰਾ ਜਗਤ ਹੀ ਜਿੱਤਿਆ ਜਾਂਦਾ ਹੈ",
    "visraam": [
     {
      "word": 3,
@@ -6593,6 +6885,7 @@
    "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
    "transliteration": "aadhes tisai aadhes ||",
    "translation": "I bow to Him, I humbly bow.",
+   "translation_pa": "ਕੇਵਲ ਉਸ (ਅਕਾਲ ਪੁਰਖ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰੋ,",
    "visraam": [
     {
      "word": 0,
@@ -6615,6 +6908,7 @@
    "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੨੮॥",
    "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||28||",
    "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||28||",
+   "translation_pa": "ਜੋ (ਸਭ ਦਾ) ਮੁੱਢ ਹੈ, ਜੋ ਸੁੱਧ ਸਰੂਪ ਹੈ, ਜਿਸ ਦਾ ਕੋਈ ਮੁੱਢ ਨਹੀਂ (ਲੱਭ ਸਕਦਾ), ਜੋ ਨਾਸ-ਰਹਿਤ ਹੈ ਅਤੇ ਜੋ ਸਦਾ ਹੀ ਇਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਹੈ ।੨੮।",
    "visraam": [
     {
      "word": 3,
@@ -6637,6 +6931,7 @@
    "larivaar": "ਭੁਗਤਿਗਿਆਨੁਦਇਆਭੰਡਾਰਣਿਘਟਿਘਟਿਵਾਜਹਿਨਾਦ॥",
    "transliteration": "bhugat giaan dhiaa bha(n)ddaaran ghaT ghaT vaajeh naadh ||",
    "translation": "Let spiritual wisdom be your food, and compassion your attendant. The Sound-current of the Naad vibrates in each and every heart.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ ਸਰਬ-ਵਿਆਪਕਤਾ ਦਾ ਗਿਆਨ ਤੇਰੇ ਲਈ ਭੰਡਾਰਾ (ਚੂਰਮਾ) ਹੋਵੇ, ਦਇਆ ਇਸ (ਗਿਆਨ-ਰੂਪ) ਭੰਡਾਰੇ ਦੀ ਵਰਤਾਈ ਹੋਵੇ, ਹਰੇਕ ਜੀਵ ਦੇ ਅੰਦਰ ਜਿਹੜੀ (ਜ਼ਿੰਦਗੀ ਦੀ ਰੌ ਚੱਲ ਰਹੀ ਹੈ, (ਭੰਡਾਰਾ ਛਕਣ ਵੇਲੇ ਜੇ ਤੇਰੇ ਅੰਦਰ) ਇਹ ਨਾਦੀ ਵੱਜ ਰਹੀ ਹੋਵੇ,",
    "visraam": [
     {
      "word": 3,
@@ -6663,6 +6958,7 @@
    "larivaar": "ਆਪਿਨਾਥੁਨਾਥੀਸਭਜਾਕੀਰਿਧਿਸਿਧਿਅਵਰਾਸਾਦ॥",
    "transliteration": "aap naath naathee sabh jaa kee ridh sidh avaraa saadh ||",
    "translation": "He Himself is the Supreme Master of all; wealth and miraculous spiritual powers, and all other external tastes and pleasures, are all like beads on a string.",
+   "translation_pa": "ਤੇਰਾ ਨਾਥ ਆਪ ਅਕਾਲ ਪੁਰਖ ਹੋਵੇ, ਜਿਸ ਦੇ ਵੱਸ ਵਿਚ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਹੈ,ਇਹ) ਰਿੱਧੀਆਂ ਤੇ ਸਿੱਧੀਆਂ (ਤਾਂ) ਕਿਸੇ ਹੋਰ ਪਾਸੇ ਖੜਨ ਵਾਲੇ ਸੁਆਦ ਹਨ।",
    "visraam": [
     {
      "word": 5,
@@ -6689,6 +6985,7 @@
    "larivaar": "ਸੰਜੋਗੁਵਿਜੋਗੁਦੁਇਕਾਰਚਲਾਵਹਿਲੇਖੇਆਵਹਿਭਾਗ॥",
    "transliteration": "sa(n)jog vijog dhui kaar chalaaveh lekhe aaveh bhaag ||",
    "translation": "Union with Him, and separation from Him, come by His Will. We come to receive what is written in our destiny.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੀ “ਸੰਜੋਗ” ਸੱਤਾ ਤੇ “ਵਿਜੋਗ” ਸੱਤਾ ਦੋਵੇਂ (ਮਿਲ ਕੇ ਇਸ ਸੰਸਾਰ ਦੀ) ਕਾਰ ਨੂੰ ਚਲਾ ਰਹੀਆਂ ਹਨ ਲੇਖ ਅਨੁਸਾਰ (ਦਰਜਾ-ਬ-ਦਰਜਾ ਸੁਖ ਦੁਖ ਦੇ) ਛਾਂਦੇ ਮਿਲ ਰਹੇ ਹਨ",
    "visraam": [
     {
      "word": 4,
@@ -6715,6 +7012,7 @@
    "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
    "transliteration": "aadhes tisai aadhes ||",
    "translation": "I bow to Him, I humbly bow.",
+   "translation_pa": "ਕੇਵਲ ਉਸ (ਅਕਾਲ ਪੁਰਖ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰੋ,",
    "visraam": [
     {
      "word": 0,
@@ -6737,6 +7035,7 @@
    "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੨੯॥",
    "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||29||",
    "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||29||",
+   "translation_pa": "ਜੋ (ਸਭ ਦਾ) ਮੁੱਢ ਹੈ, ਜੋ ਸੁੱਧ ਸਰੂਪ ਹੈ, ਜਿਸ ਦਾ ਕੋਈ ਮੁੱਢ ਨਹੀਂ (ਲੱਭ ਸਕਦਾ), ਜੋ ਨਾਸ ਰਹਿਤ ਹੈ ਅਤੇ ਜੋ ਸਦਾ ਇਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਹੈ ।੨੯।",
    "visraam": [
     {
      "word": 3,
@@ -6759,6 +7058,7 @@
    "larivaar": "ਏਕਾਮਾਈਜੁਗਤਿਵਿਆਈਤਿਨਿਚੇਲੇਪਰਵਾਣੁ॥",
    "transliteration": "ekaa maiee jugat viaaiee tin chele paravaan ||",
    "translation": "The One Divine Mother conceived and gave birth to the three deities.",
+   "translation_pa": "ਇਕੱਲੀ ਮਾਇਆ (ਕਿਸੇ) ਜੁਗਤੀ ਨਾਲ ਪ੍ਰਸੂਤ ਹੋਈ ਤੇ ਪਰਤੱਖ ਤੌਰ ’ਤੇ ਉਸ ਦੇ ਤਿੰਨ ਪੁੱਤਰ ਜੰਮ ਪਏ। ਉਹਨਾਂ ਵਿਚੋਂ ਇਕ (ਬ੍ਰਹਮਾ) ਘਰਬਾਰੀ ਬਣ ਗਿਆ",
    "visraam": [
     {
      "word": 3,
@@ -6785,6 +7085,7 @@
    "larivaar": "ਇਕੁਸੰਸਾਰੀਇਕੁਭੰਡਾਰੀਇਕੁਲਾਏਦੀਬਾਣੁ॥",
    "transliteration": "eik sa(n)saaree ik bha(n)ddaaree ik laae dheebaan ||",
    "translation": "One, the Creator of the World; One, the Sustainer; and One, the Destroyer.",
+   "translation_pa": "ਇਕ (ਵਿਸ਼ਨੂੰ) ਭੰਡਾਰੇ ਦਾ ਮਾਲਕ ਬਣ ਗਿਆ (ਭਾਵ, ਜੀਵਾਂ ਨੂੰ ਰਿਜ਼ਕ ਅਪੜਾਣ ਦਾ ਕੰਮ ਕਰਨ ਲੱਗਾ), ਅਤੇ ਇੱਕ (ਸ਼ਿਵ) ਕਚਹਿਰੀ ਲਾਉਂਦਾ ਹੈ (ਭਾਵ, ਜੀਵਾਂ ਨੂੰ ਸੰਘਾਰਦਾ ਹੈ)।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -6802,6 +7103,7 @@
    "larivaar": "ਜਿਵਤਿਸੁਭਾਵੈਤਿਵੈਚਲਾਵੈਜਿਵਹੋਵੈਫੁਰਮਾਣੁ॥",
    "transliteration": "jiv tis bhaavai tivai chalaavai jiv hovai furamaan ||",
    "translation": "He makes things happen according to the Pleasure of His Will. Such is His Celestial Order.",
+   "translation_pa": "ਜਿਵੇਂ ਉਸ ਅਕਾਲ ਪੁਰਖ ਨੂੰ ਭਾਉਂਦਾ ਹੈ ਅਤੇ ਜਿਵੇਂ ਉਸ ਦਾ ਹੁਕਮ ਹੁੰਦਾ ਹੈ, ਤਿਵੇਂ ਹੀ ਉਹ ਆਪ ਸੰਸਾਰ ਦੀ ਕਾਰ ਚਲਾ ਰਿਹਾ ਹੈ,",
    "visraam": [
     {
      "word": 4,
@@ -6828,6 +7130,7 @@
    "larivaar": "ਓਹੁਵੇਖੈਓਨਾਨਦਰਿਨਆਵੈਬਹੁਤਾਏਹੁਵਿਡਾਣੁ॥",
    "transliteration": "oh vekhai onaa nadhar na aavai bahutaa eh viddaan ||",
    "translation": "He watches over all, but none see Him. How wonderful this is!",
+   "translation_pa": "ਇਹ ਬੜਾ ਅਸਚਰਜ ਕੌਤਕ ਹੈ ਕਿ ਉਹ ਅਕਾਲ ਪੁਰਖ (ਸਭ ਜੀਵਾਂ ਨੂੰ) ਵੇਖ ਰਿਹਾ ਹੈ ਪਰ ਜੀਵਾਂ ਨੂੰ ਅਕਾਲ ਪੁਰਖ ਨਹੀਂ ਦਿੱਸਦਾ।",
    "visraam": [
     {
      "word": 5,
@@ -6854,6 +7157,7 @@
    "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
    "transliteration": "aadhes tisai aadhes ||",
    "translation": "I bow to Him, I humbly bow.",
+   "translation_pa": "ਕੇਵਲ ਉਸ (ਅਕਾਲ ਪੁਰਖ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰੋ,",
    "visraam": [
     {
      "word": 0,
@@ -6876,6 +7180,7 @@
    "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੩੦॥",
    "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||30||",
    "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||30||",
+   "translation_pa": "ਜੋ (ਸਭ ਦਾ) ਮੁੱਢ ਹੈ, ਜੋ ਸ਼ੁੱਧ ਸਰੂਪ ਹੈ, ਜਿਸ ਦਾ ਕੋਈ ਮੁੱਢ ਨਹੀਂ (ਲੱਭ ਸਕਦਾ), ਜੋ ਨਾਸ ਰਹਿਤ ਹੈ ਅਤੇ ਜੋ ਸਦਾ ਹੀ ਇਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਹੈ।੩੦।",
    "visraam": [
     {
      "word": 3,
@@ -6898,6 +7203,7 @@
    "larivaar": "ਆਸਣੁਲੋਇਲੋਇਭੰਡਾਰ॥",
    "transliteration": "aasan loi loi bha(n)ddaar ||",
    "translation": "On world after world are His Seats of Authority and His Storehouses.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਦੇ ਭੰਡਾਰਿਆਂ ਦਾ ਟਿਕਾਣਾ ਹਰੇਕ ਭਵਨ ਵਿਚ ਹੈ ।",
    "visraam": [
     {
      "word": 2,
@@ -6920,6 +7226,7 @@
    "larivaar": "ਜੋਕਿਛੁਪਾਇਆਸੁਏਕਾਵਾਰ॥",
    "transliteration": "jo kichh paiaa su ekaa vaar ||",
    "translation": "Whatever was put into them, was put there once and for all.",
+   "translation_pa": "ਜੋ ਕੁਝ (ਅਕਾਲ ਪੁਰਖ ਨੇ ਉਹਨਾਂ ਭੰਡਾਰਿਆਂ ਵਿਚ) ਪਾਇਆ ਹੈ ਇਕੋ ਵਾਰੀ ਪਾ ਦਿੱਤਾ ਹੈ,",
    "visraam": [
     {
      "word": 2,
@@ -6942,6 +7249,7 @@
    "larivaar": "ਕਰਿਕਰਿਵੇਖੈਸਿਰਜਣਹਾਰੁ॥",
    "transliteration": "kar kar vekhai sirajanahaar ||",
    "translation": "Having created the creation, the Creator Lord watches over it.",
+   "translation_pa": "ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਅਕਾਲ ਪੁਰਖ (ਜੀਵਾਂ ਨੂੰ) ਪੈਦਾ ਕਰ ਕੇ (ਉਹਨਾਂ ਦੀ) ਸੰਭਾਲ ਕਰ ਰਿਹਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -6964,6 +7272,7 @@
    "larivaar": "ਨਾਨਕਸਚੇਕੀਸਾਚੀਕਾਰ॥",
    "transliteration": "naanak sache kee saachee kaar ||",
    "translation": "O Nanak, True is the Creation of the True Lord.",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਸਦਾ-ਥਿਰ ਰਹਿਣ ਵਾਲੇ (ਅਕਾਲ ਪੁਰਖ) ਦੀ (ਸ੍ਰਿਸ਼ਟੀ ਦੀ ਸੰਭਾਂਲ ਵਾਲੀ) ਇਹ ਕਾਰ ਸਦਾ ਅਟੱਲ ਹੈ (ਉਕਾਈ ਤੋਂ ਖ਼ਾਲੀ ਹੈ)।",
    "visraam": [
     {
      "word": 2,
@@ -6986,6 +7295,7 @@
    "larivaar": "ਆਦੇਸੁਤਿਸੈਆਦੇਸੁ॥",
    "transliteration": "aadhes tisai aadhes ||",
    "translation": "I bow to Him, I humbly bow.",
+   "translation_pa": "ਕੇਵਲ ਉਸ (ਅਕਾਲ ਪੁਰਖ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰੋ,",
    "visraam": [
     {
      "word": 0,
@@ -7008,6 +7318,7 @@
    "larivaar": "ਆਦਿਅਨੀਲੁਅਨਾਦਿਅਨਾਹਤਿਜੁਗੁਜੁਗੁਏਕੋਵੇਸੁ॥੩੧॥",
    "transliteration": "aadh aneel anaadh anaahat jug jug eko ves ||31||",
    "translation": "The Primal One, the Pure Light, without beginning, without end. Throughout all the ages, He is One and the Same. ||31||",
+   "translation_pa": "ਜੋ ਸੁੱਧ-ਸਰੂਪ ਹੈ, ਜਿਸ ਦਾ ਕੋਈ ਮੁੱਢ ਨਹੀਂ (ਲੱਭ ਸਕਦਾ), ਜੋ ਨਾਸ-ਰਹਿਤ ਹੈ ਅਤੇ ਜੋ ਸਦਾ ਹੀ ਇਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਹੈ ।੩੧।",
    "visraam": [
     {
      "word": 3,
@@ -7030,6 +7341,7 @@
    "larivaar": "ਇਕਦੂਜੀਭੌਲਖਹੋਹਿਲਖਹੋਵਹਿਲਖਵੀਸ॥",
    "transliteration": "eik dhoo jeebhau lakh hoh lakh hoveh lakh vees ||",
    "translation": "If I had 100,000 tongues, and these were then multiplied twenty times more, with each tongue,",
+   "translation_pa": "ਜੇ ਇੱਕ ਜੀਭ ਤੋਂ ਲੱਖ ਜੀਭਾਂ ਹੋ ਜਾਣ, ਅਤੇ ਲੱਖ ਜੀਭਾਂ ਤੋਂ ਵੀਹ ਲੱਖ ਬਣ ਜਾਣ,",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -7047,6 +7359,7 @@
    "larivaar": "ਲਖੁਲਖੁਗੇੜਾਆਖੀਅਹਿਏਕੁਨਾਮੁਜਗਦੀਸ॥",
    "transliteration": "lakh lakh geRaa aakhe'eeh ek naam jagadhees ||",
    "translation": "I would repeat, hundreds of thousands of times, the Name of the One, the Lord of the Universe.",
+   "translation_pa": "(ਇਹਨਾਂ ਵੀਹ ਲੱਖ ਜੀਭਾਂ ਨਾਲ ਜੇ) ਅਕਾਲ ਪੁਰਖ ਦੇ ਇਕ ਨਾਮ ਨੂੰ ਇਕ ਇਕ ਲੱਖ ਵਾਰੀ ਆਖੀਏ (ਤਾਂ ਭੀ ਕੂੜੇ ਮਨੁੱਖ ਦੀ ਇਹ ਕੂੜੀ ਹੀ ਠੀਸ ਹੈ,",
    "visraam": [
     {
      "word": 3,
@@ -7069,6 +7382,7 @@
    "larivaar": "ਏਤੁਰਾਹਿਪਤਿਪਵੜੀਆਚੜੀਐਹੋਇਇਕੀਸ॥",
    "transliteration": "et raeh pat pavaReeaa chaReeaai hoi ikees ||",
    "translation": "Along this path to our Husband Lord, we climb the steps of the ladder, and come to merge with Him.",
+   "translation_pa": "ਇਸ ਰਸਤੇ ਵਿਚ (ਪਰਮਾਤਮਾ ਨਾਲੋਂ ਵਿੱਥ ਦੂਰ ਕਰਨ ਵਾਲੇ ਰਾਹ ਵਿਚ) ਅਕਾਲ ਪੁਰਖ ਨੂੰ ਮਿਲਣ ਵਾਸਤੇ ਜੋ ਪਉੜੀਆਂ ਹਨ, ਉਹਨਾਂ ਉੱਤੇ ਆਪਾ-ਭਾਵ ਗਵਾ ਕੇ ਹੀ ਚੜ੍ਹ ਸਕੀਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -7091,6 +7405,7 @@
    "larivaar": "ਸੁਣਿਗਲਾਆਕਾਸਕੀਕੀਟਾਆਈਰੀਸ॥",
    "transliteration": "sun galaa aakaas kee keeTaa aaiee rees ||",
    "translation": "Hearing of the etheric realms, even worms long to come back home.",
+   "translation_pa": "ਆਕਾਸ਼ ਦੀਆਂ ਗੱਲਾਂ ਸੁਣ ਕੇ ਕੀੜਿਆਂ ਨੂੰ ਭੀ ਇਹ ਰੀਸ ਆ ਗਈ ਹੈ (ਕਿ ਅਸੀਂ ਭੀ ਆਕਾਸ਼ ਤੇ ਅੱਪੜ ਜਾਈਏ)।",
    "visraam": [
     {
      "word": 3,
@@ -7113,6 +7428,7 @@
    "larivaar": "ਨਾਨਕਨਦਰੀਪਾਈਐਕੂੜੀਕੂੜੈਠੀਸ॥੩੨॥",
    "transliteration": "naanak nadharee paieeaai kooRee kooRai Thees ||32||",
    "translation": "O Nanak, by His Grace He is obtained. False are the boastings of the false. ||32||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਜੇ ਅਕਾਲ ਪੁਰਖ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਕਰੇ, ਤਾਂ ਹੀ ਉਸ ਨੂੰ ਮਿਲੀਦਾ ਹੈ, (ਨਹੀਂ ਤਾਂ) ਕੂੜੇ ਮਨੁੱਖ ਦੀ ਆਪਣੇ ਆਪ ਦੀ ਨਿਰੀ ਕੂੜੀ ਹੀ ਵਡਿਆਈ ਹੈ (ਕਿ ਮੈਂ ਸਿਮਰਨ ਕਰ ਰਿਹਾ ਹਾਂ) ।੩੩।",
    "visraam": [
     {
      "word": 2,
@@ -7139,6 +7455,7 @@
    "larivaar": "ਆਖਣਿਜੋਰੁਚੁਪੈਨਹਜੋਰੁ॥",
    "transliteration": "aakhan jor chupai neh jor ||",
    "translation": "No power to speak, no power to keep silent.",
+   "translation_pa": "ਬੋਲਣ ਵਿਚ ਤੇ ਚੱੁਪ ਰਹਿਣ ਵਿਚ ਭੀ ਸਾਡਾ ਕੋਈ ਆਪਣਾ ਇਖ਼ਤਿਆਰ ਨਹੀਂ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -7161,6 +7478,7 @@
    "larivaar": "ਜੋਰੁਨਮੰਗਣਿਦੇਣਿਨਜੋਰੁ॥",
    "transliteration": "jor na ma(n)gan dhen na jor ||",
    "translation": "No power to beg, no power to give.",
+   "translation_pa": "ਨਾ ਹੀ ਮੰਗਣ ਵਿਚ ਸਾਡੀ ਮਨ-ਮਰਜ਼ੀ ਚੱਲਦੀ ਹੈ ਅਤੇ ਨਾ ਹੀ ਦੇਣ ਵਿਚ।",
    "visraam": [
     {
      "word": 2,
@@ -7183,6 +7501,7 @@
    "larivaar": "ਜੋਰੁਨਜੀਵਣਿਮਰਣਿਨਹਜੋਰੁ॥",
    "transliteration": "jor na jeevan maran neh jor ||",
    "translation": "No power to live, no power to die.",
+   "translation_pa": "ਜੀਵਨ ਵਿਚ ਤੇ ਮਰਨ ਵਿਚ ਭੀ ਸਾਡੀ ਕੋਈ ਸਮਰਥਾ (ਕੰਮ ਨਹੀਂ ਦੇਂਦੀ)।",
    "visraam": [
     {
      "word": 2,
@@ -7205,6 +7524,7 @@
    "larivaar": "ਜੋਰੁਨਰਾਜਿਮਾਲਿਮਨਿਸੋਰੁ॥",
    "transliteration": "jor na raaj maal man sor ||",
    "translation": "No power to rule, with wealth and occult mental powers.",
+   "translation_pa": "ਇਸ ਰਾਜ ਤੇ ਮਾਲ ਦੇ ਪ੍ਰਾਪਤ ਕਰਨ ਵਿਚ ਭੀ ਸਾਡਾ ਕੋਈ ਜ਼ੋਰ ਨਹੀਂ ਚੱਲਦਾ (ਜਿਸ ਰਾਜ ਤੇ ਮਾਲ ਦੇ ਕਾਰਨ ਸਾਡੇ) ਮਨ ਵਿਚ ਫੂੰ-ਫਾਂ ਹੁੰਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -7231,6 +7551,7 @@
    "larivaar": "ਜੋਰੁਨਸੁਰਤੀਗਿਆਨਿਵੀਚਾਰਿ॥",
    "transliteration": "jor na suratee giaan veechaar ||",
    "translation": "No power to gain intuitive understanding, spiritual wisdom and meditation.",
+   "translation_pa": "ਆਤਮਾਕ ਜਾਗ ਵਿਚ,ਗਿਆਨ ਵਿਚ ਅਤੇ ਵਿਚਾਰ ਵਿਚ ਰਹਿਣ ਦੀ ਭੀ ਸਾਡੀ ਸਮਰਥਾ ਨਹੀਂ ਹੈ ।",
    "visraam": [
     {
      "word": 2,
@@ -7253,6 +7574,7 @@
    "larivaar": "ਜੋਰੁਨਜੁਗਤੀਛੁਟੈਸੰਸਾਰੁ॥",
    "transliteration": "jor na jugatee chhuTai sa(n)saar ||",
    "translation": "No power to find the way to escape from the world.",
+   "translation_pa": "ਉਸ ਜੁਗਤੀ ਵਿਚ ਰਹਿਣ ਲਈ ਭੀ ਸਾਡਾ ਇਖ਼ਤਿਆਰ ਨਹੀਂ ਹੈ, ਜਿਸ ਕਰ ਕੇ ਜਨਮ ਮਰਨ ਮੁੱਕ ਜਾਂਦਾ ਹੈ ।",
    "visraam": [
     {
      "word": 2,
@@ -7275,6 +7597,7 @@
    "larivaar": "ਜਿਸੁਹਥਿਜੋਰੁਕਰਿਵੇਖੈਸੋਇ॥",
    "transliteration": "jis hath jor kar vekhai soi ||",
    "translation": "He alone has the Power in His Hands. He watches over all.",
+   "translation_pa": "ਉਹੀ ਅਕਾਲ-ਪੁਰਖ ਰਚਨਾ ਰਚ ਕੇ (ਉਸ ਦੀ ਹਰ ਪਰਕਾਰ) ਸੰਭਾਲ ਕਰਦਾ ਹੈ, ਜਿਸ ਦੇ ਹੱਥ ਵਿਚ ਸਮਰੱਥਾ ਹੈ ।",
    "visraam": [
     {
      "word": 2,
@@ -7297,6 +7620,7 @@
    "larivaar": "ਨਾਨਕਉਤਮੁਨੀਚੁਨਕੋਇ॥੩੩॥",
    "transliteration": "naanak utam neech na koi ||33||",
    "translation": "O Nanak, no one is high or low. ||33||",
+   "translation_pa": "ਨਾਨਕ ! ਆਪਣੇ ਆਪ ਵਿਚ ਨਾਹ ਕੋਈ ਮਨੁੱਖ ਉੱਤਮ ਹੈ ਅਤੇ ਨਾਹ ਹੀ ਨੀਚ ।੩੩।",
    "visraam": [
     {
      "word": 0,
@@ -7319,6 +7643,7 @@
    "larivaar": "ਰਾਤੀਰੁਤੀਥਿਤੀਵਾਰ॥",
    "transliteration": "raatee rutee thitee vaar ||",
    "translation": "Nights, days, weeks and seasons;",
+   "translation_pa": "ਰਾਤਾਂ, ਰੱੁਤਾਂ, ਥਿਤਾਂ ਅਤੇ ਵਾਰ,",
    "visraam": [
     {
      "word": 1,
@@ -7341,6 +7666,7 @@
    "larivaar": "ਪਵਣਪਾਣੀਅਗਨੀਪਾਤਾਲ॥",
    "transliteration": "pavan paanee aganee paataal ||",
    "translation": "wind, water, fire and the nether regions",
+   "translation_pa": "ਹਵਾ, ਪਾਣੀ, ਅੱਗ ਅਤੇ ਪਾਤਾਲ,",
    "visraam": [
     {
      "word": 1,
@@ -7363,6 +7689,7 @@
    "larivaar": "ਤਿਸੁਵਿਚਿਧਰਤੀਥਾਪਿਰਖੀਧਰਮਸਾਲ॥",
    "transliteration": "tis vich dharatee thaap rakhee dharam saal ||",
    "translation": "in the midst of these, He established the earth as a home for Dharma.",
+   "translation_pa": "ਧਰਤੀ ਨੂੰ ਧਰਮ ਕਮਾਣ ਦਾ ਅਸਥਾਨ ਬਣਾ ਕੇ ਟਿਕਾ ਦਿੱਤਾ ਹੈ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -7380,6 +7707,7 @@
    "larivaar": "ਤਿਸੁਵਿਚਿਜੀਅਜੁਗਤਿਕੇਰੰਗ॥",
    "transliteration": "tis vich jeea jugat ke ra(n)g ||",
    "translation": "Upon it, He placed the various species of beings.",
+   "translation_pa": "ਇਸ ਧਰਤੀ ਉੱਤੇ ਕਈ ਜੁਗਤੀਆਂ ਅਤੇ ਰੰਗਾਂ ਦੇ ਜੀਵ (ਵੱਸਦੇ ਹਨ),",
    "visraam": [
     {
      "word": 1,
@@ -7402,6 +7730,7 @@
    "larivaar": "ਤਿਨਕੇਨਾਮਅਨੇਕਅਨੰਤ॥",
    "transliteration": "tin ke naam anek ana(n)t ||",
    "translation": "Their names are uncounted and endless.",
+   "translation_pa": "ਜਿਨ੍ਹਾਂ ਦੇ ਅਨੇਕਾਂ ਤੇ ਅਨਗਿਣਤ ਹੀ ਨਾਮ ਹਨ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -7419,6 +7748,7 @@
    "larivaar": "ਕਰਮੀਕਰਮੀਹੋਇਵੀਚਾਰੁ॥",
    "transliteration": "karamee karamee hoi veechaar ||",
    "translation": "By their deeds and their actions, they shall be judged.",
+   "translation_pa": "ਆਪੋ-ਆਪਣੇ ਕੀਤੇ ਹੋਏ ਕਰਮਾਂ ਅਨੁਸਾਰ (ਅਕਾਲ ਪੁਰਖ ਦੇ ਦਰ ਤੇ) ਨਿਬੇੜਾ ਹੁੰਦਾ ਹੈ ,",
    "visraam": [
     {
      "word": 1,
@@ -7441,6 +7771,7 @@
    "larivaar": "ਸਚਾਆਪਿਸਚਾਦਰਬਾਰੁ॥",
    "transliteration": "sachaa aap sachaa dharabaar ||",
    "translation": "God Himself is True, and True is His Court.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਆਪ ਸੱਚਾ ਹੈ, ਉਸਦਾ ਦਰਬਾਰ ਭੀ ਸੱਚਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -7463,6 +7794,7 @@
    "larivaar": "ਤਿਥੈਸੋਹਨਿਪੰਚਪਰਵਾਣੁ॥",
    "transliteration": "tithai sohan pa(n)ch paravaan ||",
    "translation": "There, in perfect grace and ease, sit the self-elect, the self-realized Saints.",
+   "translation_pa": "ਉਸ ਦਰਬਾਰ ਵਿਚ ਸੰਤ ਜਨ ਪਰਤੱਖ ਤੌਰ ’ਤੇ ਸੋਭਦੇ ਹਨ,",
    "visraam": [
     {
      "word": 1,
@@ -7485,6 +7817,7 @@
    "larivaar": "ਨਦਰੀਕਰਮਿਪਵੈਨੀਸਾਣੁ॥",
    "transliteration": "nadharee karam pavai neesaan ||",
    "translation": "They receive the Mark of Grace from the Merciful Lord.",
+   "translation_pa": "ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਕਰਨ ਵਾਲੇ ਅਕਾਲ ਪੁਰਖ ਦੀ ਬਖਸ਼ਸ਼ ਨਾਲ (ਉਹਨਾਂ ਸੰਤ ਜਨਾਂ ਦੇ ਮੱਥੇ ਉਤੇ) ਵਡਿਆਈ ਦਾ ਨਿਸ਼ਾਨ ਚਮਕ ਪੈਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -7507,6 +7840,7 @@
    "larivaar": "ਕਚਪਕਾਈਓਥੈਪਾਇ॥",
    "transliteration": "kach pakaiee othai pai ||",
    "translation": "The ripe and the unripe, the good and the bad, shall there be judged.",
+   "translation_pa": "ਕਚਿਆਈ ਪਕਿਆਈ ਅਕਾਲ ਪੁਰਖ ਦੇ ਦਰ ਤੇ ਜਾ ਕੇ ਮਲੂਮ ਹੰੁਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -7529,6 +7863,7 @@
    "larivaar": "ਨਾਨਕਗਇਆਜਾਪੈਜਾਇ॥੩੪॥",
    "transliteration": "naanak giaa jaapai jai ||34||",
    "translation": "O Nanak, when you go home, you will see this. ||34||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਅਕਾਲ ਪੁਰਖ ਦੇ ਦਰ ’ਤੇ ਗਿਆਂ ਹੀ ਸਮਝ ਅਉਂਦੀ ਹੈ (ਕਿ ਅਸਲ ਵਿਚ ਕੌਣ ਪੱਕਾ ਹੈ ਤੇ ਕੌਣ ਕੱਚਾ)।",
    "visraam": [
     {
      "word": 0,
@@ -7551,6 +7886,7 @@
    "larivaar": "ਧਰਮਖੰਡਕਾਏਹੋਧਰਮੁ॥",
    "transliteration": "dharam kha(n)dd kaa eho dharam ||",
    "translation": "This is righteous living in the realm of Dharma.",
+   "translation_pa": "ਧਰਮ ਖੰਡ ਦਾ ਨਿਰਾ ਇਹੀ ਕਰਤੱਬ ਹੈ, (ਜੋ ਉੱਪਰ ਦੱਸਿਆ ਗਿਆ ਹੈ)।",
    "visraam": [
     {
      "word": 2,
@@ -7573,6 +7909,7 @@
    "larivaar": "ਗਿਆਨਖੰਡਕਾਆਖਹੁਕਰਮੁ॥",
    "transliteration": "giaan kha(n)dd kaa aakhahu karam ||",
    "translation": "And now we speak of the realm of spiritual wisdom.",
+   "translation_pa": "ਹੁਣ ਗਿਆਨ ਖੰਡ ਦਾ ਕਰਤੱਬ (ਭੀ) ਸਮਝ ਲਵੋ (ਜੋ ਅਗਲੀਆਂ ਤੁਕਾਂ ਵਿਚ ਹੈ)।",
    "visraam": [
     {
      "word": 2,
@@ -7595,6 +7932,7 @@
    "larivaar": "ਕੇਤੇਪਵਣਪਾਣੀਵੈਸੰਤਰਕੇਤੇਕਾਨਮਹੇਸ॥",
    "transliteration": "kete pavan paanee vaisa(n)tar kete kaan mahes ||",
    "translation": "So many winds, waters and fires; so many Krishnas and Shivas.",
+   "translation_pa": "(ਅਕਾਲ ਪੁਰਖ ਦੀ ਰਚਨਾ ਵਿਚ) ਕਈ ਪ੍ਰਕਾਰ ਦੇ ਪਉਣ, ਪਾਣੀ ਤੇ ਅਗਨੀਆਂ ਹਨ, ਕਈ ਕ੍ਰਿਸ਼ਨ ਹਨ ਤੇ ਕਈ ਸ਼ਿਵ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -7617,6 +7955,7 @@
    "larivaar": "ਕੇਤੇਬਰਮੇਘਾੜਤਿਘੜੀਅਹਿਰੂਪਰੰਗਕੇਵੇਸ॥",
    "transliteration": "kete barame ghaaRat ghaRe'eh roop ra(n)g ke ves ||",
    "translation": "So many Brahmas, fashioning forms of great beauty, adorned and dressed in many colors.",
+   "translation_pa": "ਕਈ ਬ੍ਰਹਮੇ ਪੈਦਾ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਦੇ ਕਈ ਰੂਪ, ਕਈ ਰੰਗ ਤੇ ਕਈ ਵੇਸ ਹਨ।",
    "visraam": [
     {
      "word": 3,
@@ -7639,6 +7978,7 @@
    "larivaar": "ਕੇਤੀਆਕਰਮਭੂਮੀਮੇਰਕੇਤੇਕੇਤੇਧੂਉਪਦੇਸ॥",
    "transliteration": "keteeaa karam bhoomee mer kete kete dhoo upadhes ||",
    "translation": "So many worlds and lands for working out karma. So very many lessons to be learned!",
+   "translation_pa": "(ਅਕਾਲ ਪੁਰਖ ਦੀ ਕੁਦਰਤਿ ਵਿਚ) ਬੇਅੰਤ ਧਰਤੀਆਂ ਹਨ, ਬੇਅੰਤ ਮੇਰੂ ਪਰਬਤ, ਬੇਅੰਤ ਧੂ੍ਰ ਭਗਤ ਤੇ ਉਹਨਾਂ ਦੇ ਉਪਦੇਸ਼ ਹਨ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -7656,6 +7996,7 @@
    "larivaar": "ਕੇਤੇਇੰਦਚੰਦਸੂਰਕੇਤੇਕੇਤੇਮੰਡਲਦੇਸ॥",
    "transliteration": "kete i(n)dh cha(n)dh soor kete kete ma(n)ddal dhes ||",
    "translation": "So many Indras, so many moons and suns, so many worlds and lands.",
+   "translation_pa": "ਬੇਅੰਤ ਇੰਦਰ ਦੇਵਤੇ, ਚੰਦ੍ਰਮਾ, ਬੇਅੰਤ ਸੂਰਜ ਅਤੇ ਬੇਅੰਤ ਭਵਨ-ਚੱਕਰ ਹਨ।",
    "visraam": [
     {
      "word": 4,
@@ -7682,6 +8023,7 @@
    "larivaar": "ਕੇਤੇਸਿਧਬੁਧਨਾਥਕੇਤੇਕੇਤੇਦੇਵੀਵੇਸ॥",
    "transliteration": "kete sidh budh naath kete kete dhevee ves ||",
    "translation": "So many Siddhas and Buddhas, so many Yogic masters. So many goddesses of various kinds.",
+   "translation_pa": "ਬੇਅੰਤ ਸਿੱਧ ਹਨ, ਬੇਅੰਤ ਬੁਧ ਅਵਤਾਰ ਹਨ, ਬੇਅੰਤ ਨਾਥ ਹਨ ਅਤੇ ਬੇਅੰਤ ਦੇਵੀਆਂ ਦੇ ਪਹਿਰਾਵੇ ਹਨ।",
    "visraam": [
     {
      "word": 4,
@@ -7708,6 +8050,7 @@
    "larivaar": "ਕੇਤੇਦੇਵਦਾਨਵਮੁਨਿਕੇਤੇਕੇਤੇਰਤਨਸਮੁੰਦ॥",
    "transliteration": "kete dhev dhaanav mun kete kete ratan samu(n)dh ||",
    "translation": "So many demi-gods and demons, so many silent sages. So many oceans of jewels.",
+   "translation_pa": "(ਅਕਾਲ ਪੁਰਖ ਦੀ ਰਚਨਾ ਵਿਚ) ਬੇਅੰਤ ਦੇਵਤੇ ਅਤੇ ਦੈਂਤ ਹਨ, ਬੇਅੰਤ ਮੁਨੀ ਹਨ, ਬੇਅੰਤ ਪਰਕਾਰ ਦੇ ਰਤਨ ਤੇ (ਰਤਨਾਂ ਦੇ) ਸਮੁੰਦਰ ਹਨ।",
    "visraam": [
     {
      "word": 4,
@@ -7730,6 +8073,7 @@
    "larivaar": "ਕੇਤੀਆਖਾਣੀਕੇਤੀਆਬਾਣੀਕੇਤੇਪਾਤਨਰਿੰਦ॥",
    "transliteration": "keteeaa khaanee keteeaa baanee kete paat nari(n)dh ||",
    "translation": "So many ways of life, so many languages. So many dynasties of rulers.",
+   "translation_pa": "(ਜੀਵ-ਰਚਨਾ ਦੀਆਂ) ਬੇਅੰਤ ਖਾਣੀਆਂ ਹਨ, (ਜੀਵਾਂ ਦੀਆਂ ਬੋਲੀਆਂ ਭੀ ਚਾਰ ਨਹੀਂ) ਬੇਅੰਤ ਬਾਣੀਆਂ ਹਨ, ਬੇਅੰਤ ਪਾਤਸ਼ਾਹ ਤੇ ਰਾਜੇ ਹਨ,",
    "visraam": [
     {
      "word": 3,
@@ -7756,6 +8100,7 @@
    "larivaar": "ਕੇਤੀਆਸੁਰਤੀਸੇਵਕਕੇਤੇਨਾਨਕਅੰਤੁਨਅੰਤੁ॥੩੫॥",
    "transliteration": "keteeaa suratee sevak kete naanak a(n)t na a(n)t ||35||",
    "translation": "So many intuitive people, so many selfless servants. O Nanak, His limit has no limit! ||35||",
+   "translation_pa": "ਬੇਅੰਤ ਪਰਕਾਰ ਦੇ ਧਿਆਨ ਹਨ (ਜੋ ਜੀਵ ਮਨ ਦੁਆਰਾ ਲਾਂਦੇ ਹਨ), ਬੇਅੰਤ ਸੇਵਕ ਹਨ। ਹੇ ਨਾਨਕ ! ਕੋਈ ਅੰਤ ਨਹੀਂ ਪੈ ਸਕਦਾ ।੩੫।",
    "visraam": [
     {
      "word": 3,
@@ -7790,6 +8135,7 @@
    "larivaar": "ਗਿਆਨਖੰਡਮਹਿਗਿਆਨੁਪਰਚੰਡੁ॥",
    "transliteration": "giaan kha(n)dd meh giaan paracha(n)dd ||",
    "translation": "In the realm of wisdom, spiritual wisdom reigns supreme.",
+   "translation_pa": "ਗਿਆਨ ਖੰਡ ਵਿਚ (ਭਾਵ, ਮਨੱੁਖ ਦੀ ਗਿਆਨ ਅਵਸਥਾ ਵਿਚ) ਗਿਆਨ ਹੀ ਬਲਵਾਨ ਹੁੰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -7812,6 +8158,7 @@
    "larivaar": "ਤਿਥੈਨਾਦਬਿਨੋਦਕੋਡਅਨੰਦੁ॥",
    "transliteration": "tithai naadh binodh kodd ana(n)dh ||",
    "translation": "The Sound-current of the Naad vibrates there, amidst the sounds and the sights of bliss.",
+   "translation_pa": "ਇਸ ਅਵਸਥਾ ਵਿਚ (ਮਾਨੋ) ਸਭ ਰਾਗਾਂ, ਤਮਾਸ਼ਿਆਂ ਤੇ ਕੌਤਕਾਂ ਦਾ ਸੁਆਦ ਆ ਜਾਂਦਾ ਹੈ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -7829,6 +8176,7 @@
    "larivaar": "ਸਰਮਖੰਡਕੀਬਾਣੀਰੂਪੁ॥",
    "transliteration": "saram kha(n)dd kee baanee roop ||",
    "translation": "In the realm of humility, the Word is Beauty.",
+   "translation_pa": "ੳੱੁਦਮ ਅਵਸਥਾ ਦੀ ਬਨਾਵਟ ਸੁੰਦਰਤਾ ਹੈ (ਭਾਵ, ਇਸ ਅਵਸਥਾ ਵਿਚ ਆ ਕੇ ਮਨ ਦਿਨੋ ਦਿਨ ਸੋਹਣਾ ਬਣਨਾ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦਾ ਹੈ)।",
    "visraam": [
     {
      "word": 2,
@@ -7851,6 +8199,7 @@
    "larivaar": "ਤਿਥੈਘਾੜਤਿਘੜੀਐਬਹੁਤੁਅਨੂਪੁ॥",
    "transliteration": "tithai ghaaRat ghaReeaai bahut anoop ||",
    "translation": "Forms of incomparable beauty are fashioned there.",
+   "translation_pa": "ਇਸ ਅਵਸਥਾ ਵਿਚ (ਨਵੀਂ) ਘਾੜਤ ਦੇ ਕਾਰਨ ਮਨ ਬਹੁਤ ਸੋਹਣਾ ਘੜਿਆ ਜਾਂਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -7873,6 +8222,7 @@
    "larivaar": "ਤਾਕੀਆਗਲਾਕਥੀਆਨਾਜਾਹਿ॥",
    "transliteration": "taa keeaa galaa katheeaa naa jaeh ||",
    "translation": "These things cannot be described.",
+   "translation_pa": "ਉਸ ਅਵਸਥਾ ਦੀਆਂ ਗੱਲਾਂ ਬਿਆਨ ਨਹੀਂ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ।",
    "visraam": [
     {
      "word": 2,
@@ -7895,6 +8245,7 @@
    "larivaar": "ਜੇਕੋਕਹੈਪਿਛੈਪਛੁਤਾਇ॥",
    "transliteration": "je ko kahai pichhai pachhutai ||",
    "translation": "One who tries to speak of these shall regret the attempt.",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੁੱਖ ਬਿਆਨ ਕਰਦਾ ਹੈ, ਤਾਂ ਪਿੱਛੋਂ ਪਛੁਤਾਉਂਦਾ ਹੈ ,",
    "visraam": [
     {
      "word": 2,
@@ -7917,6 +8268,7 @@
    "larivaar": "ਤਿਥੈਘੜੀਐਸੁਰਤਿਮਤਿਮਨਿਬੁਧਿ॥",
    "transliteration": "tithai ghaReeaai surat mat man budh ||",
    "translation": "The intuitive consciousness, intellect and understanding of the mind are shaped there.",
+   "translation_pa": "ਉਸ ਮਿਹਨਤ ਵਾਲੀ ਅਵਸਥਾ ਵਿਚ ਮਨੱੁਖ ਦੀ ਸੁਰਤਿ ਤੇ ਮਤ ਘੜੀ ਜਾਂਦੀ ਹੈ, ਮਨ ਵਿਚ ਜਾਗ੍ਰਤ ਪੈਦਾ ਹੋ ਜਾਂਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -7939,6 +8291,7 @@
    "larivaar": "ਤਿਥੈਘੜੀਐਸੁਰਾਸਿਧਾਕੀਸੁਧਿ॥੩੬॥",
    "transliteration": "tithai ghaReeaai suraa sidhaa kee sudh ||36||",
    "translation": "The consciousness of the spiritual warriors and the Siddhas, the beings of spiritual perfection, are shaped there. ||36||",
+   "translation_pa": "ਸਰਮ ਖੰਡ ਵਿਚ ਦੇਵਤਿਆਂ ਤੇ ਸਿੱਧਾਂ ਵਾਲੀ ਅਕਲ (ਮਨੱੁਖ ਦੇ ਅੰਦਰ) ਬਣ ਜਾਂਦੀ ਹੈ ।੩੬।",
    "visraam": [
     {
      "word": 1,
@@ -7961,6 +8314,7 @@
    "larivaar": "ਕਰਮਖੰਡਕੀਬਾਣੀਜੋਰੁ॥",
    "transliteration": "karam kha(n)dd kee baanee jor ||",
    "translation": "In the realm of karma, the Word is Power.",
+   "translation_pa": "ਬਖ਼ਸ਼ਸ਼ ਵਾਲੀ ਅਵਸਥਾ ਦੀ ਬਨਾਵਟ ਬਲ ਹੈ,",
    "visraam": [
     {
      "word": 2,
@@ -7983,6 +8337,7 @@
    "larivaar": "ਤਿਥੈਹੋਰੁਨਕੋਈਹੋਰੁ॥",
    "transliteration": "tithai hor na koiee hor ||",
    "translation": "No one else dwells there,",
+   "translation_pa": "ਕਿਉਂਕਿ ਉਸ ਅਵਸਥਾ ਵਿਚ (ਮਨੱੁਖ ਦੇ ਅੰਦਰ) ਅਕਾਲ ਪੁਰਖ ਤੋਂ ਬਿਨਾ ਕੋਈ ਦੂਜਾ ਉੱਕਾ ਹੀ ਨਹੀਂ ਰਹਿੰਦਾ।",
    "visraam": [
     {
      "word": 0,
@@ -8005,6 +8360,7 @@
    "larivaar": "ਤਿਥੈਜੋਧਮਹਾਬਲਸੂਰ॥",
    "transliteration": "tithai jodh mahaabal soor ||",
    "translation": "except the warriors of great power, the spiritual heroes.",
+   "translation_pa": "ਉਸ ਅਵਸਥਾ ਵਿਚ(ਜੋ ਮਨੁੱਖ ਹਨ ਉਹ) ਜੋਧੇ, ਮਹਾਂਬਲੀ ਤੇ ਸੂਰਮੇ ਹਨ,",
    "visraam": [
     {
      "word": 0,
@@ -8027,6 +8383,7 @@
    "larivaar": "ਤਿਨਮਹਿਰਾਮੁਰਹਿਆਭਰਪੂਰ॥",
    "transliteration": "tin meh raam rahiaa bharapoor ||",
    "translation": "They are totally fulfilled, imbued with the Lord's Essence.",
+   "translation_pa": "ਉਹਨਾਂ ਦੇ ਰੋਮ ਰੋਮ ਵਿਚ ਅਕਾਲ ਪੁਰਖ ਵੱਸ ਰਿਹਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -8049,6 +8406,7 @@
    "larivaar": "ਤਿਥੈਸੀਤੋਸੀਤਾਮਹਿਮਾਮਾਹਿ॥",
    "transliteration": "tithai seeto seetaa mahimaa maeh ||",
    "translation": "Myriads of Sitas are there, cool and calm in their majestic glory.",
+   "translation_pa": "ਉਸ (ਬਖ਼ਸ਼ਸ਼) ਅਵਸਥਾ ਵਿਚ ਅੱਪੜੇ ਹੋਏ ਮਨੁੱਖਾਂ ਦਾ ਮਨ ਨਿਰੋਲ ਅਕਾਲ ਪੁਰਖ ਦੀ ਵਡਿਆਈ ਵਿਚ ਪਰੋਤਾ ਰਹਿੰਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 0,
@@ -8071,6 +8429,7 @@
    "larivaar": "ਤਾਕੇਰੂਪਨਕਥਨੇਜਾਹਿ॥",
    "transliteration": "taa ke roop na kathane jaeh ||",
    "translation": "Their beauty cannot be described.",
+   "translation_pa": "ਉਹਨਾਂ ਦੇ ਸੋਹਣੇ ਰੂਪ ਵਰਣਨ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ (ਉਹਨਾਂ ਦੇ ਮੂੰਹ ਉੱਤੇ ਨੂਰ ਹੀ ਨੂਰ ਲਿਸ਼ਕਦਾ ਹੈ) ।",
    "visraam": [
     {
      "word": 2,
@@ -8093,6 +8452,7 @@
    "larivaar": "ਨਾਓਹਿਮਰਹਿਨਠਾਗੇਜਾਹਿ॥",
    "transliteration": "naa oh mareh na Thaage jaeh ||",
    "translation": "Neither death nor deception comes to those,",
+   "translation_pa": "ਉਹ ਆਤਮਕ ਮੌਤ ਨਹੀਂ ਮਰਦੇ ਤੇ ਮਾਇਆ ਉਹਨਾਂ ਨੂੰ ਠੱਗ ਨਹੀਂ ਸਕਦੀ ।",
    "visraam": [
     {
      "word": 2,
@@ -8115,6 +8475,7 @@
    "larivaar": "ਜਿਨਕੈਰਾਮੁਵਸੈਮਨਮਾਹਿ॥",
    "transliteration": "jin kai raam vasai man maeh ||",
    "translation": "within whose minds the Lord abides.",
+   "translation_pa": "ਜਿਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿਚ ਅਕਾਲ ਪੁਰਖ ਵੱਸਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 1,
@@ -8137,6 +8498,7 @@
    "larivaar": "ਤਿਥੈਭਗਤਵਸਹਿਕੇਲੋਅ॥",
    "transliteration": "tithai bhagat vaseh ke loa ||",
    "translation": "The devotees of many worlds dwell there.",
+   "translation_pa": "ਉਸ ਅਵਸਥਾ ਵਿਚ ਕਈ ਭਵਣਾਂ ਦੇ ਭਗਤ ਜਨ ਵੱਸਦੇ ਹਨ,",
    "visraam": [
     {
      "word": 2,
@@ -8159,6 +8521,7 @@
    "larivaar": "ਕਰਹਿਅਨੰਦੁਸਚਾਮਨਿਸੋਇ॥",
    "transliteration": "kareh ana(n)dh sachaa man soi ||",
    "translation": "They celebrate; their minds are imbued with the True Lord.",
+   "translation_pa": "ਜੋ ਸਦਾ ਖਿੜੇ ਰਹਿੰਦੇ ਹਨ, (ਕਿਉਂਕਿ) ਉਹ ਸੱਚਾ ਅਕਾਲ ਪੁਰਖ ਉਹਨਾਂ ਦੇ ਮਨ ਵਿਚ (ਮੌਜੂਦ) ਹੈ ।",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -8176,6 +8539,7 @@
    "larivaar": "ਸਚਖੰਡਿਵਸੈਨਿਰੰਕਾਰੁ॥",
    "transliteration": "sach kha(n)dd vasai nira(n)kaar ||",
    "translation": "In the realm of Truth, the Formless Lord abides.",
+   "translation_pa": "ਸੱਚ ਖੰਡ ਵਿਚ (ਭਾਵ,ਅਕਾਲ ਪੁਰਖ ਨਾਲ ਇੱਕ ਰੂਪ ਹੋਣ ਵਾਲੀ ਅਵਸਥਾ ਵਿਚ) ਮਨੁੱਖ ਦੇ ਅੰਦਰ ਉਹ ਅਕਾਲ ਪੁਰਖ ਆਪ ਹੀ ਵੱਸਦਾ ਹੈ,",
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -8193,6 +8557,7 @@
    "larivaar": "ਕਰਿਕਰਿਵੇਖੈਨਦਰਿਨਿਹਾਲ॥",
    "transliteration": "kar kar vekhai nadhar nihaal ||",
    "translation": "Having created the creation, He watches over it. By His Glance of Grace, He bestows happiness.",
+   "translation_pa": "ਜੋ ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਰਚ ਰਚ ਕੇ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਨਾਲ ਉਸ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 2,
@@ -8215,6 +8580,7 @@
    "larivaar": "ਤਿਥੈਖੰਡਮੰਡਲਵਰਭੰਡ॥",
    "transliteration": "tithai kha(n)dd ma(n)ddal varabha(n)dd ||",
    "translation": "There are planets, solar systems and galaxies.",
+   "translation_pa": "ਉਸ ਅਵਸਥਾ ਵਿਚ (ਭਾਵ, ਅਕਾਲ ਪੁਰਖ ਨਾਲ ਇੱਕ-ਰੂਪ ਹੋਣ ਵਾਲੀ ਅਵਸਥਾ ਵਿਚ)ਮਨੁੱਖ ਨੂੰ ਬੇਅੰਤ ਖੰਡ, ਮੰਡਲ ਤੇ ਬੇਅੰਤ ਬ੍ਰਹਿਮੰਡ ,",
    "visraam": [
     {
      "word": 2,
@@ -8237,6 +8603,7 @@
    "larivaar": "ਜੇਕੋਕਥੈਤਅੰਤਨਅੰਤ॥",
    "transliteration": "je ko kathai ta a(n)t na a(n)t ||",
    "translation": "If one speaks of them, there is no limit, no end.",
+   "translation_pa": "ਜੇ ਕੋਈ ਮਨੁੱਖ ਇਸ ਦਾ ਕਥਨ ਕਰਨ ਲੱਗੇ, ਤਾਂ ਉਹਨਾਂ ਦੇ ਓੜਕ ਨਹੀਂ ਪੈ ਸਕਦੇ ।",
    "visraam": [
     {
      "word": 2,
@@ -8263,6 +8630,7 @@
    "larivaar": "ਤਿਥੈਲੋਅਲੋਅਆਕਾਰ॥",
    "transliteration": "tithai loa loa aakaar ||",
    "translation": "There are worlds upon worlds of His Creation.",
+   "translation_pa": "ਉਸ ਅਵਸਥਾ ਵਿਚ ਬੇਅੰਤ ਭਵਣ ਤੇ ਅਕਾਰ ਦਿੱਸਦੇ ਹਨ",
    "visraam": [
     {
      "word": 2,
@@ -8285,6 +8653,7 @@
    "larivaar": "ਜਿਵਜਿਵਹੁਕਮੁਤਿਵੈਤਿਵਕਾਰ॥",
    "transliteration": "jiv jiv hukam tivai tiv kaar ||",
    "translation": "As He commands, so they exist.",
+   "translation_pa": "ਉਸੇ ਤਰੵਾਂ ਕਾਰ ਚੱਲ ਰਹੀ ਹੈ ਜਿਵੇਂ ਅਕਾਲ ਪੁਰਖ ਦਾ ਹੁਕਮ ਹੁੰਦਾ ਹੈ,",
    "visraam": [
     {
      "word": 2,
@@ -8307,6 +8676,7 @@
    "larivaar": "ਵੇਖੈਵਿਗਸੈਕਰਿਵੀਚਾਰੁ॥",
    "transliteration": "vekhai vigasai kar veechaar ||",
    "translation": "He watches over all, and contemplating the creation, He rejoices.",
+   "translation_pa": "ਅਕਾਲ ਪੁਰਖ ਵੀਚਾਰ ਕਰਕੇ (ਸਭ ਜੀਵਾਂ ਦੀ ) ਸੰਭਾਲ ਕਰਦਾ ਹੈ ਤੇ ਖੁਸ਼ ਹੁੰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -8329,6 +8699,7 @@
    "larivaar": "ਨਾਨਕਕਥਨਾਕਰੜਾਸਾਰੁ॥੩੭॥",
    "transliteration": "naanak kathanaa karaRaa saar ||37||",
    "translation": "O Nanak, to describe this is as hard as steel! ||37||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਇਸ ਅਵਸਥਾ ਦਾ ਕਥਨ ਕਰਨਾ ਬਹੁਤ ਹੀ ਔਖਾ ਹੈ ।੩੭।",
    "visraam": [
     {
      "word": 1,
@@ -8355,6 +8726,7 @@
    "larivaar": "ਜਤੁਪਾਹਾਰਾਧੀਰਜੁਸੁਨਿਆਰੁ॥",
    "transliteration": "jat paahaaraa dheeraj suniaar ||",
    "translation": "Let self-control be the furnace, and patience the goldsmith.",
+   "translation_pa": "ਜੇ) ਜਤ-ਰੂਪ ਦੁਕਾਨ (ਹੋਵੇ), ਧੀਰਜ ਸੁਨਿਆਰਾ ਬਣੇ,",
    "visraam": [
     {
      "word": 1,
@@ -8377,6 +8749,7 @@
    "larivaar": "ਅਹਰਣਿਮਤਿਵੇਦੁਹਥੀਆਰੁ॥",
    "transliteration": "aharan mat vedh hatheeaar ||",
    "translation": "Let understanding be the anvil, and spiritual wisdom the tools.",
+   "translation_pa": "ਮਨੁੱਖ ਦੀ ਆਪਣੀ ਮੱਤ ਅਹਿਰਣ ਹੋਵੇ, (ਉਸ ਮਤ-ਅਹਿਰਣ ਉੱਤੇ) ਗਿਆਨ ਹਥੌੜਾ (ਵੱਜੇ)।",
    "visraam": [
     {
      "word": 1,
@@ -8399,6 +8772,7 @@
    "larivaar": "ਭਉਖਲਾਅਗਨਿਤਪਤਾਉ॥",
    "transliteration": "bhau khalaa agan tap taau ||",
    "translation": "With the Fear of God as the bellows, fan the flames of tapa, the body's inner heat.",
+   "translation_pa": "(ਜੇ) ਅਕਾਲ ਪੁਰਖ ਦਾ ਡਰ ਧੌਂਕਣੀ (ਹੋਵੇ), ਘਾਲ-ਕਮਾਈ ਅੱਗ (ਹੋਵੇ), ਪ੍ਰੇਮ ਕੁਠਾਲੀ ਹੋਵੇ,",
    "visraam": [
     {
      "word": 1,
@@ -8421,6 +8795,7 @@
    "larivaar": "ਭਾਂਡਾਭਾਉਅੰਮ੍ਰਿਤੁਤਿਤੁਢਾਲਿ॥",
    "transliteration": "bhaa(n)ddaa bhaau a(n)mrit tit ddaal ||",
    "translation": "In the crucible of love, melt the Nectar of the Name,",
+   "translation_pa": "(ਹੇ ਭਾਈ !) ਉਸ (ਕੁਠਾਲੀ) ਵਿਚ ਅਕਾਲ ਪੁਰਖ ਦਾ ਅੰਮ੍ਰਿਤ ਨਾਮ ਗਲਾਵੋ,",
    "visraam": [
     {
      "word": 1,
@@ -8443,6 +8818,7 @@
    "larivaar": "ਘੜੀਐਸਬਦੁਸਚੀਟਕਸਾਲ॥",
    "transliteration": "ghaReeaai sabadh sachee Takasaal ||",
    "translation": "and mint the True Coin of the Shabad, the Word of God.",
+   "translation_pa": "(ਕਿਉਂਕਿ ਇਹੋ ਜਿਹੀ ਹੀ) ਸੱਚੀ ਟਕਸਾਲ ਵਿਚ (ਗੁਰੂ ਦਾ) ਸ਼ਬਦ ਘੜਿਆ ਜਾਂਦਾ ਹੈ ।",
    "visraam": [
     {
      "word": 1,
@@ -8465,6 +8841,7 @@
    "larivaar": "ਜਿਨਕਉਨਦਰਿਕਰਮੁਤਿਨਕਾਰ॥",
    "transliteration": "jin kau nadhar karam tin kaar ||",
    "translation": "Such is the karma of those upon whom He has cast His Glance of Grace.",
+   "translation_pa": "ਇਹ ਕਾਰ ਉਹਨਾਂ ਮਨੁੱਖਾਂ ਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਹੁੰਦੀ ਹੈ, ਜਿੰਨ੍ਹਾਂ ਉੱਤੇ ਬਖ਼ਸ਼ਸ਼ ਹੁੰਦੀ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -8487,6 +8864,7 @@
    "larivaar": "ਨਾਨਕਨਦਰੀਨਦਰਿਨਿਹਾਲ॥੩੮॥",
    "transliteration": "naanak nadharee nadhar nihaal ||38||",
    "translation": "O Nanak, the Merciful Lord, by His Grace, uplifts and exalts them. ||38||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਉਹ ਮਨੁੱਖ ਅਕਾਲ ਪੁਰਖ ਦੀ ਕ੍ਰਿਪਾ-ਦ੍ਰਿਸ਼ਟੀ ਨਾਲ ਨਿਹਾਲ ਹੋ ਜਾਂਦਾ ਹੈ ।੩੮।",
    "visraam": [
     {
      "word": 1,
@@ -8513,6 +8891,7 @@
    "larivaar": "ਸਲੋਕੁ॥",
    "transliteration": "salok ||",
    "translation": "Shalok:",
+   "translation_pa": null,
    "visraam": [],
    "traditions": [
     "sgpc",
@@ -8530,6 +8909,7 @@
    "larivaar": "ਪਵਣੁਗੁਰੂਪਾਣੀਪਿਤਾਮਾਤਾਧਰਤਿਮਹਤੁ॥",
    "transliteration": "pavan guroo paanee pitaa maataa dharat mahat ||",
    "translation": "Air is the Guru, Water is the Father, and Earth is the Great Mother of all.",
+   "translation_pa": "ਪ੍ਰਾਣ (ਸਰੀਰਾਂ ਲਈ ਇਉਂ ਹਨ ਜਿਵੇਂ) ਗੁਰੂ (ਜੀਵਾਂ ਦੇ ਆਤਮਾ ਲਈ) ਹੈ, ਪਾਣੀ (ਸਭ ਜੀਵਾਂ ਦਾ) ਪਿਉ ਹੈ ਅਤੇ ਧਰਤੀ (ਸਭ ਦੀ) ਵੱਡੀ ਮਾਂ ਹੈ।",
    "visraam": [
     {
      "word": 3,
@@ -8556,6 +8936,7 @@
    "larivaar": "ਦਿਵਸੁਰਾਤਿਦੁਇਦਾਈਦਾਇਆਖੇਲੈਸਗਲਜਗਤੁ॥",
    "transliteration": "dhivas raat dhui dhaiee dhaiaa khelai sagal jagat ||",
    "translation": "Day and night are each like the nanny and her caregiving husband, in whose lap the whole world is at play.",
+   "translation_pa": "ਦਿਨ ਅਤੇ ਰਾਤ ਦੋਵੇਂ ਖਿਡਾਵਾ ਤੇ ਖਿਡਾਵੀ ਹਨ, ਸਾਰਾ ਸੰਸਾਰ ਖੇਡ ਰਿਹਾ ਹੈ,",
    "visraam": [
     {
      "word": 4,
@@ -8582,6 +8963,7 @@
    "larivaar": "ਚੰਗਿਆਈਆਬੁਰਿਆਈਆਵਾਚੈਧਰਮੁਹਦੂਰਿ॥",
    "transliteration": "cha(n)giaaieeaa buriaaieeaa vaachai dharam hadhoor ||",
    "translation": "Good deeds and bad deeds-the record is read out in the Presence of the Lord of Dharma.",
+   "translation_pa": "ਧਰਮਰਾਜ ਅਕਾਲ ਪੁਰਖ ਦੀ ਹਜ਼ੂਰੀ ਵਿਚ (ਜੀਵਾਂ ਦੇ ਕੀਤੇ ਹੋਏ) ਚੰਗੇ ਤੇ ਮੰਦੇ ਕੰਮ ਵਿਚਾਰਦਾ ਹੈ।",
    "visraam": [
     {
      "word": 1,
@@ -8604,6 +8986,7 @@
    "larivaar": "ਕਰਮੀਆਪੋਆਪਣੀਕੇਨੇੜੈਕੇਦੂਰਿ॥",
    "transliteration": "karamee aapo aapanee ke neRai ke dhoor ||",
    "translation": "According to their own actions, some are drawn closer, and some are driven farther away.",
+   "translation_pa": "ਆਪੋ ਆਪਣੇ (ਇਹਨਾਂ ਕੀਤੇ ਹੋਏ) ਕਰਮਾਂ ਦੇ ਅਨੁਸਾਰ ਕਈ ਜੀਵ ਅਕਾਲ ਪੁਰਖ ਦੇ ਨੇੜੇ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਅਕਾਲ ਪੁਰਖ ਤੋਂ ਦੂਰਿ ਹੋ ਜਾਂਦੇ ਹਨ।",
    "visraam": [
     {
      "word": 2,
@@ -8626,6 +9009,7 @@
    "larivaar": "ਜਿਨੀਨਾਮੁਧਿਆਇਆਗਏਮਸਕਤਿਘਾਲਿ॥",
    "transliteration": "jinee naam dhiaaiaa ge masakat ghaal ||",
    "translation": "Those who have meditated on the Naam, the Name of the Lord, and departed after having worked by the sweat of their brows",
+   "translation_pa": "ਜਿਨ੍ਹਾਂ ਮਨੁੱਖਾਂ ਨੇ ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਮ ਸਿਮਰਿਆ ਹੈ, ਉਹ ਆਪਣੀ ਮਿਹਨਤ ਸਫਲੀ ਕਰ ਗਏ ਹਨ,",
    "visraam": [
     {
      "word": 2,
@@ -8648,6 +9032,7 @@
    "larivaar": "ਨਾਨਕਤੇਮੁਖਉਜਲੇਕੇਤੀਛੁਟੀਨਾਲਿ॥੧॥",
    "transliteration": "naanak te mukh ujale ketee chhuTee naal ||1||",
    "translation": "-O Nanak, their faces are radiant in the Court of the Lord, and many are saved along with them! ||1||",
+   "translation_pa": "ਹੇ ਨਾਨਕ ! ਉਹ ਉੱਜਲ ਮੁਖ ਵਾਲੇ ਹਨ ਅਤੇ (ਹੋਰ ਭੀ) ਕਈ ਜੀਵ ਉਹਨਾਂ ਦੀ ਸੰਗਤਿ ਵਿਚ (ਰਹਿ ਕੇ) (“ਕੂੜ ਦੀ ਪਾਲਿ” ਢਾਹ ਕੇ ਮਾਇਆ ਦੇ ਬੰਧਨਾਂ ਤੋਂ) ਆਜ਼ਾਦ ਹੋ ਗਏ ਹਨ।੧।",
    "visraam": [
     {
      "word": 3,

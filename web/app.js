@@ -508,7 +508,16 @@ function renderLine() {
       if (mark) box.append(mark);
     });
   }
-  $("meaning").textContent = state.opts.meaning ? l.translation || "" : "";
+  const chosen = state.prefs.meaningLang === "pa" ? "pa" : "en";
+  const lang = chosen === "pa" && l.translation_pa ? "pa" : "en";
+  const meaning = lang === "pa" ? l.translation_pa : l.translation;
+  $("meaning").hidden = !state.opts.meaning || !meaning;
+  $("meaning-text").textContent = meaning || "";
+  $("meaning-text").lang = lang;
+  $("meaning-credit").textContent = lang === "pa"
+    ? "ਅਰਥ: ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦਰਪਣ"
+    : "Translation: Dr. Sant Singh Khalsa";
+  document.querySelectorAll(".lang").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === chosen)));
   const [voiceNormal, voiceSlow] = l.voice || [false, false];
   const someWords = (s) => l.words.some((w) => (w.voice || [])[s]);
   const canNormal = voiceNormal || someWords(0);
@@ -1057,6 +1066,13 @@ function bindControls() {
   });
   $("picker").addEventListener("click", (e) => {
     if (e.target === e.currentTarget) closePicker();
+  });
+  document.querySelectorAll(".lang").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.prefs.meaningLang = b.dataset.lang;
+      store.set(state.prefs);
+      renderLine();
+    });
   });
   document.querySelectorAll(".chip").forEach((chip) => {
     chip.addEventListener("click", () => {

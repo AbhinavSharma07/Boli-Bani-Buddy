@@ -14,11 +14,16 @@ def fetch(bani_id):
         return json.load(resp)
 
 
+def _clean(text):
+    return " ".join(text.rstrip(" ~").split()) if text else None
+
+
 def convert(raw, slug, numbered=None):
     info = raw["baniInfo"]
     lines = []
     for item in raw["verses"]:
         v = item["verse"]
+        translation = v.get("translation") or {}
         lines.append({
             "id": v["verseId"],
             "ang": v["pageNo"],
@@ -27,7 +32,8 @@ def convert(raw, slug, numbered=None):
             "gurmukhi": v["verse"]["unicode"],
             "larivaar": v["larivaar"]["unicode"],
             "transliteration": v["transliteration"]["en"],
-            "translation": (v.get("translation") or {}).get("en", {}).get("bdb"),
+            "translation": _clean((translation.get("en") or {}).get("bdb")),
+            "translation_pa": _clean(((translation.get("pu") or {}).get("ss") or {}).get("unicode")),
             "visraam": [{"word": int(p["p"]), "type": p["t"]} for p in (v.get("visraam") or {}).get("sttm", [])],
             "traditions": [name for name, key in TRADITIONS.items() if item.get(key)],
         })

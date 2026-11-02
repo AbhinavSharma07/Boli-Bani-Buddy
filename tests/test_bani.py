@@ -59,3 +59,10 @@ def test_sections(japji):
     assert titles[:3] == ["Mool Mantar", "ਜਪੁ", "Pauri 1"]
     assert titles[-2:] == ["Pauri 38", "ਸਲੋਕੁ"]
     assert sum(len(s.lines) for s in sections) == len(japji.lines)
+
+
+def test_meanings_in_english_and_punjabi():
+    lines = load_bani("japji_sahib", ALL_TRADITIONS).lines
+    assert all(l.translation and "~" not in l.translation for l in lines)
+    assert [l.id for l in lines if not l.translation_pa] == [390]
+    assert load_bani("japji_sahib").line(16).translation_pa.startswith("ਜੇ ਮੈਂ ਲੱਖ ਵਾਰੀ")

@@ -33,6 +33,7 @@ class Line:
     larivaar: str
     transliteration: str
     translation: str
+    translation_pa: str
     visraam: tuple
     words: tuple
 
@@ -48,6 +49,7 @@ class Line:
             "larivaar": self.larivaar,
             "transliteration": self.transliteration,
             "translation": self.translation,
+            "translation_pa": self.translation_pa,
             "visraam": list(self.visraam),
             "words": [
                 {**w.to_dict(), "roman": roman[i] if aligned else None}
@@ -161,6 +163,7 @@ def load_bani(slug, tradition=DEFAULT_TRADITION):
             larivaar=l["larivaar"],
             transliteration=l["transliteration"],
             translation=l["translation"],
+            translation_pa=l.get("translation_pa"),
             visraam=tuple((int(v["word"]), v["type"]) for v in l["visraam"]),
             words=tuple(pronounce_line(l["gurmukhi"])),
         )
