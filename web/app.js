@@ -228,7 +228,8 @@ async function playBuffer(button, getBuffer, { start = 0, end = null, onTick = n
   src.start(0, from, Math.max(0.05, to - from));
   if (onTick) {
     const tick = () => {
-      onTick((ctx.currentTime - began) / (to - from));
+      const heard = ctx.currentTime - began - (ctx.outputLatency || ctx.baseLatency || 0);
+      onTick(heard / (to - from), from + heard);
       player.raf = requestAnimationFrame(tick);
     };
     tick();
@@ -273,6 +274,20 @@ function followAlong(words) {
   };
 }
 
+function followTiming(timing) {
+  const last = Math.max(...timing.map((t) => (t ? t[1] : 0)));
+  let current = -1;
+  return (progress, seconds) => {
+    let i = -1;
+    if (progress != null && seconds <= last + 0.1) {
+      timing.forEach((t, k) => { if (t && t[0] - 0.05 <= seconds) i = k; });
+    }
+    if (i === current) return;
+    current = i;
+    highlightSpeaking(i, false);
+  };
+}
+
 function highlightSpeaking(i, missing) {
   document.querySelectorAll("#line .word").forEach((node, k) => {
     node.classList.toggle("speaking", k === i && !missing);
@@ -303,7 +318,9 @@ function wordsBuffer(l, slow, segments) {
 function listenLine(button, slow) {
   const l = line();
   if ((l.voice || [])[slow ? 1 : 0]) {
-    playBuffer(button, voiceBuffer({ line: l.id, ...(slow ? { slow: true } : {}) }), { onTick: followAlong(l.words) });
+    const timing = (l.timing || [])[slow ? 1 : 0];
+    const onTick = timing && timing.some(Boolean) ? followTiming(timing) : followAlong(l.words);
+    playBuffer(button, voiceBuffer({ line: l.id, ...(slow ? { slow: true } : {}) }), { onTick });
     return;
   }
   const segments = [];
@@ -466,6 +483,7 @@ function renderLine() {
   box.classList.toggle("show-hints", state.opts.hints);
   box.classList.toggle("hide-roman", !state.opts.roman);
   box.replaceChildren();
+  document.querySelector('[data-opt="vishraam"]').hidden = !(l.visraam || []).length;
 
   const marks = Object.fromEntries(state.opts.vishraam ? l.visraam || [] : []);
   const heardPauses = Object.fromEntries(((state.result && state.result.pauses) || []).map((p) => [p.word, p]));

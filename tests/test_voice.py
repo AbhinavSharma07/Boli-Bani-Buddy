@@ -83,6 +83,10 @@ def test_giani_recording_is_used_wherever_it_has_the_line(tmp_path, monkeypatch)
     assert checks.word_clip("b", 3, 1) == ("giani", 0.7, 1.1)
     assert checks.line_source("b", 4) == "mms"
     assert checks.reciter("b", 4) is None
+    assert checks.line_timing("b", 3) == [[0.2, 0.6], [0.7, 1.1]]
+    assert checks.line_timing("b", 3, slow=True) == [[0.286, 0.857], [1.0, 1.571]]
+    assert checks.line_timing("b", 4) == [[0.1, 0.4]]
+    assert checks.line_timing("b", 9) is None
     voice._checks.cache_clear()
 
 

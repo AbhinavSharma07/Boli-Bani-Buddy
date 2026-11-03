@@ -92,7 +92,8 @@ Another wav2vec2 CTC model can be used with `--model <id> --lang ""`.
 
 ## Listening
 
-`Listen` and `Slowly` read the line aloud, word by word highlighting as it speaks. Tapping a word
+`Listen` and `Slowly` read the line aloud, highlighting each word at the moment the reciter says it (from the
+word timings found when the voice was checked). Tapping a word
 offers its correct pronunciation, slowly, and the student's own recording of it. Voices are given
 the spoken form from the rules engine (ਨਾਮ, not ਨਾਮੁ).
 

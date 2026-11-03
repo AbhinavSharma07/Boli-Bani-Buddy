@@ -2,6 +2,8 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
+from .speech import SLOW_RATE
+
 ROOT = Path(__file__).resolve().parent.parent
 VOICE_DIR = ROOT / "data" / "voice"
 RECITATION_DIR = ROOT / "recitation"
@@ -58,6 +60,14 @@ class VoiceChecks:
             return None
         path = checks_path(slug, RECORDED)
         return _checks(path, path.stat().st_mtime)["sources"][RECORDED].get("voice_model", "Giani ji")
+
+    def line_timing(self, slug, line_id, slow=False):
+        source = self.line_source(slug, line_id, slow)
+        if source is None:
+            return None
+        scale = 1 / SLOW_RATE if slow and source == RECORDED else 1
+        return [[round(a * scale, 3), round(b * scale, 3)] if s is not None else None
+                for s, a, b in _entry(slug, source, line_id, slow)["words"]]
 
     def word_clip(self, slug, line_id, index, slow=False):
         for source in self.sources:

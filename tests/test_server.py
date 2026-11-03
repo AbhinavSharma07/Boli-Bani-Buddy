@@ -67,6 +67,9 @@ class AllVoice:
     def reciter(self, slug, line_id):
         return None
 
+    def line_timing(self, slug, line_id, slow=False):
+        return None
+
 
 class VoiceWithoutAad(AllVoice):
     def line_source(self, slug, line_id, slow=False):

@@ -102,6 +102,7 @@ def create_app(scorer_factory=None, voices=None, save_dir=None, model_name=DEFAU
         d = line.to_dict()
         d["voice"] = [voice.line_source(slug, line.id, s) is not None for s in (False, True)]
         d["recited_by"] = voice.reciter(slug, line.id)
+        d["timing"] = [voice.line_timing(slug, line.id, s) for s in (False, True)]
         for i, w in enumerate(d["words"]):
             w["voice"] = [voice.word_clip(slug, line.id, i, s) is not None for s in (False, True)]
         return d
