@@ -14,7 +14,7 @@ RULES = {
     "silent_aunkar_haha": "Aunkar on a final ਹ after an e, o, i or u sound is not spoken. ਮੋਹੁ is read 'moh', ਜਪਿਹੁ is read 'japih'.",
     "spoken_sihari_haha": "Sihari on a final ਹ after an 'a' sound makes it 'eh'. ਕਰਹਿ is read 'kareh', ਪਾਹਿ is read 'paeh'.",
     "silent_sihari_haha": "Sihari on a final ਹ after an e, o or u sound is not spoken. ਹੋਹਿ is read 'hoh'.",
-    "short_word": "A one-letter word keeps its aunkar. ਸੁ is read 'su'.",
+    "short_word": "A one-letter word keeps its aunkar or sihari. ਸੁ is read 'su', ਕਿ is read 'ki'.",
     "mahala": "The number after ਮਹਲਾ or ਪਾਤਿਸ਼ਾਹੀ is read as an ordinal. ਮਹਲਾ ੧ is read 'mahalaa pahilaa'.",
     "mahala_short": "ਮਃ is short for ਮਹਲਾ and is read 'mahalaa'.",
     "exception": "This word has a fixed traditional pronunciation.",
@@ -64,9 +64,9 @@ def pronounce_word(word, exceptions=None):
     last = word[-1:]
     if last not in (AUNKAR, SIHARI) or final_consonant(word) is None:
         return Word(word, word)
+    if akhar_count(word) == 1:
+        return Word(word, word, ("short_word",))
     if last == AUNKAR:
-        if akhar_count(word) == 1:
-            return Word(word, word, ("short_word",))
         if final_consonant(word) == HAHA:
             before = word[-3:-2]
             if before in A_SOUNDS or before in CONSONANTS:

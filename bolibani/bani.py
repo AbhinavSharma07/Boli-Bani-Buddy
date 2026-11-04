@@ -23,6 +23,12 @@ def roman_words(transliteration):
     return [t for t in transliteration.split() if not _LINE_END.fullmatch(t)]
 
 
+def _roman(word, roman):
+    if word.rules == ("short_word",) and word.spoken.endswith("ਿ") and not roman.endswith("i"):
+        return roman + "i"
+    return roman
+
+
 @dataclass(frozen=True)
 class Line:
     id: int
@@ -52,7 +58,7 @@ class Line:
             "translation_pa": self.translation_pa,
             "visraam": list(self.visraam),
             "words": [
-                {**w.to_dict(), "roman": roman[i] if aligned else None}
+                {**w.to_dict(), "roman": _roman(w, roman[i]) if aligned else None}
                 for i, w in enumerate(self.words)
             ],
         }

@@ -66,3 +66,10 @@ def test_meanings_in_english_and_punjabi():
     assert all(l.translation and "~" not in l.translation for l in lines)
     assert [l.id for l in lines if not l.translation_pa] == [390]
     assert load_bani("japji_sahib").line(16).translation_pa.startswith("ਜੇ ਮੈਂ ਲੱਖ ਵਾਰੀ")
+
+
+def test_one_letter_words_keep_their_sihari_in_english_letters():
+    line = next(l for l in load_bani("japji_sahib").lines if l.gurmukhi.startswith("ਫੇਰਿ ਕਿ"))
+    words = line.to_dict()["words"]
+    assert (words[1]["spoken"], words[1]["roman"]) == ("ਕਿ", "ki")
+    assert words[0]["spoken"] == "ਫੇਰ"
