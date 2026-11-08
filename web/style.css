@@ -580,6 +580,27 @@ main { padding: 24px 32px 40px; min-width: 0; }
   font-size: 15px; font-weight: 500; text-align: left;
   min-width: 0; max-width: 100%;
 }
+.picker-row { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.picker-row .picker-person { flex: 1; }
+.picker-icon {
+  width: 36px; height: 36px; flex: none;
+  display: grid; place-items: center;
+  border: 0; border-radius: 10px;
+  background: none; color: var(--ink-2);
+}
+.picker-icon:hover { background: var(--surface-2); color: var(--ink); }
+.picker-edit { flex: 1; }
+.picker-confirm {
+  flex: 1; display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--wrong);
+  font-size: 14px;
+}
+.picker-confirm span { flex: 1 1 160px; }
+.picker-remove { padding: 8px 14px; border: 0; border-radius: 10px; background: var(--wrong); color: #fff; font-weight: 600; }
+.picker-cancel { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: none; color: var(--ink); }
+.picker-add .picker-cancel { padding: 0 12px; background: none; color: var(--ink); font-weight: 400; }
 .picker-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .picker-person:hover { background: var(--surface-2); }
 .picker-person.current { border-color: var(--navy); }

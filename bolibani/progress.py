@@ -49,17 +49,29 @@ class ProgressStore:
         return [dict(r) for r in rows]
 
     def add_student(self, name):
-        name = " ".join(name.split())
-        if not name:
-            raise ValueError("Please enter a name.")
-        if len(name) > MAX_NAME:
-            raise ValueError(f"Please use a name of {MAX_NAME} characters or fewer.")
+        name = _clean_name(name)
         with self.lock:
             self.db.execute("INSERT OR IGNORE INTO students(name, created) VALUES (?, ?)",
                             (name, self.now().isoformat(timespec="seconds")))
             self.db.commit()
             row = self.db.execute("SELECT id, name FROM students WHERE name = ?", (name,)).fetchone()
         return dict(row)
+
+    def rename_student(self, student_id, name):
+        name = _clean_name(name)
+        with self.lock:
+            taken = self.db.execute("SELECT id FROM students WHERE name = ? AND id != ?", (name, student_id)).fetchone()
+            if taken:
+                raise ValueError("Another student already has that name.")
+            self.db.execute("UPDATE students SET name = ? WHERE id = ?", (name, student_id))
+            self.db.commit()
+        return {"id": student_id, "name": name}
+
+    def remove_student(self, student_id):
+        with self.lock:
+            self.db.execute("DELETE FROM attempts WHERE student_id = ?", (student_id,))
+            self.db.execute("DELETE FROM students WHERE id = ?", (student_id,))
+            self.db.commit()
 
     def student(self, student_id):
         with self.lock:
@@ -115,6 +127,15 @@ class ProgressStore:
             "attempts": len(rows),
             "weak_words": weak,
         }
+
+
+def _clean_name(name):
+    name = " ".join(name.split())
+    if not name:
+        raise ValueError("Please enter a name.")
+    if len(name) > MAX_NAME:
+        raise ValueError(f"Please use a name of {MAX_NAME} characters or fewer.")
+    return name
 
 
 def _local(moment, zone):

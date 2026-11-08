@@ -24,6 +24,8 @@ const ICONS = {
   square: SVG('<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none"/>', 12),
   flame: SVG('<path d="M12 2c1 3 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-8z" fill="currentColor" stroke="none"/><path d="M6 14a6 6 0 0 0 12 0"/>', 15),
   user: SVG('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', 15),
+  pencil: SVG('<path d="M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4"/>', 16),
+  trash: SVG('<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>', 16),
 };
 
 const state = {
@@ -782,13 +784,85 @@ async function openPicker() {
   try {
     students = await api(studentsUrl());
   } catch {}
-  $("picker-list").replaceChildren(...students.map((s) =>
+  $("picker-list").replaceChildren(...students.map(studentRow));
+  if (!dialog.open) dialog.showModal();
+  if (!students.length) $("picker-name").focus();
+}
+
+function studentRow(s) {
+  const row = el("div", { class: "picker-row" });
+  const show = (...children) => row.replaceChildren(...children);
+  const fail = (err) => {
+    $("picker-error").textContent = err.message;
+    $("picker-error").hidden = false;
+  };
+  const normal = () => show(
     el("button", {
       class: `picker-person${state.student?.id === s.id ? " current" : ""}`,
       onclick: () => chooseStudent(s),
-    }, el("span", { class: "picker-initial" }, s.name.slice(0, 1).toUpperCase()), el("span", { class: "picker-name" }, s.name))));
-  if (!dialog.open) dialog.showModal();
-  if (!students.length) $("picker-name").focus();
+    }, el("span", { class: "picker-initial" }, s.name.slice(0, 1).toUpperCase()), el("span", { class: "picker-name" }, s.name)),
+    el("button", { class: "picker-icon", html: ICONS.pencil, title: `Rename ${s.name}`, "aria-label": `Rename ${s.name}`, onclick: renaming }),
+    el("button", { class: "picker-icon", html: ICONS.trash, title: `Remove ${s.name}`, "aria-label": `Remove ${s.name}`, onclick: confirming }),
+  );
+  function renaming() {
+    $("picker-error").hidden = true;
+    const input = el("input", { value: s.name, maxlength: 40, "aria-label": "New name", autocomplete: "off" });
+    show(el("form", {
+      class: "picker-add picker-edit",
+      onsubmit: async (e) => {
+        e.preventDefault();
+        try {
+          const renamed = await api(`/api/students/${s.id}`, {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ name: input.value }),
+          });
+          s.name = renamed.name;
+          if (state.student?.id === s.id) {
+            state.student = renamed;
+            renderStudent();
+          }
+          $("picker-error").hidden = true;
+          normal();
+        } catch (err) {
+          fail(err);
+        }
+      },
+    }, input, el("button", { type: "submit" }, "Save"), el("button", { type: "button", class: "picker-cancel", onclick: normal }, "Cancel")));
+    input.focus();
+    input.select();
+  }
+  function confirming() {
+    $("picker-error").hidden = true;
+    show(el("div", { class: "picker-confirm" },
+      el("span", {}, "Remove ", el("b", {}, s.name), " and all their scores?"),
+      el("button", {
+        class: "picker-remove",
+        onclick: async () => {
+          try {
+            await api(`/api/students/${s.id}`, { method: "DELETE" });
+          } catch (err) {
+            fail(err);
+            return;
+          }
+          state.prefs.students = (state.prefs.students || []).filter((id) => id !== s.id);
+          if (state.prefs.student === s.id) {
+            state.prefs.student = null;
+            state.student = null;
+            applyProgress(null);
+            renderSections();
+            renderLine();
+          }
+          store.set(state.prefs);
+          row.remove();
+          if (!$("picker-list").children.length) $("picker-name").focus();
+        },
+      }, "Remove"),
+      el("button", { class: "picker-cancel", onclick: normal }, "Cancel"),
+    ));
+  }
+  normal();
+  return row;
 }
 
 function closePicker() {

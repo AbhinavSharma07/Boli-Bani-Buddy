@@ -140,6 +140,20 @@ def create_app(scorer_factory=None, voices=None, save_dir=None, model_name=DEFAU
         except ValueError as err:
             raise HTTPException(422, str(err))
 
+    @app.patch("/api/students/{student_id}")
+    def rename_student(student_id: int, body: NewStudent):
+        student_or_404(student_id)
+        try:
+            return progress.rename_student(student_id, body.name)
+        except ValueError as err:
+            raise HTTPException(422, str(err))
+
+    @app.delete("/api/students/{student_id}")
+    def remove_student(student_id: int):
+        student_or_404(student_id)
+        progress.remove_student(student_id)
+        return {"removed": student_id}
+
     @app.get("/api/students/{student_id}/progress")
     def student_progress(student_id: int, bani: str = None, tz: int = Query(None, ge=-840, le=840)):
         student_or_404(student_id)

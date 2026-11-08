@@ -163,7 +163,9 @@ line, a streak of days practised in a row, lines practised today against a goal 
 "Words to practise", the words most often missed that were not yet said correctly. Recitations
 rejected as "not this line" are not counted. There are no passwords; it is meant for a home or
 gurdwara computer. "Practise without saving" skips all of this. Days are counted in the student's own
-timezone (the browser sends it), so a streak is right even when the server runs in UTC.
+timezone (the browser sends it), so a streak is right even when the server runs in UTC. In the
+"Who is practising?" list, the pencil renames a student and the bin removes them with all their
+scores, after asking.
 
 For a public server, start it with `--private`: each browser then sees only the students it added,
 instead of everyone's names. Uploads are limited to 10 MB and 60 seconds (checked from the file
@@ -178,6 +180,7 @@ the scoring thresholds. `--preload` loads the speech model at startup instead of
 | `GET /api/banis/{slug}?tradition=sgpc` | sections with lines and words |
 | `GET /api/traditions` | available traditions and the default |
 | `GET /api/students`, `POST /api/students` | list or add students (`{"name": ...}`) |
+| `PATCH /api/students/{id}`, `DELETE /api/students/{id}` | rename (`{"name": ...}`) or remove a student and their scores |
 | `GET /api/students/{id}/progress?bani=` | best scores, streak, today, words to practise |
 | `GET /api/rules` | rule explanations |
 | `GET /api/status` | whether the speech and voice models are loaded |

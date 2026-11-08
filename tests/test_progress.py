@@ -117,3 +117,18 @@ def test_days_follow_the_students_timezone(tmp_path):
     store.record(s, "japji_sahib", 14, result(80, ["correct"]))
     assert store.summary(s, tz_minutes=330)["today_lines"] == 1
     assert store.summary(s, tz_minutes=0)["today_lines"] == 0
+
+
+def test_rename_and_remove_student(store):
+    a = store.add_student("Diksha")["id"]
+    b = store.add_student("Arjan")["id"]
+    store.record(a, "japji_sahib", 14, result(90, ["correct"]))
+    assert store.rename_student(a, "  Diksha  Kaur ") == {"id": a, "name": "Diksha Kaur"}
+    assert store.rename_student(a, "diksha kaur")["name"] == "diksha kaur"
+    with pytest.raises(ValueError):
+        store.rename_student(a, "arjan")
+    with pytest.raises(ValueError):
+        store.rename_student(a, " ")
+    store.remove_student(a)
+    assert store.students() == [{"id": b, "name": "Arjan"}]
+    assert store.summary(a)["attempts"] == 0

@@ -207,6 +207,17 @@ def test_students(client):
     assert client.get("/api/students").json() == [a]
 
 
+def test_rename_and_remove_student(client):
+    a = client.post("/api/students", json={"name": "Diksha"}).json()["id"]
+    client.post("/api/students", json={"name": "Arjan"})
+    assert client.patch(f"/api/students/{a}", json={"name": "Diksha Kaur"}).json() == {"id": a, "name": "Diksha Kaur"}
+    assert client.patch(f"/api/students/{a}", json={"name": "arjan"}).status_code == 422
+    assert client.patch("/api/students/999", json={"name": "X"}).status_code == 404
+    assert client.delete(f"/api/students/{a}").status_code == 200
+    assert [s["name"] for s in client.get("/api/students").json()] == ["Arjan"]
+    assert client.delete(f"/api/students/{a}").status_code == 404
+
+
 def test_score_records_progress(client):
     s = client.post("/api/students", json={"name": "Arjan"}).json()["id"]
     res = client.post("/api/score", data={"bani": "japji_sahib", "line": 14, "student": s},
