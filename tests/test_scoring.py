@@ -134,6 +134,25 @@ def test_reading_the_written_sihari_is_flagged(model):
     assert result.words[1].status == "correct"
 
 
+@pytest.mark.parametrize("said", ["ਅੰਤ ਕਰਤਾ", "ਅਨਤ ਕਰਤਾ"])
+def test_nasal_said_as_tippi_or_n_is_correct(model, said):
+    result = score_log_probs(model.emissions(said), pronounce_line("ਅੰਤ ਕਰਤਾ"), model)
+    assert statuses(result) == ["correct", "correct"]
+
+
+def test_dropped_nasal_is_flagged(model):
+    result = score_log_probs(model.emissions("ਅਤ ਕਰਤਾ"), pronounce_line("ਅੰਤ ਕਰਤਾ"), model)
+    ant = result.words[0]
+    assert (ant.status, ant.issue) == ("wrong", "nasal")
+    assert "ਅੰਤ" in ant.tip
+    assert result.words[1].status == "correct"
+
+
+def test_tippi_that_doubles_the_next_letter_is_not_a_nasal_check(model):
+    result = score_log_probs(model.emissions("ਮਨ ਕਰਤਾ"), pronounce_line("ਮੰਨ ਕਰਤਾ"), model)
+    assert result.words[0].issue != "nasal"
+
+
 def test_skipped_word(model):
     words = pronounce_line("ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ")
     result = score_log_probs(model.emissions("ਸਤ ਨਾਮ ਪੁਰਖ"), words, model)

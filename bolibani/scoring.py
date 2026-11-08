@@ -68,6 +68,10 @@ class LineResult:
 
 SAME_SOUND = ["ੰਂ", "ਇਈਏ", "ਉਊਓ", "ਿੀ", "ੁੂ"]
 UNSCORED = "ੱ"
+NASALS = "ੰਂ"
+NASAL_SOUNDS = "ੰਨਣਮ"
+DOUBLES_NEXT = "ਨਮਣਙਞ"
+NASAL_MARGIN = 3.0
 
 
 class SoundMap:
@@ -153,11 +157,37 @@ def _prefers_written(word, log_probs, region, model):
     return ll_written - ll_spoken > WRITTEN_FORM_MARGIN
 
 
+def _nasal_marks(spoken):
+    return [i for i, c in enumerate(spoken) if c in NASALS and (spoken[i + 1:i + 2] or " ") not in DOUBLES_NEXT]
+
+
+def _drops_nasal(word, log_probs, region, model):
+    marks = _nasal_marks(word.spoken)
+    if not marks:
+        return False
+    dropped = encode("".join(c for i, c in enumerate(word.spoken) if i not in marks), model)
+    if region.stop - region.start < len(dropped) + len(marks):
+        return False
+    lp = log_probs[region]
+    try:
+        _, ll_dropped = ctc_viterbi(lp, dropped, model.blank)
+        ll_nasal = max(
+            ctc_viterbi(lp, encode("".join(sound if i in marks else c for i, c in enumerate(word.spoken)), model), model.blank)[1]
+            for sound in NASAL_SOUNDS
+        )
+    except AlignmentError:
+        return False
+    return ll_dropped - ll_nasal > NASAL_MARGIN
+
+
 def _tip(word, status, issue, heard, score=None):
     if status == "correct" and score is not None and score < CLEAR:
         if heard and heard != word.spoken:
             return f"Almost right. We heard '{heard}' instead of '{word.spoken}'."
         return f"Almost right. Say '{word.spoken}' a little more clearly."
+    if issue == "nasal":
+        return (f"Say the nasal sound in '{word.spoken}'. The tippi (ੰ) or bindi (ਂ) adds an 'n' sound "
+                "through the nose; we heard the word without it.")
     if issue:
         return f"Read '{word.spoken}', not '{word.text}'. {word.note or explain(issue)}"
     if status == "missed":
@@ -265,6 +295,9 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
             status = "missed"
         elif _prefers_written(w, log_probs, region, model):
             status, issue = "wrong", w.rules[0]
+            score = min(score, UNCLEAR - 1)
+        elif score >= UNCLEAR and _drops_nasal(w, log_probs, region, model):
+            status, issue = "wrong", "nasal"
             score = min(score, UNCLEAR - 1)
         elif score >= GOOD:
             status = "correct"

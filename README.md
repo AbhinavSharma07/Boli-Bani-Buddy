@@ -61,7 +61,14 @@ dropdowns appear only when there is more than one Bani, or when a Bani differs b
    the model's best guess over the frames they occupy (0–100).
 4. For words a rule changed (ਨਾਮੁ → ਨਾਮ), the written form is also tried on the same audio. If it
    fits better, the student read the grammar marker aloud and gets the rule as the correction.
-5. Each word gets a status (`correct` ≥ 60, `unclear` ≥ 40, `wrong`, `missed`), its start/end
+5. For words with a tippi or bindi (ਅਸੰਖ, ਅੰਤ, ਭਾਂਡਾ), the word is also tried without its nasal. If
+   that fits clearly better (`NASAL_MARGIN`), the nasal was dropped and the tip says so. The
+   nasal may be heard as ੰ or as an n/ṇ/m sound (ਖੰਡ is "khand"). A tippi before ਨ or ਮ doubles that
+   letter (ਮੰਨੈ is "mannai") rather than adding a nasal, so it is not checked. On Bhai Sahib's
+   recitation of all 136 checked nasal words none were flagged. With the nasals removed from
+   computer-voice lines, 69% got the nasal tip, 28% were marked wrong or missed for other reasons
+   too, and 3% passed as correct. Japji Sahib is written without addak, so there is none to check.
+6. Each word gets a status (`correct` ≥ 60, `unclear` ≥ 40, `wrong`, `missed`), its start/end
    time, what was heard there, and a tip.
 
 Scoring compares sounds, not spellings. The speech model writes what it hears in modern Punjabi
