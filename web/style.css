@@ -250,6 +250,10 @@ main { padding: 24px 32px 40px; min-width: 0; }
 .ldot.mid { background: var(--unclear); }
 .ldot.low { background: var(--wrong); }
 .ldot[aria-current="true"] { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--navy); }
+.ldot.good::after { content: "✓"; display: grid; place-items: center; height: 100%; color: #fff; font-size: 9px; font-weight: 700; line-height: 1; }
+.line-progress { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.dots-label { color: var(--ink-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+.dots-label:empty { display: none; }
 
 .toggles { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
 .chip {

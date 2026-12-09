@@ -440,12 +440,21 @@ function renderSections() {
         done ? el("span", { class: "sec-bar" }, el("span", { style: `width:${Math.round(done * 100)}%` })) : null,
       ),
     ));
-    select.append(el("option", { value: i, selected: i === state.sec }, s.title));
+    const good = s.lines.filter((l) => state.best[l.id] != null && band(state.best[l.id]) === "good").length;
+    const progress = !done ? "" : good === s.lines.length ? " ✓" : ` · ${good}/${s.lines.length}`;
+    select.append(el("option", { value: i, selected: i === state.sec }, s.title + progress));
   });
 }
 
 function renderDots() {
-  $("dots").replaceChildren(...section().lines.map((l, i) => {
+  const lines = section().lines;
+  const best = state.best[line().id];
+  const done = lines.filter((l) => state.best[l.id] != null && band(state.best[l.id]) === "good").length;
+  const parts = lines.length > 1 ? [`${done} of ${lines.length} lines done`] : [];
+  if (best != null) parts.push(`${lines.length > 1 ? "this line: best" : "Best"} ${best}`);
+  $("dots-label").textContent = parts.join(" · ");
+  $("dots").hidden = lines.length < 2;
+  $("dots").replaceChildren(...lines.map((l, i) => {
     const best = state.best[l.id];
     return el("button", {
       class: `ldot ${best == null ? "" : band(best)}`,
