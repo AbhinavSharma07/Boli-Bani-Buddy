@@ -12,6 +12,8 @@ const DAILY_GOAL = 10;
 const WORD_GAP = 0.12;
 const MISSING_WORD = 0.7;
 const CLEAR = 80;
+const CLIP_PAD_BEFORE = 0.06;
+const SLOW_RATE = 0.7;
 const SVG = (body, size = 16) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 const ICONS = {
   sun: SVG('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'),
@@ -40,6 +42,7 @@ const state = {
   idx: 0,
   opts: { hints: true, vishraam: true, roman: true, meaning: false, larivaar: false },
   result: null,
+  part: null,
   fresh: false,
   audio: null,
   selected: null,
@@ -317,8 +320,67 @@ function wordsBuffer(l, slow, segments) {
   };
 }
 
+function phrasesOf(l) {
+  const n = l.words.length;
+  const cuts = [...new Set((l.visraam || []).map(([w]) => w).filter((w) => w < n - 1))].sort((a, b) => a - b);
+  const parts = [];
+  let from = 0;
+  for (const to of [...cuts, n - 1]) {
+    const prev = parts[parts.length - 1];
+    if (prev && (to === from || prev[1] === prev[0])) prev[1] = to;
+    else parts.push([from, to]);
+    from = to + 1;
+  }
+  return parts;
+}
+
+const currentPart = () => (state.part == null ? null : phrasesOf(line())[state.part]);
+
+function resultWord(i) {
+  const r = state.result;
+  return (r && r.words[i - (r.first ?? 0)]) || null;
+}
+
+function listenPart(button, slow) {
+  const l = line();
+  const [from, to] = currentPart();
+  const timing = (l.timing || [])[slow ? 1 : 0];
+  let onTick = null;
+  if (timing && timing[from]) {
+    const pad = CLIP_PAD_BEFORE * (slow && l.recited_by ? 1 / SLOW_RATE : 1);
+    const shift = Math.max(0, timing[from][0] - pad);
+    onTick = followTiming(timing.map((t, i) => (t && i >= from && i <= to ? [t[0] - shift, t[1] - shift] : null)));
+  }
+  playBuffer(button, voiceBuffer({ line: l.id, word: from, to, ...(slow ? { slow: true } : {}) }), { onTick });
+}
+
+function setPart(part) {
+  stopPlayback();
+  state.part = part;
+  state.result = null;
+  state.audio = null;
+  state.selected = null;
+  showError(null);
+  if (part == null) setHint("Listen first, then tap the mic and recite the line");
+  else setHint("Listen to this part, then tap the mic and repeat it");
+  renderLine();
+}
+
+function nextPart() {
+  const count = phrasesOf(line()).length;
+  if (state.part < count - 1) setPart(state.part + 1);
+  else {
+    setPart(null);
+    setHint("Now recite the whole line: tap the mic");
+  }
+}
+
 function listenLine(button, slow) {
   const l = line();
+  if (state.part != null) {
+    listenPart(button, slow);
+    return;
+  }
   if ((l.voice || [])[slow ? 1 : 0]) {
     const timing = (l.timing || [])[slow ? 1 : 0];
     const onTick = timing && timing.some(Boolean) ? followTiming(timing) : followAlong(l.words);
@@ -398,11 +460,12 @@ function showError(message) {
 }
 
 function verdict(result) {
+  const what = result.first == null ? "line" : "part";
   if (result.off_target && result.too_little) {
-    return ["We only heard a little.", "Recite the whole line clearly, from the first word to the last."];
+    return ["We only heard a little.", `Recite the whole ${what} clearly, from the first word to the last.`];
   }
   if (result.off_target) {
-    return ["That didn't sound like this line.", "Tap Listen to hear it, then recite this line from the start."];
+    return [`That didn't sound like this ${what}.`, `Tap Listen to hear it, then recite this ${what} from the start.`];
   }
   const n = result.words.filter((w) => w.score != null).length;
   const good = result.words.filter((w) => w.status === "correct").length;
@@ -410,7 +473,7 @@ function verdict(result) {
   const close = result.words.filter((w) => w.status === "correct" && w.score < CLEAR).length;
   const clearer = close ? ` · ${close} could be clearer` : "";
   const sub = `${good} of ${n} words correct${clearer}${cut}`;
-  if (result.partial) return ["You recited only part of the line.", `${sub}. Recite the whole line, up to the end.`];
+  if (result.partial) return [`You recited only part of the ${what}.`, `${sub}. Recite the whole ${what}, up to the end.`];
   if (result.score >= 85) return ["Shabaash! Very well recited.", sub];
   if (result.score >= 60) return ["Good. Look at the highlighted words.", sub];
   return ["Keep practising. Tap a red word to see why.", sub];
@@ -509,7 +572,8 @@ function renderLine() {
     return el("span", { class: `pause ${type || "stop"} ${how}`.trim(), title, "aria-label": title });
   };
 
-  if (state.opts.larivaar && !state.result) {
+  const part = currentPart();
+  if (state.opts.larivaar && !state.result && !part) {
     box.classList.add("larivaar");
     const joined = l.words.map((w) => w.text).join("");
     const tail = l.larivaar.startsWith(joined) ? l.larivaar.slice(joined.length) : "";
@@ -521,10 +585,10 @@ function renderLine() {
     }
   } else {
     l.words.forEach((w, i) => {
-      const r = state.result && state.result.words[i];
+      const r = resultWord(i);
       const close = r && r.status === "correct" && r.score < CLEAR;
       const noVoice = !(l.voice || [])[0] && !(w.voice || [])[0];
-      const cls = ["word", w.rules.length ? "hint" : "", noVoice ? "voiceless" : "", r ? r.status : "", close ? "close" : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : ""];
+      const cls = ["word", w.rules.length ? "hint" : "", noVoice ? "voiceless" : "", r ? r.status : "", close ? "close" : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : "", part && (i < part[0] || i > part[1]) ? "dim" : ""];
       box.append(el("button", {
         class: cls.filter(Boolean).join(" "),
         style: r && state.fresh ? `animation-delay:${i * 70}ms` : "",
@@ -564,6 +628,19 @@ function renderLine() {
       ? "Computer voice · always confirm with a Giani"
       : el("span", {}, "Computer voice skips ", el("b", { lang: "pa" }, named),
           ` (it can't say ${silent.length === 1 ? "it" : "them"} correctly yet). Ask your Giani for ${silent.length === 1 ? "this word" : "these words"}.`));
+
+  const parts = phrasesOf(l);
+  $("parts-toggle").hidden = parts.length < 2 || !canNormal;
+  $("parts-toggle").setAttribute("aria-pressed", String(Boolean(part)));
+  $("parts-toggle").textContent = part ? "Whole line" : "Learn in parts";
+  $("parts-bar").hidden = !part;
+  if (part) {
+    const good = state.result && !state.result.off_target && state.result.score >= 60;
+    $("parts-label").textContent = `Part ${state.part + 1} of ${parts.length}`;
+    $("parts-prev").disabled = state.part === 0;
+    $("parts-next").textContent = state.part === parts.length - 1 ? "Whole line →" : "Next part →";
+    $("parts-next").classList.toggle("ready", Boolean(good));
+  }
 
   const first = state.sec === 0 && state.idx === 0;
   const last = state.sec === sections().length - 1 && state.idx === s.lines.length - 1;
@@ -632,7 +709,7 @@ function renderDetail() {
     return;
   }
   const w = line().words[i];
-  const r = state.result && state.result.words[i];
+  const r = resultWord(i);
   const parts = [
     el("div", { class: "detail-head" },
       el("span", { class: "detail-word", lang: "pa" }, w.text),
@@ -974,6 +1051,7 @@ function goTo(sec, idx) {
   stopPlayback();
   state.sec = sec;
   state.idx = idx;
+  state.part = null;
   state.result = null;
   state.audio = null;
   state.selected = null;
@@ -1112,16 +1190,25 @@ async function submit(audio) {
     form.append("tz", tzMinutes());
     form.append("audio", encodeWav(audio.samples, audio.sampleRate), "recording.wav");
     if (state.student) form.append("student", state.student.id);
+    const part = currentPart();
+    if (part) {
+      form.append("first", part[0]);
+      form.append("last", part[1]);
+    }
     const result = await api("/api/score", { method: "POST", body: form });
     state.result = result;
     state.fresh = true;
     state.audio = audio;
     if (result.progress) applyProgress(result.progress);
-    else if (!result.off_target) state.best[lineId] = Math.max(result.score, state.best[lineId] ?? 0);
+    else if (!result.off_target && !part) state.best[lineId] = Math.max(result.score, state.best[lineId] ?? 0);
     let firstIssue = result.words.findIndex((w) => w.status !== "correct" && w.status !== "unchecked");
     if (firstIssue < 0) firstIssue = result.words.findIndex((w) => w.status === "correct" && w.score < CLEAR);
-    state.selected = firstIssue >= 0 && !result.off_target ? firstIssue : null;
-    setHint(result.off_target ? "Tap the mic and try again" : "Tap a word to compare with the correct pronunciation");
+    state.selected = firstIssue >= 0 && !result.off_target ? firstIssue + (result.first ?? 0) : null;
+    const good = !result.off_target && result.score >= 60;
+    setHint(result.off_target ? "Tap the mic and try again"
+      : part && good ? "Well done. Go to the next part, or repeat this one"
+      : part ? "Listen to this part again, then repeat it"
+      : "Tap a word to compare with the correct pronunciation");
     renderSections();
   } catch (err) {
     showError(err.message);
@@ -1145,6 +1232,12 @@ function bindControls() {
   $("listen-slow").innerHTML = `${ICONS.slow} Slowly`;
   $("listen").addEventListener("click", (e) => listenLine(e.currentTarget, false));
   $("listen-slow").addEventListener("click", (e) => listenLine(e.currentTarget, true));
+  $("parts-toggle").addEventListener("click", () => {
+    if (state.recorder || state.busy) return;
+    setPart(state.part == null ? 0 : null);
+  });
+  $("parts-prev").addEventListener("click", () => !state.recorder && !state.busy && setPart(state.part - 1));
+  $("parts-next").addEventListener("click", () => !state.recorder && !state.busy && nextPart());
   $("play-all").addEventListener("click", (e) => playBuffer(e.currentTarget, recordingBuffer));
   $("welcome-close").addEventListener("click", () => {
     state.prefs.welcomed = true;

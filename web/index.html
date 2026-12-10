@@ -82,9 +82,15 @@
         <div class="listen-bar">
           <button class="listen" id="listen" aria-label="Listen to the correct pronunciation"></button>
           <button class="listen" id="listen-slow" aria-label="Listen slowly"></button>
+          <button class="listen parts-toggle" id="parts-toggle" aria-pressed="false" title="Learn the line one part at a time, between its pauses: listen to a part, repeat it, then move on">Learn in parts</button>
           <span class="listen-note" id="listen-note">Computer voice · always confirm with a Giani</span>
         </div>
         <div class="line" id="line" lang="pa"></div>
+        <div class="parts-bar" id="parts-bar" hidden>
+          <button class="parts-step" id="parts-prev">← Previous part</button>
+          <span class="parts-label" id="parts-label"></span>
+          <button class="parts-step" id="parts-next">Next part →</button>
+        </div>
         <div class="meaning" id="meaning" hidden>
           <div class="meaning-langs" role="group" aria-label="Meaning language">
             <button class="lang" data-lang="en" aria-pressed="true">English</button>

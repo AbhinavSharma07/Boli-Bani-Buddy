@@ -147,6 +147,14 @@ def test_speak_word_uses_the_voice_that_passed(client, speaker, google):
     assert google.calls == [("ਆਦ ਸਚ ਜੁਗਾਦ ਸਚ", 1.0, 1.4, 1.0)]
 
 
+def test_speak_phrase_from_one_voice(client, google):
+    assert client.get("/api/speak", params={"bani": "japji_sahib", "line": 14, "word": 2, "to": 3}).status_code == 200
+    assert google.calls == [("ਆਦ ਸਚ ਜੁਗਾਦ ਸਚ", 1.0, 1.9, 1.0)]
+    assert client.get("/api/speak", params={"bani": "japji_sahib", "line": 14, "word": 0, "to": 1}).status_code == 404
+    assert client.get("/api/speak", params={"bani": "japji_sahib", "line": 14, "word": 3, "to": 2}).status_code == 404
+    assert client.get("/api/speak", params={"bani": "japji_sahib", "line": 14, "to": 2}).status_code == 404
+
+
 def test_speak_word_slow(client, google):
     client.get("/api/speak", params={"bani": "japji_sahib", "line": 12, "word": 0, "slow": True})
     line12 = "ਇਕ ਓਅੰਕਾਰ ਸਤ ਨਾਮ ਕਰਤਾ ਪੁਰਖ ਨਿਰਭਉ ਨਿਰਵੈਰ ਅਕਾਲ ਮੂਰਤ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦ"
@@ -226,6 +234,18 @@ def test_score_records_progress(client):
     assert res["progress"]["today_lines"] == 1 and res["progress"]["streak"] == 1
     summary = client.get(f"/api/students/{s}/progress", params={"bani": "japji_sahib"}).json()
     assert summary["best"] == {"14": 90}
+
+
+def test_score_phrase_checks_only_its_words_and_is_not_saved(client):
+    s = client.post("/api/students", json={"name": "Phrase"}).json()["id"]
+    res = client.post("/api/score", data={"bani": "japji_sahib", "line": 14, "student": s, "first": 1, "last": 2},
+                      files={"audio": ("r.wav", wav(2), "audio/wav")}).json()
+    assert [w["spoken"] for w in res["words"]] == ["ਸਚ", "ਜੁਗਾਦ"]
+    assert res["first"] == 1 and "progress" not in res
+    assert client.get(f"/api/students/{s}/progress").json()["attempts"] == 0
+    bad = client.post("/api/score", data={"bani": "japji_sahib", "line": 14, "first": 2, "last": 9},
+                      files={"audio": ("r.wav", wav(2), "audio/wav")})
+    assert bad.status_code == 422
 
 
 def test_score_without_student_records_nothing(client):

@@ -4,6 +4,7 @@ import json
 import threading
 import time
 import uuid
+from dataclasses import replace
 from pathlib import Path
 
 from fastapi import FastAPI, File, Form, HTTPException, Query, Response, UploadFile
@@ -172,10 +173,12 @@ def create_app(scorer_factory=None, voices=None, save_dir=None, model_name=DEFAU
         }
 
     @app.get("/api/speak")
-    def speak(bani: str, line: int, word: int = None, slow: bool = False):
+    def speak(bani: str, line: int, word: int = None, to: int = None, slow: bool = False):
         words = line_or_404(bani_or_404(bani), line).words
         if word is not None and not 0 <= word < len(words):
             raise HTTPException(404, f"Unknown word {word}")
+        if to is not None and (word is None or not word <= to < len(words)):
+            raise HTTPException(404, f"Unknown word range {word}-{to}")
         text = " ".join(w.spoken for w in words)
         rate = SLOW_RATE if slow else NORMAL_RATE
         if word is None:
@@ -185,18 +188,25 @@ def create_app(scorer_factory=None, voices=None, save_dir=None, model_name=DEFAU
             audio = loaded(f"voice:{source}").wav(text, rate)
         else:
             span = voice.word_clip(bani, line, word, slow)
-            if span is None:
+            last = voice.word_clip(bani, line, to, slow) if to is not None else span
+            if span is None or last is None or last[0] != span[0]:
                 raise HTTPException(404, NO_VOICE)
-            source, start, end = span
+            source, start, end = span[0], span[1], last[2]
             audio = loaded(f"voice:{source}").clip(text, start, end, rate)
         return Response(audio, media_type="audio/wav", headers={"Cache-Control": "no-cache"})
 
     @app.post("/api/score")
     def score(bani: str = Form(...), line: int = Form(...), audio: UploadFile = File(...), student: int = Form(None),
-              tz: int = Form(None, ge=-840, le=840)):
+              tz: int = Form(None, ge=-840, le=840), first: int = Form(None), last: int = Form(None)):
         target = line_or_404(bani_or_404(bani), line)
         if student is not None:
             student_or_404(student)
+        phrase = first is not None or last is not None
+        if phrase:
+            if first is None or last is None or not 0 <= first <= last < len(target.words):
+                raise HTTPException(422, "Unknown part of the line.")
+            target = replace(target, words=target.words[first:last + 1],
+                             visraam=tuple((w - first, t) for w, t in target.visraam if first <= w < last))
 
         raw = audio.file.read(MAX_UPLOAD_BYTES + 1)
         if len(raw) > MAX_UPLOAD_BYTES:
@@ -220,13 +230,17 @@ def create_app(scorer_factory=None, voices=None, save_dir=None, model_name=DEFAU
         except AlignmentError:
             raise HTTPException(422, "The recording is too short for this line. Recite the whole line.")
         result["line"] = line
+        if phrase:
+            result["first"] = first
+            for p in result.get("pauses", []):
+                p["word"] += first
 
         if save_dir:
             stem = Path(save_dir) / f"{bani}_{line}_{time.strftime('%Y%m%d-%H%M%S')}_{uuid.uuid4().hex[:6]}"
             stem.parent.mkdir(parents=True, exist_ok=True)
             stem.with_suffix(".wav").write_bytes(raw)
             stem.with_suffix(".json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
-        if student is not None:
+        if student is not None and not phrase:
             progress.record(student, bani, line, result)
             result["progress"] = progress.summary(student, bani, tz)
         return result

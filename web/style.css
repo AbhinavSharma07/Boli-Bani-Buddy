@@ -436,6 +436,22 @@ main { padding: 24px 32px 40px; min-width: 0; }
 .listen.loading { opacity: .6; cursor: progress; }
 .listen svg { display: block; }
 .listen-note { margin-left: auto; font-size: 12px; color: var(--ink-2); }
+.parts-toggle { padding: 6px 14px; }
+.parts-toggle[aria-pressed="true"] { border-color: var(--navy); color: var(--navy); font-weight: 600; }
+.word.dim { opacity: .3; }
+.parts-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 14px; }
+.parts-label { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.parts-step {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+.parts-step:hover:not(:disabled) { background: var(--surface-2); }
+.parts-step:disabled { opacity: .4; }
+.parts-step.ready { background: var(--correct); border-color: var(--correct); color: #fff; font-weight: 600; }
 .word.speaking { background: var(--accent-soft); }
 .word.speaking .g { color: var(--accent); }
 .word.speaking-missing { outline: 2px dashed var(--unclear); outline-offset: -2px; }
