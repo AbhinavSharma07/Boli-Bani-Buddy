@@ -165,6 +165,16 @@ server loads the speech model; the very first time this includes the 3.9 GB down
 - `Larivaar` shows the line without spaces, as in the Guru Granth Sahib
 - Keyboard: `Space` record/stop, `←` `→` previous/next line
 
+`Learn in parts` teaches a line the way a Giani does in Santhya: one phrase at a time. The line is
+split at its pause marks (a one-word piece joins its neighbour), the other words are dimmed, `Listen`
+and `Slowly` play just that phrase from the reciter's recording (`/api/speak?word=&to=`), and the
+mic checks just that phrase (`first`/`last` on `/api/score`). `Next part` turns green after a good
+recitation; after the last part the student recites the whole line. Parts are practice only and
+are not saved as the line's score. Offered on the 298 of 385 lines that have two or more parts.
+Checked on Bhai Sahib's own phrases (with a second of silence around each, as a recording has),
+94% of parts passed; about 3%, very fast run-on phrases such as ਆਵਹੁ ਜਾਹੁ, were not recognised
+on their own.
+
 Each student's recitations are saved in `progress.db` (SQLite, `--db` to move it): best score per
 line, a streak of days practised in a row, lines practised today against a goal of 10, and
 "Words to practise", the words most often missed that were not yet said correctly. Recitations
@@ -191,8 +201,8 @@ the scoring thresholds. `--preload` loads the speech model at startup instead of
 | `GET /api/students/{id}/progress?bani=` | best scores, streak, today, words to practise |
 | `GET /api/rules` | rule explanations |
 | `GET /api/status` | whether the speech and voice models are loaded |
-| `GET /api/speak?bani=&line=[&word=][&slow=true]` | correct pronunciation as WAV |
-| `POST /api/score` | form fields `bani`, `line`, `audio` (WAV/FLAC/OGG), optional `student` → per-word result (+ progress) |
+| `GET /api/speak?bani=&line=[&word=[&to=]][&slow=true]` | correct pronunciation as WAV: the line, one word, or words `word`..`to` (one phrase) |
+| `POST /api/score` | form fields `bani`, `line`, `audio` (WAV/FLAC/OGG), optional `student`, optional `first`/`last` to check one phrase (not saved) → per-word result (+ progress) |
 
 ## Command line
 
