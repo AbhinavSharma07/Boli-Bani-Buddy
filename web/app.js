@@ -338,7 +338,7 @@ function phrasesOf(l) {
 function currentPart() {
   if (state.drill) {
     const { index } = state.drill.words[state.drill.i];
-    return [index, index];
+    return phrasesOf(line()).find(([from, to]) => from <= index && index <= to);
   }
   return state.part == null ? null : phrasesOf(line())[state.part];
 }
@@ -355,7 +355,7 @@ function showDrillWord() {
   const [sec, idx] = findLine(w.line_id);
   goTo(sec, idx, { keepDrill: true });
   state.selected = w.index;
-  setHint("Listen to the word, then tap the mic and say it");
+  setHint(`Listen, then say this phrase. Take care with ${w.text}`);
   renderLine();
   $("line-card").scrollIntoView({ behavior: "smooth", block: "center" });
 }
@@ -682,9 +682,11 @@ function renderLine() {
   $("parts-toggle").textContent = drill ? "Stop practice" : part ? "Whole line" : "Learn in parts";
   $("parts-bar").hidden = !part;
   if (part) {
-    const good = state.result && !state.result.off_target && state.result.score >= 60;
+    const target = drill && drill.words[drill.i];
+    const good = state.result && !state.result.off_target
+      && (target ? resultWord(target.index)?.status === "correct" : state.result.score >= 60);
     const [at, count] = drill ? [drill.i, drill.words.length] : [state.part, parts.length];
-    $("parts-label").textContent = drill ? `Word ${at + 1} of ${count} · Today's practice` : `Part ${at + 1} of ${count}`;
+    $("parts-label").textContent = drill ? `Word ${at + 1} of ${count}` : `Part ${at + 1} of ${count}`;
     $("parts-prev").textContent = drill ? "← Previous word" : "← Previous part";
     $("parts-prev").disabled = at === 0;
     $("parts-next").textContent = at < count - 1 ? (drill ? "Next word →" : "Next part →") : drill ? "Finish ✓" : "Whole line →";
@@ -1257,10 +1259,13 @@ async function submit(audio) {
     if (firstIssue < 0) firstIssue = result.words.findIndex((w) => w.status === "correct" && w.score < CLEAR);
     state.selected = firstIssue >= 0 && !result.off_target ? firstIssue + (result.first ?? 0) : null;
     const good = !result.off_target && result.score >= 60;
-    if (state.drill && good && result.words[0]?.status === "correct") state.drill.right.add(state.drill.i);
+    const target = state.drill && state.drill.words[state.drill.i];
+    const fixed = target && !result.off_target && resultWord(target.index)?.status === "correct";
+    if (fixed) state.drill.right.add(state.drill.i);
+    if (target) state.selected = target.index;
     setHint(result.off_target ? "Tap the mic and try again"
-      : state.drill && good ? "Correct! It leaves your practice list. Go to the next word"
-      : state.drill ? "Listen to the word again, then say it"
+      : fixed ? `Correct! ${target.text} leaves your practice list. Go to the next word`
+      : target ? `Not yet. Tap ${target.text} to hear it alone, then say the phrase again`
       : part && good ? "Well done. Go to the next part, or repeat this one"
       : part ? "Listen to this part again, then repeat it"
       : "Tap a word to compare with the correct pronunciation");

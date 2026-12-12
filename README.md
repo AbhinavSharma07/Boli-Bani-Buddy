@@ -169,8 +169,8 @@ server loads the speech model; the very first time this includes the 3.9 GB down
 split at its pause marks (a one-word piece joins its neighbour), the other words are dimmed, `Listen`
 and `Slowly` play just that phrase from the reciter's recording (`/api/speak?word=&to=`), and the
 mic checks just that phrase (`first`/`last` on `/api/score`). `Next part` turns green after a good
-recitation; after the last part the student recites the whole line. Parts are practice only and
-are not saved as the line's score. Offered on the 298 of 385 lines that have two or more parts.
+recitation; after the last part the student recites the whole line. Parts count as practice: they
+update "Words to practise" and the streak, but not the line's best score. Offered on the 298 of 385 lines that have two or more parts.
 Checked on Bhai Sahib's own phrases (with a second of silence around each, as a recording has),
 94% of parts passed; about 3%, very fast run-on phrases such as ਆਵਹੁ ਜਾਹੁ, were not recognised
 on their own.
@@ -183,6 +183,12 @@ gurdwara computer. "Practise without saving" skips all of this. Days are counted
 timezone (the browser sends it), so a streak is right even when the server runs in UTC. In the
 "Who is practising?" list, the pencil renames a student and the bin removes them with all their
 scores, after asking.
+
+`Today's practice` (under "Words to practise") goes through the student's missed words one at a
+time. Each word is practised inside its phrase: the phrase plays in the reciter's voice with the
+word outlined, the student says the phrase, and the word leaves the list once it is heard correctly.
+Tapping the word plays it alone. Single words are not checked on their own because the speech model
+recognises a lone word poorly: only 8 of 30 words spoken alone passed, against 94% of phrases.
 
 For a public server, start it with `--private`: each browser then sees only the students it added,
 instead of everyone's names. Uploads are limited to 10 MB and 60 seconds (checked from the file
