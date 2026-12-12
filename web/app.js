@@ -43,6 +43,7 @@ const state = {
   opts: { hints: true, vishraam: true, roman: true, meaning: false, larivaar: false },
   result: null,
   part: null,
+  drill: null,
   fresh: false,
   audio: null,
   selected: null,
@@ -334,7 +335,52 @@ function phrasesOf(l) {
   return parts;
 }
 
-const currentPart = () => (state.part == null ? null : phrasesOf(line())[state.part]);
+function currentPart() {
+  if (state.drill) {
+    const { index } = state.drill.words[state.drill.i];
+    return [index, index];
+  }
+  return state.part == null ? null : phrasesOf(line())[state.part];
+}
+
+function startDrill() {
+  const words = (state.progress?.weak_words || []).filter((w) => findLine(w.line_id));
+  if (!words.length || state.recorder || state.busy) return;
+  state.drill = { words, i: 0, right: new Set() };
+  showDrillWord();
+}
+
+function showDrillWord() {
+  const w = state.drill.words[state.drill.i];
+  const [sec, idx] = findLine(w.line_id);
+  goTo(sec, idx, { keepDrill: true });
+  state.selected = w.index;
+  setHint("Listen to the word, then tap the mic and say it");
+  renderLine();
+  $("line-card").scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function stopDrill(message) {
+  state.drill = null;
+  state.result = null;
+  state.audio = null;
+  state.selected = null;
+  setHint(message || "Listen first, then tap the mic and recite the line");
+  renderLine();
+}
+
+function stepDrill(delta) {
+  const d = state.drill;
+  const i = d.i + delta;
+  if (i < d.words.length) {
+    d.i = i;
+    showDrillWord();
+    return;
+  }
+  const right = d.right.size;
+  stopDrill(`Practice finished: ${right} of ${d.words.length} word${d.words.length === 1 ? "" : "s"} now correct.`
+    + (right < d.words.length ? " The others stay in your list for next time." : " Shabaash!"));
+}
 
 function resultWord(i) {
   const r = state.result;
@@ -377,7 +423,7 @@ function nextPart() {
 
 function listenLine(button, slow) {
   const l = line();
-  if (state.part != null) {
+  if (currentPart()) {
     listenPart(button, slow);
     return;
   }
@@ -630,15 +676,18 @@ function renderLine() {
           ` (it can't say ${silent.length === 1 ? "it" : "them"} correctly yet). Ask your Giani for ${silent.length === 1 ? "this word" : "these words"}.`));
 
   const parts = phrasesOf(l);
-  $("parts-toggle").hidden = parts.length < 2 || !canNormal;
+  const drill = state.drill;
+  $("parts-toggle").hidden = !drill && (parts.length < 2 || !canNormal);
   $("parts-toggle").setAttribute("aria-pressed", String(Boolean(part)));
-  $("parts-toggle").textContent = part ? "Whole line" : "Learn in parts";
+  $("parts-toggle").textContent = drill ? "Stop practice" : part ? "Whole line" : "Learn in parts";
   $("parts-bar").hidden = !part;
   if (part) {
     const good = state.result && !state.result.off_target && state.result.score >= 60;
-    $("parts-label").textContent = `Part ${state.part + 1} of ${parts.length}`;
-    $("parts-prev").disabled = state.part === 0;
-    $("parts-next").textContent = state.part === parts.length - 1 ? "Whole line →" : "Next part →";
+    const [at, count] = drill ? [drill.i, drill.words.length] : [state.part, parts.length];
+    $("parts-label").textContent = drill ? `Word ${at + 1} of ${count} · Today's practice` : `Part ${at + 1} of ${count}`;
+    $("parts-prev").textContent = drill ? "← Previous word" : "← Previous part";
+    $("parts-prev").disabled = at === 0;
+    $("parts-next").textContent = at < count - 1 ? (drill ? "Next word →" : "Next part →") : drill ? "Finish ✓" : "Whole line →";
     $("parts-next").classList.toggle("ready", Boolean(good));
   }
 
@@ -811,6 +860,8 @@ function renderWeak() {
   const here = words.filter((w) => findLine(w.line_id)[0] === state.sec);
   const elsewhere = words.filter((w) => findLine(w.line_id)[0] !== state.sec);
   $("weak").hidden = !words.length;
+  $("weak-practice").innerHTML = `${ICONS.play} Today's practice · ${words.length} word${words.length === 1 ? "" : "s"}`;
+  $("weak-practice").hidden = Boolean(state.drill);
   $("weak-title").replaceChildren("Words to practise in ", el("span", {}, section().title));
   const parts = here.map(weakButton);
   if (!here.length) parts.push(el("p", { class: "weak-none" }, "No words to practise in this section."));
@@ -1046,12 +1097,13 @@ function select(i) {
   renderLine();
 }
 
-function goTo(sec, idx) {
+function goTo(sec, idx, { keepDrill = false } = {}) {
   if (state.recorder || state.busy) return;
   stopPlayback();
   state.sec = sec;
   state.idx = idx;
   state.part = null;
+  if (!keepDrill) state.drill = null;
   state.result = null;
   state.audio = null;
   state.selected = null;
@@ -1205,7 +1257,10 @@ async function submit(audio) {
     if (firstIssue < 0) firstIssue = result.words.findIndex((w) => w.status === "correct" && w.score < CLEAR);
     state.selected = firstIssue >= 0 && !result.off_target ? firstIssue + (result.first ?? 0) : null;
     const good = !result.off_target && result.score >= 60;
+    if (state.drill && good && result.words[0]?.status === "correct") state.drill.right.add(state.drill.i);
     setHint(result.off_target ? "Tap the mic and try again"
+      : state.drill && good ? "Correct! It leaves your practice list. Go to the next word"
+      : state.drill ? "Listen to the word again, then say it"
       : part && good ? "Well done. Go to the next part, or repeat this one"
       : part ? "Listen to this part again, then repeat it"
       : "Tap a word to compare with the correct pronunciation");
@@ -1234,10 +1289,12 @@ function bindControls() {
   $("listen-slow").addEventListener("click", (e) => listenLine(e.currentTarget, true));
   $("parts-toggle").addEventListener("click", () => {
     if (state.recorder || state.busy) return;
-    setPart(state.part == null ? 0 : null);
+    if (state.drill) stopDrill();
+    else setPart(state.part == null ? 0 : null);
   });
-  $("parts-prev").addEventListener("click", () => !state.recorder && !state.busy && setPart(state.part - 1));
-  $("parts-next").addEventListener("click", () => !state.recorder && !state.busy && nextPart());
+  $("weak-practice").addEventListener("click", startDrill);
+  $("parts-prev").addEventListener("click", () => !state.recorder && !state.busy && (state.drill ? stepDrill(-1) : setPart(state.part - 1)));
+  $("parts-next").addEventListener("click", () => !state.recorder && !state.busy && (state.drill ? stepDrill(1) : nextPart()));
   $("play-all").addEventListener("click", (e) => playBuffer(e.currentTarget, recordingBuffer));
   $("welcome-close").addEventListener("click", () => {
     state.prefs.welcomed = true;

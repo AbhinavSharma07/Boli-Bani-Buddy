@@ -240,8 +240,8 @@ def create_app(scorer_factory=None, voices=None, save_dir=None, model_name=DEFAU
             stem.parent.mkdir(parents=True, exist_ok=True)
             stem.with_suffix(".wav").write_bytes(raw)
             stem.with_suffix(".json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
-        if student is not None and not phrase:
-            progress.record(student, bani, line, result)
+        if student is not None:
+            progress.record(student, bani, line, result, first if phrase else None)
             result["progress"] = progress.summary(student, bani, tz)
         return result
 

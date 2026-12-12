@@ -24,7 +24,8 @@ CREATE TABLE IF NOT EXISTS attempts (
     score INTEGER NOT NULL,
     counted INTEGER NOT NULL,
     words TEXT NOT NULL,
-    created TEXT NOT NULL
+    created TEXT NOT NULL,
+    first INTEGER
 );
 CREATE INDEX IF NOT EXISTS attempts_student ON attempts(student_id, bani, line_id);
 """
@@ -38,6 +39,9 @@ class ProgressStore:
         self.lock = threading.Lock()
         with self.lock:
             self.db.executescript(SCHEMA)
+            if "first" not in {r["name"] for r in self.db.execute("PRAGMA table_info(attempts)")}:
+                self.db.execute("ALTER TABLE attempts ADD COLUMN first INTEGER")
+                self.db.commit()
 
     def students(self, ids=None):
         query, args = "SELECT id, name FROM students", ()
@@ -78,36 +82,41 @@ class ProgressStore:
             row = self.db.execute("SELECT id, name FROM students WHERE id = ?", (student_id,)).fetchone()
         return dict(row) if row else None
 
-    def record(self, student_id, bani, line_id, result):
+    def record(self, student_id, bani, line_id, result, first=None):
         words = [[w["text"], w["spoken"], w["status"], w["score"]] for w in result["words"]]
         with self.lock:
             self.db.execute(
-                "INSERT INTO attempts(student_id, bani, line_id, score, counted, words, created) VALUES (?, ?, ?, ?, ?, ?, ?)",
+                "INSERT INTO attempts(student_id, bani, line_id, score, counted, words, created, first)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                 (student_id, bani, line_id, result["score"], int(not result.get("off_target")),
-                 json.dumps(words, ensure_ascii=False), self.now().isoformat(timespec="seconds")),
+                 json.dumps(words, ensure_ascii=False), self.now().isoformat(timespec="seconds"), first),
             )
             self.db.commit()
 
     def summary(self, student_id, bani=None, tz_minutes=None):
         with self.lock:
             rows = self.db.execute(
-                "SELECT bani, line_id, score, words, created FROM attempts"
+                "SELECT bani, line_id, score, words, created, first FROM attempts"
                 " WHERE student_id = ? AND counted = 1 ORDER BY id", (student_id,),
             ).fetchall()
 
         zone = timezone(timedelta(minutes=tz_minutes)) if tz_minutes is not None else None
         today = _local(self.now(), zone).date()
         best, days, today_lines = {}, set(), set()
+        whole_lines = 0
         words = defaultdict(lambda: {"misses": 0, "attempts": 0, "last": None})
         for r in rows:
+            whole = r["first"] is None
+            whole_lines += whole
             day = _local(datetime.fromisoformat(r["created"]), zone).date()
             days.add(day)
-            if day == today:
+            if day == today and whole:
                 today_lines.add((r["bani"], r["line_id"]))
             if bani and r["bani"] != bani:
                 continue
-            best[r["line_id"]] = max(best.get(r["line_id"], 0), r["score"])
-            for index, (text, spoken, status, _) in enumerate(json.loads(r["words"])):
+            if whole:
+                best[r["line_id"]] = max(best.get(r["line_id"], 0), r["score"])
+            for index, (text, spoken, status, _) in enumerate(json.loads(r["words"]), start=r["first"] or 0):
                 if status in ("cut", "unchecked"):
                     continue
                 w = words[(r["line_id"], index)]
@@ -124,7 +133,7 @@ class ProgressStore:
             "best": best,
             "streak": _streak(days, today),
             "today_lines": len(today_lines),
-            "attempts": len(rows),
+            "attempts": whole_lines,
             "weak_words": weak,
         }
 

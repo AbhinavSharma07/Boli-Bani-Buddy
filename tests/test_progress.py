@@ -132,3 +132,26 @@ def test_rename_and_remove_student(store):
     store.remove_student(a)
     assert store.students() == [{"id": b, "name": "Arjan"}]
     assert store.summary(a)["attempts"] == 0
+
+
+def test_word_practice_clears_weak_words_but_not_best_score(store):
+    s = store.add_student("A")["id"]
+    store.record(s, "japji_sahib", 14, result(50, ["correct", "wrong", "correct"]))
+    assert [w["index"] for w in store.summary(s, "japji_sahib")["weak_words"]] == [1]
+    store.record(s, "japji_sahib", 14, result(95, ["correct"]), first=1)
+    summary = store.summary(s, "japji_sahib")
+    assert summary["weak_words"] == []
+    assert summary["best"] == {14: 50} and summary["attempts"] == 1 and summary["today_lines"] == 1
+
+
+def test_old_database_gains_practice_column(tmp_path):
+    import sqlite3
+    db = sqlite3.connect(tmp_path / "old.db")
+    db.executescript("CREATE TABLE attempts (id INTEGER PRIMARY KEY, student_id INTEGER NOT NULL, bani TEXT NOT NULL,"
+                     " line_id INTEGER NOT NULL, score INTEGER NOT NULL, counted INTEGER NOT NULL, words TEXT NOT NULL,"
+                     " created TEXT NOT NULL);")
+    db.close()
+    store = ProgressStore(tmp_path / "old.db")
+    s = store.add_student("A")["id"]
+    store.record(s, "japji_sahib", 14, result(90, ["correct"]), first=0)
+    assert store.summary(s)["best"] == {}

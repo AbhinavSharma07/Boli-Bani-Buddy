@@ -236,13 +236,13 @@ def test_score_records_progress(client):
     assert summary["best"] == {"14": 90}
 
 
-def test_score_phrase_checks_only_its_words_and_is_not_saved(client):
+def test_score_phrase_checks_only_its_words_and_counts_as_practice(client):
     s = client.post("/api/students", json={"name": "Phrase"}).json()["id"]
     res = client.post("/api/score", data={"bani": "japji_sahib", "line": 14, "student": s, "first": 1, "last": 2},
                       files={"audio": ("r.wav", wav(2), "audio/wav")}).json()
     assert [w["spoken"] for w in res["words"]] == ["ਸਚ", "ਜੁਗਾਦ"]
-    assert res["first"] == 1 and "progress" not in res
-    assert client.get(f"/api/students/{s}/progress").json()["attempts"] == 0
+    assert res["first"] == 1
+    assert res["progress"]["best"] == {} and res["progress"]["attempts"] == 0
     bad = client.post("/api/score", data={"bani": "japji_sahib", "line": 14, "first": 2, "last": 9},
                       files={"audio": ("r.wav", wav(2), "audio/wav")})
     assert bad.status_code == 422
