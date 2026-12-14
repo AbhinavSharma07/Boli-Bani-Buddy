@@ -236,9 +236,9 @@ main { padding: 24px 32px 40px; min-width: 0; }
 .line-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
 .crumbs { color: var(--ink-2); font-size: 13px; font-variant-numeric: tabular-nums; }
 .crumbs b { color: var(--ink); font-weight: 600; font-family: var(--gurmukhi), var(--ui); }
-.dots { display: flex; flex-wrap: wrap; gap: 9px; padding: 4px; }
+.dots { display: flex; flex-wrap: wrap; gap: 12px; padding: 4px; }
 .ldot {
-  width: 12px; height: 12px;
+  width: 11px; height: 11px;
   padding: 0;
   border-radius: 50%;
   border: 0;
@@ -249,7 +249,7 @@ main { padding: 24px 32px 40px; min-width: 0; }
 .ldot.good { background: var(--correct); }
 .ldot.mid { background: var(--unclear); }
 .ldot.low { background: var(--wrong); }
-.ldot[aria-current="true"] { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--navy); }
+.ldot[aria-current="true"] { box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--navy); }
 .ldot.good::after { content: "✓"; display: grid; place-items: center; height: 100%; color: #fff; font-size: 9px; font-weight: 700; line-height: 1; }
 .line-progress { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .dots-label { color: var(--ink-2); font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -312,6 +312,12 @@ main { padding: 24px 32px 40px; min-width: 0; }
 .pause-note b { color: var(--accent); font-weight: 600; }
 .pause-note .wrong b { color: var(--wrong); }
 .word.selected { outline: 2px solid var(--navy); }
+.word.target { position: relative; outline: 2.5px solid var(--accent); }
+.word.target::before { content: "▼"; position: absolute; top: -15px; left: 50%; transform: translateX(-50%); color: var(--accent); font: 700 11px var(--ui); }
+#line-card { position: relative; }
+.drill-close { position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); font-size: 14px; line-height: 1; cursor: pointer; }
+.drill-close:hover { background: var(--surface-2); color: var(--ink); }
+.parts-label b { color: var(--accent); font-family: var(--gurmukhi), var(--ui); font-size: 15px; }
 
 .word.correct { background: var(--correct-bg); }
 .word.correct .g { color: var(--correct); }

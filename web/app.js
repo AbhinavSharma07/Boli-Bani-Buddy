@@ -367,6 +367,7 @@ function stopDrill(message) {
   state.selected = null;
   setHint(message || "Listen first, then tap the mic and recite the line");
   renderLine();
+  renderWeak();
 }
 
 function stepDrill(delta) {
@@ -559,8 +560,8 @@ function renderDots() {
   const lines = section().lines;
   const best = state.best[line().id];
   const done = lines.filter((l) => state.best[l.id] != null && band(state.best[l.id]) === "good").length;
-  const parts = lines.length > 1 ? [`${done} of ${lines.length} lines done`] : [];
-  if (best != null) parts.push(`${lines.length > 1 ? "this line: best" : "Best"} ${best}`);
+  const parts = lines.length > 1 ? [`${done} of ${lines.length} done`] : [];
+  if (best != null) parts.push(`${lines.length > 1 ? "best" : "Best"} ${best}`);
   $("dots-label").textContent = parts.join(" · ");
   $("dots").hidden = lines.length < 2;
   $("dots").replaceChildren(...lines.map((l, i) => {
@@ -619,6 +620,7 @@ function renderLine() {
   };
 
   const part = currentPart();
+  const aim = state.drill && state.drill.words[state.drill.i];
   if (state.opts.larivaar && !state.result && !part) {
     box.classList.add("larivaar");
     const joined = l.words.map((w) => w.text).join("");
@@ -634,7 +636,7 @@ function renderLine() {
       const r = resultWord(i);
       const close = r && r.status === "correct" && r.score < CLEAR;
       const noVoice = !(l.voice || [])[0] && !(w.voice || [])[0];
-      const cls = ["word", w.rules.length ? "hint" : "", noVoice ? "voiceless" : "", r ? r.status : "", close ? "close" : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : "", part && (i < part[0] || i > part[1]) ? "dim" : ""];
+      const cls = ["word", w.rules.length ? "hint" : "", noVoice ? "voiceless" : "", r ? r.status : "", close ? "close" : "", r && state.fresh ? "reveal" : "", state.selected === i ? "selected" : "", part && (i < part[0] || i > part[1]) ? "dim" : "", aim && aim.index === i ? "target" : ""];
       box.append(el("button", {
         class: cls.filter(Boolean).join(" "),
         style: r && state.fresh ? `animation-delay:${i * 70}ms` : "",
@@ -677,17 +679,20 @@ function renderLine() {
 
   const parts = phrasesOf(l);
   const drill = state.drill;
-  $("parts-toggle").hidden = !drill && (parts.length < 2 || !canNormal);
+  $("parts-toggle").hidden = Boolean(drill) || parts.length < 2 || !canNormal;
+  $("drill-close").hidden = !drill;
   $("parts-toggle").setAttribute("aria-pressed", String(Boolean(part)));
-  $("parts-toggle").textContent = drill ? "Stop practice" : part ? "Whole line" : "Learn in parts";
+  $("parts-toggle").textContent = part ? "Whole line" : "Learn in parts";
   $("parts-bar").hidden = !part;
   if (part) {
     const target = drill && drill.words[drill.i];
     const good = state.result && !state.result.off_target
       && (target ? resultWord(target.index)?.status === "correct" : state.result.score >= 60);
     const [at, count] = drill ? [drill.i, drill.words.length] : [state.part, parts.length];
-    $("parts-label").textContent = drill ? `Word ${at + 1} of ${count}` : `Part ${at + 1} of ${count}`;
-    $("parts-prev").textContent = drill ? "← Previous word" : "← Previous part";
+    $("parts-label").replaceChildren(...(drill
+      ? [el("b", { lang: "pa" }, target.text), ` · ${at + 1} of ${count} to practise`]
+      : [`Part ${at + 1} of ${count}`]));
+    $("parts-prev").textContent = drill ? "← Back" : "← Previous part";
     $("parts-prev").disabled = at === 0;
     $("parts-next").textContent = at < count - 1 ? (drill ? "Next word →" : "Next part →") : drill ? "Finish ✓" : "Whole line →";
     $("parts-next").classList.toggle("ready", Boolean(good));
@@ -1298,6 +1303,7 @@ function bindControls() {
     else setPart(state.part == null ? 0 : null);
   });
   $("weak-practice").addEventListener("click", startDrill);
+  $("drill-close").addEventListener("click", () => !state.recorder && !state.busy && stopDrill());
   $("parts-prev").addEventListener("click", () => !state.recorder && !state.busy && (state.drill ? stepDrill(-1) : setPart(state.part - 1)));
   $("parts-next").addEventListener("click", () => !state.recorder && !state.busy && (state.drill ? stepDrill(1) : nextPart()));
   $("play-all").addEventListener("click", (e) => playBuffer(e.currentTarget, recordingBuffer));
