@@ -6,7 +6,7 @@ from bolibani.gurmukhi import normalize
 from bolibani.pronounce import pronounce_line
 from bolibani.scoring import WordResult, ends_mid_speech, pauses, score_log_probs
 
-CHARS = list("ਆਦਿਸਚੁਜੁਗਾਨਾਮਕਰਤਪੁਰਖਹੋਇਓਅੰਏੱਲਂੀਈਣੂ")
+CHARS = list("ਆਦਿਸਚੁਜੁਗਾਨਾਮਕਰਤਪੁਰਖਹੋਇਓਅੰਏੱਲਂੀਈਣੂਭਬੈ")
 
 
 class FakeModel:
@@ -178,6 +178,18 @@ def test_noise_symbols_do_not_count_as_heard(model):
 def test_same_sound_spellings_count_as_correct(model, expected, said):
     result = score_log_probs(model.emissions(said), pronounce_line(expected), model)
     assert statuses(result) == ["correct"] * len(result.words)
+
+
+@pytest.mark.parametrize("said", ["ਭੀ", "ਪੀ", "ਬੀ"])
+def test_bhabha_said_with_its_tone_as_p_or_b_is_correct(model, said):
+    result = score_log_probs(model.emissions(f"ਹੈ {said} ਸਚ"), pronounce_line("ਹੈ ਭੀ ਸਚੁ"), model)
+    assert statuses(result) == ["correct"] * 3
+    assert result.words[1].score == 100
+
+
+def test_p_word_still_needs_p(model):
+    result = score_log_probs(model.emissions("ਬੀ"), pronounce_line("ਪੀ"), model)
+    assert result.words[0].score < 100
 
 
 def test_one_wrong_sound_is_partial_credit(model):

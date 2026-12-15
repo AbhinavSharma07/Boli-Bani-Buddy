@@ -72,6 +72,7 @@ NASALS = "ੰਂ"
 NASAL_SOUNDS = "ੰਨਣਮ"
 DOUBLES_NEXT = "ਨਮਣਙਞ"
 NASAL_MARGIN = 3.0
+TONAL = {"ਭ": "ਪਬ"}
 
 
 class SoundMap:
@@ -84,6 +85,8 @@ class SoundMap:
                 self.groups.append(ids)
                 for i in ids:
                     self.canonical[i] = ids[0]
+        self.tonal = [(model.vocab[k], [model.vocab[c] for c in v if c in model.vocab])
+                      for k, v in TONAL.items() if k in model.vocab]
         self.silent = [model.vocab[c] for c in UNSCORED if c in model.vocab]
         if model.word_sep is not None:
             self.silent.append(model.word_sep)
@@ -97,6 +100,13 @@ class SoundMap:
         if self.silent:
             lp[:, blank] = np.logaddexp.reduce(log_probs[:, [blank, *self.silent]], axis=1)
             lp[:, self.silent] = -np.inf
+        return lp
+
+    def with_tones(self, log_probs):
+        lp = log_probs.copy()
+        for k, alts in self.tonal:
+            if alts:
+                lp[:, k] = np.logaddexp.reduce(log_probs[:, [k, *alts]], axis=1)
         return lp
 
 
@@ -129,9 +139,8 @@ def decode(ids, model):
     return " ".join("".join(c for c in chars if c == " " or _gurmukhi(c)).split())
 
 
-def _gop(log_probs, frames, token):
-    lp = log_probs[frames]
-    return float(np.mean(lp[:, token] - lp.max(axis=1)))
+def _gop(tone_lp, log_probs, frames, token):
+    return float(np.mean(np.minimum(tone_lp[frames, token] - log_probs[frames].max(axis=1), 0)))
 
 
 def _plan(words, model):
@@ -259,7 +268,8 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
         said = 0
     if said < len(words):
         targets, owner = _plan(words[:said], model)
-    frame_token, _ = ctc_viterbi(log_probs, targets, model.blank)
+    tone_lp = sound_map(model).with_tones(log_probs)
+    frame_token, _ = ctc_viterbi(tone_lp, targets, model.blank)
 
     token_frames = [np.flatnonzero(frame_token == k) for k in range(len(targets))]
     owner = np.array(owner)
@@ -275,7 +285,7 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
             continue
         first, last = token_frames[toks[0]], token_frames[toks[-1]]
         start, end = int(first[0]), int(last[-1]) + 1
-        score = int(round(np.mean([100 * np.exp(_gop(log_probs, token_frames[k], targets[k])) for k in toks])))
+        score = int(round(np.mean([100 * np.exp(_gop(tone_lp, log_probs, token_frames[k], targets[k])) for k in toks])))
 
         before = toks[0] - 1
         after = toks[-1] + 1
