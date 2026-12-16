@@ -76,6 +76,12 @@ spelling (ਲਾਇ → ਲਾਏ, ਸਚ → ਸੱਚ), so tippi/bindi count a
 ਿ/ੀ, ੁ/ੂ, ਇ/ਈ/ਏ, ਉ/ਊ/ਓ count as the same sound. A word's score is the average over its sounds,
 so one wrong sound gives partial credit.
 
+ਭ is said with its tone, close to ਪ or ਬ, and the speech model often writes it that way
+(Bhai Sahib's ਭੀ is heard as "ਪਿ"). So where ਭ is expected, a ਪ or ਬ sound also counts as correct.
+This applies only to ਭ, so ਪ and ਬ words are still checked strictly. The model cannot hear tone, so a
+flat ਪ passes too. ਘ, ਧ, ਝ and ਢ need no such rule: on Bhai Sahib's recitation the model hears them
+as written.
+
 Before scoring words, the recitation is checked against the line as a whole: the free
 transcription is compared with the expected sounds. Unrelated speech, another line, silence and
 noise are answered with "That didn't sound like this line" (score 0, no word marked correct by
