@@ -29,6 +29,7 @@
       </div>
       <button class="who" id="who" aria-label="Change student"></button>
       <div class="tools" role="group" aria-label="Display">
+        <button class="tool ui-lang" id="ui-lang"></button>
         <button class="tool" id="font-down" aria-label="Smaller text">A−</button>
         <button class="tool" id="font-up" aria-label="Larger text">A+</button>
         <button class="tool" id="theme" aria-label="Switch theme"></button>
@@ -40,9 +41,9 @@
     <nav class="sections" aria-label="Sections">
       <div class="bani-title" id="bani-title" hidden></div>
       <div class="pickers">
-        <label class="picker-label" for="bani-select">Bani</label>
+        <label class="picker-label" for="bani-select" data-t>Bani</label>
         <select id="bani-select"></select>
-        <label class="picker-label" for="tradition-select" title="Sohila and Rehras differ between traditions. Japji, Anand and Salok M9 are the same in all.">Version <span class="picker-hint">· which tradition you follow</span></label>
+        <label class="picker-label" for="tradition-select" title="Sohila and Rehras differ between traditions. Japji, Anand and Salok M9 are the same in all."><span data-t>Version</span> <span class="picker-hint" data-t>· which tradition you follow</span></label>
         <select id="tradition-select" title="Sohila and Rehras differ between traditions. Japji, Anand and Salok M9 are the same in all."></select>
       </div>
       <select id="section-select" aria-label="Section"></select>
@@ -52,13 +53,13 @@
     <main>
       <section class="welcome" id="welcome" hidden>
         <div class="welcome-head">
-          <h1>Learn to read Gurbani correctly</h1>
+          <h1 data-t>Learn to read Gurbani correctly</h1>
           <button class="welcome-close" id="welcome-close" aria-label="Close">✕</button>
         </div>
         <ol class="steps">
-          <li><span class="step-n">1</span><div><b>Listen and read</b>Tap Listen to hear the line. Words with a blue dotted underline are read differently from how they are written.</div></li>
-          <li><span class="step-n">2</span><div><b>Recite it</b>Tap the mic and recite the line aloud. It stops by itself when you finish.</div></li>
-          <li><span class="step-n">3</span><div><b>See your score</b>Green is correct, amber unclear, red wrong. Tap a red word to learn why and hear yourself.</div></li>
+          <li><span class="step-n">1</span><div><b data-t>Listen and read</b><span data-t>Tap Listen to hear the line. Words with a blue dotted underline are read differently from how they are written.</span></div></li>
+          <li><span class="step-n">2</span><div><b data-t>Recite it</b><span data-t>Tap the mic and recite the line aloud. It stops by itself when you finish.</span></div></li>
+          <li><span class="step-n">3</span><div><b data-t>See your score</b><span data-t>Green is correct, amber unclear, red wrong. Tap a red word to learn why and hear yourself.</span></div></li>
         </ol>
       </section>
 
@@ -71,11 +72,11 @@
       </div>
 
       <div class="toggles" role="group" aria-label="Display options">
-        <button class="chip" data-opt="hints" aria-pressed="true" title="Underline words that are read differently from how they are written">Hints</button>
-        <button class="chip" data-opt="vishraam" aria-pressed="true" title="Where to pause: a tall orange mark is a long pause (vishraam), a short light mark is a brief pause (yamki)">Vishraam</button>
-        <button class="chip" data-opt="roman" aria-pressed="true" title="How each word sounds, in English letters. aa = long a, ee = long i, (n) = nasal sound, capital T D N R = tongue curled back, dh/th = soft d/t">Pronunciation</button>
-        <button class="chip" data-opt="meaning" aria-pressed="false" title="English translation of the line">Meaning</button>
-        <button class="chip" data-opt="larivaar" aria-pressed="false" title="Show the line without spaces between words, as in the Guru Granth Sahib">Larivaar</button>
+        <button class="chip" data-opt="hints" aria-pressed="true" title="Underline words that are read differently from how they are written" data-t>Hints</button>
+        <button class="chip" data-opt="vishraam" aria-pressed="true" title="Where to pause: a tall orange mark is a long pause (vishraam), a short light mark is a brief pause (yamki)" data-t>Vishraam</button>
+        <button class="chip" data-opt="roman" aria-pressed="true" title="How each word sounds, in English letters. aa = long a, ee = long i, (n) = nasal sound, capital T D N R = tongue curled back, dh/th = soft d/t" data-t>Pronunciation</button>
+        <button class="chip" data-opt="meaning" aria-pressed="false" title="English translation of the line" data-t>Meaning</button>
+        <button class="chip" data-opt="larivaar" aria-pressed="false" title="Show the line without spaces between words, as in the Guru Granth Sahib" data-t>Larivaar</button>
       </div>
 
       <section class="card" id="line-card">
@@ -83,18 +84,18 @@
         <div class="listen-bar">
           <button class="listen" id="listen" aria-label="Listen to the correct pronunciation"></button>
           <button class="listen" id="listen-slow" aria-label="Listen slowly"></button>
-          <button class="listen parts-toggle" id="parts-toggle" aria-pressed="false" title="Learn the line one part at a time, between its pauses: listen to a part, repeat it, then move on">Learn in parts</button>
-          <span class="listen-note" id="listen-note">Computer voice · always confirm with a Giani</span>
+          <button class="listen parts-toggle" id="parts-toggle" aria-pressed="false" title="Learn the line one part at a time, between its pauses: listen to a part, repeat it, then move on"></button>
+          <span class="listen-note" id="listen-note"></span>
         </div>
         <div class="line" id="line" lang="pa"></div>
         <div class="parts-bar" id="parts-bar" hidden>
-          <button class="parts-step" id="parts-prev">← Previous part</button>
+          <button class="parts-step" id="parts-prev"></button>
           <span class="parts-label" id="parts-label"></span>
-          <button class="parts-step" id="parts-next">Next part →</button>
+          <button class="parts-step" id="parts-next"></button>
         </div>
         <div class="meaning" id="meaning" hidden>
           <div class="meaning-langs" role="group" aria-label="Meaning language">
-            <button class="lang" data-lang="en" aria-pressed="true">English</button>
+            <button class="lang" data-lang="en" aria-pressed="true" data-t>English</button>
             <button class="lang" data-lang="pa" aria-pressed="false" lang="pa">ਪੰਜਾਬੀ</button>
           </div>
           <p class="meaning-text" id="meaning-text"></p>
@@ -109,9 +110,9 @@
           <span class="record-icon" id="record-icon" aria-hidden="true"></span>
         </button>
         <button class="nav-btn" id="next" aria-label="Next line">→</button>
-        <button class="cancel-rec" id="cancel-rec" hidden aria-label="Cancel recording">✕ Cancel</button>
+        <button class="cancel-rec" id="cancel-rec" hidden aria-label="Cancel recording" data-t>✕ Cancel</button>
       </div>
-      <div class="record-hint" id="record-hint">Tap to start, recite the line, tap again to finish</div>
+      <div class="record-hint" id="record-hint"></div>
       <div class="voice" id="voice" hidden></div>
       <div class="time-bar" id="time-bar" hidden><span></span></div>
       <canvas class="wave" id="wave" width="480" height="56" aria-hidden="true"></canvas>
@@ -129,13 +130,13 @@
           <div class="verdict-sub" id="verdict-sub"></div>
           <p class="pause-note" id="pause-note" hidden></p>
           <div class="legend">
-            <span class="dot correct"></span>correct
-            <span class="dot unclear"></span>unclear
-            <span class="dot wrong"></span>wrong
-            <span class="dot missed"></span>missed
+            <span class="dot correct"></span><span data-t>correct</span>
+            <span class="dot unclear"></span><span data-t>unclear</span>
+            <span class="dot wrong"></span><span data-t>wrong</span>
+            <span class="dot missed"></span><span data-t>missed</span>
           </div>
         </div>
-        <button class="play play-all" id="play-all">▶ Hear full recording</button>
+        <button class="play play-all" id="play-all" data-t>▶ Hear full recording</button>
       </section>
 
       <section class="detail" id="detail" hidden></section>
@@ -147,9 +148,9 @@
       </section>
 
       <section class="weak" id="weak" aria-labelledby="weak-title" hidden>
-        <h2 class="pauri-title weak-title" id="weak-title">Words to practise</h2>
-        <p class="weak-sub">Words you got wrong last time. They leave this list once you say them correctly.</p>
-        <button class="weak-practice" id="weak-practice">Practise these words</button>
+        <h2 class="pauri-title weak-title" id="weak-title"></h2>
+        <p class="weak-sub" data-t>Words you got wrong last time. They leave this list once you say them correctly.</p>
+        <button class="weak-practice" id="weak-practice"></button>
         <div class="weak-list" id="weak-list"></div>
       </section>
     </main>
@@ -158,19 +159,20 @@
   <dialog class="picker" id="picker" aria-labelledby="picker-title">
     <div class="picker-body">
     <button type="button" class="picker-close" id="picker-close" aria-label="Close">✕</button>
-    <h2 id="picker-title">Who is practising?</h2>
-    <p class="picker-sub">Scores, streaks and words to practise are saved under your name.</p>
+    <button type="button" class="picker-lang" id="picker-lang"></button>
+    <h2 id="picker-title" data-t>Who is practising?</h2>
+    <p class="picker-sub" data-t>Scores, streaks and words to practise are saved under your name.</p>
     <div class="picker-list" id="picker-list"></div>
     <form class="picker-add" id="picker-form">
       <input id="picker-name" placeholder="Add your name" maxlength="40" autocomplete="off" aria-label="Your name">
-      <button type="submit">Add</button>
+      <button type="submit" data-t>Add</button>
     </form>
     <div class="picker-error" id="picker-error" role="alert" hidden></div>
-    <button type="button" class="picker-skip" id="picker-skip">Practise without saving</button>
+    <button type="button" class="picker-skip" id="picker-skip" data-t>Practise without saving</button>
     </div>
   </dialog>
 
-  <footer class="foot">Gurbani text, transliteration and translation from <a href="https://banidb.com" target="_blank" rel="noopener">BaniDB</a>. A practice aid; learn Santhya from a Giani.</footer>
+  <footer class="foot" data-t-html="footer">Gurbani text, transliteration and translation from <a href="https://banidb.com" target="_blank" rel="noopener">BaniDB</a>. A practice aid; learn Santhya from a Giani.</footer>
 
   <script src="app.js" type="module"></script>
 </body>
