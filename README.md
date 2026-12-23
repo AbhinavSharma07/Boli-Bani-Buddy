@@ -82,6 +82,14 @@ This applies only to ਭ, so ਪ and ਬ words are still checked strictly. The m
 flat ਪ passes too. ਘ, ਧ, ਝ and ਢ need no such rule: on Bhai Sahib's recitation the model hears them
 as written.
 
+A ਹ at the end of a word is soft, and the model often misses it (Bhai Sahib's ਖੇਹ is heard as "ਖੇ").
+If it is not heard, it is left out of the word's score, unless another consonant was said in its place
+(ਖੇਤ for ਖੇਹ still loses marks). A student who drops the ਹ completely therefore passes too.
+
+ਹੋਹਿ and ਪੋਹਿ are accepted with or without a light sound at the end (`EITHER_READING`). The rule says
+the sihari is silent, but the model hears a vowel there in Bhai Sahib's recitation. This is temporary,
+until a Giani confirms the reading.
+
 Before scoring words, the recitation is checked against the line as a whole: the free
 transcription is compared with the expected sounds. Unrelated speech, another line, silence and
 noise are answered with "That didn't sound like this line" (score 0, no word marked correct by

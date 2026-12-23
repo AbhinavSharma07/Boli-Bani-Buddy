@@ -192,6 +192,33 @@ def test_p_word_still_needs_p(model):
     assert result.words[0].score < 100
 
 
+@pytest.mark.parametrize("said", ["ਮੋਹ", "ਮੋ"])
+def test_unheard_soft_final_haha_is_not_marked_down(model, said):
+    result = score_log_probs(model.emissions(f"ਸਚ {said} ਨਾਮ"), pronounce_line("ਸਚੁ ਮੋਹੁ ਨਾਮੁ"), model)
+    assert statuses(result) == ["correct"] * 3
+    assert result.words[1].score == 100
+
+
+@pytest.mark.parametrize("expected, said", [("ਮੋਹੁ", "ਮੋਤ"), ("ਮੋਹੁ", "ਤੋ"), ("ਹੋਇ", "ਓਇ"), ("ਨਾਮੁ", "ਨਾ")])
+def test_other_missing_or_changed_sounds_still_lose_marks(model, expected, said):
+    result = score_log_probs(model.emissions(f"ਸਚ {said} ਪੁਰਖ"), pronounce_line(f"ਸਚੁ {expected} ਪੁਰਖੁ"), model)
+    assert result.words[1].score < 80
+
+
+@pytest.mark.parametrize("word", ["ਹੋਹਿ", "ਪੋਹਿ"])
+@pytest.mark.parametrize("ending", ["ਹ", "ਹਿ"])
+def test_hohi_and_pohi_are_accepted_with_or_without_the_sihari(model, word, ending):
+    result = score_log_probs(model.emissions(f"ਸਚ {word[:2]}{ending} ਨਾਮ"), pronounce_line(f"ਸਚੁ {word} ਨਾਮੁ"), model)
+    assert statuses(result) == ["correct"] * 3
+    assert result.words[1].score == 100
+    assert result.words[1].issue is None
+
+
+def test_other_silent_siharis_are_still_flagged(model):
+    result = score_log_probs(model.emissions("ਸਚ ਮੋਹਿ ਨਾਮ"), pronounce_line("ਸਚੁ ਮੋਹਿ ਨਾਮੁ"), model)
+    assert result.words[1].issue == "silent_sihari_haha"
+
+
 def test_one_wrong_sound_is_partial_credit(model):
     result = score_log_probs(model.emissions("ਕਰਤਾ"), pronounce_line("ਕਰਤਾ"), model)
     partial = score_log_probs(model.emissions("ਕਰਦਾ"), pronounce_line("ਕਰਤਾ"), model)

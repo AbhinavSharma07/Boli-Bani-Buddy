@@ -73,6 +73,8 @@ NASAL_SOUNDS = "ੰਨਣਮ"
 DOUBLES_NEXT = "ਨਮਣਙਞ"
 NASAL_MARGIN = 3.0
 TONAL = {"ਭ": "ਪਬ"}
+SOFT_FINAL = "ਹ"
+EITHER_READING = frozenset(normalize(w) for w in ("ਹੋਹਿ", "ਪੋਹਿ"))
 
 
 class SoundMap:
@@ -143,6 +145,16 @@ def _gop(tone_lp, log_probs, frames, token):
     return float(np.mean(np.minimum(tone_lp[frames, token] - log_probs[frames].max(axis=1), 0)))
 
 
+def _last_consonant(ids, model):
+    chars = [model.id_to_char.get(int(i), "") for i in ids]
+    return next((c for c in reversed(chars) if "\u0a15" <= c <= "\u0a39" or "\u0a59" <= c <= "\u0a5e"), None)
+
+
+def _soft_final_unheard(word, targets, heard_ids, model):
+    return (word.spoken.endswith(SOFT_FINAL) and len(targets) > 1 and len(heard_ids) > 0
+            and _last_consonant(heard_ids, model) == _last_consonant(targets[:-1], model))
+
+
 def _plan(words, model):
     targets, owner = [], []
     for i, w in enumerate(words):
@@ -164,6 +176,15 @@ def _prefers_written(word, log_probs, region, model):
     except AlignmentError:
         return False
     return ll_written - ll_spoken > WRITTEN_FORM_MARGIN
+
+
+def _written_score(word, tone_lp, log_probs, region, model):
+    written = encode(word.text, model)
+    frame_token, _ = ctc_viterbi(tone_lp[region], written, model.blank)
+    return int(round(np.mean([
+        100 * np.exp(_gop(tone_lp[region], log_probs[region], np.flatnonzero(frame_token == k), token))
+        for k, token in enumerate(written)
+    ])))
 
 
 def _nasal_marks(spoken):
@@ -285,7 +306,8 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
             continue
         first, last = token_frames[toks[0]], token_frames[toks[-1]]
         start, end = int(first[0]), int(last[-1]) + 1
-        score = int(round(np.mean([100 * np.exp(_gop(tone_lp, log_probs, token_frames[k], targets[k])) for k in toks])))
+        sounds = [100 * np.exp(_gop(tone_lp, log_probs, token_frames[k], targets[k])) for k in toks]
+        score = int(round(np.mean(sounds)))
 
         before = toks[0] - 1
         after = toks[-1] + 1
@@ -299,11 +321,17 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
         if heard_ids and after < len(targets) and heard_ids[-1] == targets[after] != targets[toks[-1]]:
             heard_ids = heard_ids[:-1]
         heard = decode(heard_ids, model)
+        if _soft_final_unheard(w, [targets[k] for k in toks], heard_ids, model):
+            score = max(score, int(round(np.mean(sounds[:-1]))))
 
         issue = None
+        read_as_written = _prefers_written(w, log_probs, region, model)
+        if read_as_written and w.text in EITHER_READING:
+            score = max(score, _written_score(w, tone_lp, log_probs, region, model))
+            read_as_written = False
         if score < UNCLEAR and len(heard_ids) < len(toks) * MISSED_HEARD_RATIO:
             status = "missed"
-        elif _prefers_written(w, log_probs, region, model):
+        elif read_as_written:
             status, issue = "wrong", w.rules[0]
             score = min(score, UNCLEAR - 1)
         elif score >= UNCLEAR and _drops_nasal(w, log_probs, region, model):
