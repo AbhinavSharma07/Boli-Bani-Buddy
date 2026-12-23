@@ -156,6 +156,9 @@ recording you have permission to use, and ask the reciter before the app goes pu
 python -m bolibani.server
 ```
 
+On Windows, double-click `start.bat` instead: it starts the server and opens the browser when it is
+ready. Close its window to stop the server.
+
 Open http://127.0.0.1:8000. Choose your name, pick a Bani and a pauri or shabad, tap the mic and
 recite the line; recording stops by itself when you finish.
 Each word turns green, amber, red or grey. Tap a word to see how it is read, the rule behind it,
@@ -195,6 +198,11 @@ time. Each word is practised inside its phrase: the phrase plays in the reciter'
 word outlined, the student says the phrase, and the word leaves the list once it is heard correctly.
 Tapping the word plays it alone. Single words are not checked on their own because the speech model
 recognises a lone word poorly: only 8 of 30 words spoken alone passed, against 94% of phrases.
+
+The ਪੰ / EN button at the top (also in the "Who is practising?" box) switches all screens, hints,
+results, word tips and pronunciation rules to Punjabi. The choice is remembered, and a browser set to
+Punjabi starts in Punjabi. The Punjabi text is in [web/strings.js](web/strings.js); the English text
+is its own key, so a missing translation falls back to English.
 
 For a public server, start it with `--private`: each browser then sees only the students it added,
 instead of everyone's names. Uploads are limited to 10 MB and 60 seconds (checked from the file

@@ -600,7 +600,11 @@ main { padding: 24px 32px 40px; min-width: 0; }
   font-size: 16px;
 }
 .picker-close:hover { background: var(--surface-2); color: var(--ink); }
-.picker h2 { padding-right: 40px; }
+.picker h2 { padding-right: 130px; }
+.picker-lang { position: absolute; top: 16px; right: 56px; height: 30px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font-size: 13px; font-weight: 600; }
+.picker-lang:hover { background: var(--surface-2); }
+html:lang(pa) { --ui: "Inter", "Noto Sans Gurmukhi", "Raavi", system-ui, -apple-system, "Segoe UI", sans-serif; }
+.ui-lang:lang(pa), .picker-lang:lang(pa) { font-family: var(--gurmukhi); }
 .picker::backdrop { background: rgb(20 22 28 / .55); }
 .picker h2 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
 .picker-sub { margin: 4px 0 16px; color: var(--ink-2); font-size: 13px; }

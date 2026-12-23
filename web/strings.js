@@ -134,6 +134,7 @@ export const PA = {
   "The computer voice can't say this line correctly yet. Ask your Giani.":
     "ਕੰਪਿਊਟਰ ਦੀ ਆਵਾਜ਼ ਹਾਲੇ ਇਹ ਪੰਗਤੀ ਸਹੀ ਨਹੀਂ ਬੋਲ ਸਕਦੀ। ਆਪਣੇ ਗਿਆਨੀ ਜੀ ਤੋਂ ਸੁਣੋ।",
   "Recited by {name}": "ਪਾਠ: {name}",
+  "Bhai Manpreet Singh Ji Kanpuri": "ਭਾਈ ਮਨਪ੍ਰੀਤ ਸਿੰਘ ਜੀ ਕਾਨਪੁਰੀ",
   "Computer voice · always confirm with a Giani": "ਕੰਪਿਊਟਰ ਦੀ ਆਵਾਜ਼ · ਗਿਆਨੀ ਜੀ ਤੋਂ ਜ਼ਰੂਰ ਪੱਕਾ ਕਰੋ",
   "{count} words": "{count} ਸ਼ਬਦ",
   "Computer voice skips {words} (it can't say it correctly yet). Ask your Giani for this word.":

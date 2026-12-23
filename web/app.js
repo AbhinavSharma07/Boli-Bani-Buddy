@@ -1,3 +1,5 @@
+import { NOTES_PA, PA, PA_HTML, RULES_PA } from "./strings.js";
+
 const $ = (id) => document.getElementById(id);
 const MIN_SECONDS = 8;
 const MAX_SECONDS = 40;
@@ -84,13 +86,35 @@ function el(tag, attrs = {}, ...children) {
   return node;
 }
 
+const uiLang = () => (state.prefs.uiLang === "pa" ? "pa" : "en");
+const pick = (key) => (uiLang() === "pa" && PA[key]) || key;
+
+function t(key, vars = {}) {
+  return pick(key).replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ""));
+}
+
+function tn(key, vars = {}) {
+  return pick(key).split(/(\{\w+\})/).filter(Boolean).flatMap((p) => {
+    const m = p.match(/^\{(\w+)\}$/);
+    return m ? vars[m[1]] ?? "" : p;
+  });
+}
+
+function secTitle(s) {
+  const m = s.title.match(/^Pauri (\d+)$/);
+  return m ? t("Pauri {n}", { n: m[1] }) : t(s.title);
+}
+
+const ruleText = (rule) => (uiLang() === "pa" && RULES_PA[rule]) || state.rules[rule] || "";
+const noteText = (w) => (w.note ? (uiLang() === "pa" && NOTES_PA[w.note]) || w.note : "");
+
 const OFFLINE = "Can't reach the Boli-Bani-Buddy server. Check that it is running, then try again.";
 
 async function request(path, options) {
   try {
     return await fetch(path, options);
   } catch {
-    throw new Error(OFFLINE);
+    throw new Error(t(OFFLINE));
   }
 }
 
@@ -98,7 +122,7 @@ async function api(path, options) {
   const res = await request(path, options);
   const body = await res.json().catch(() => ({}));
   if (!res.ok) {
-    const detail = typeof body.detail === "string" ? body.detail : "Something went wrong. Please try again.";
+    const detail = typeof body.detail === "string" ? body.detail : t("Something went wrong. Please try again.");
     throw new Error(detail);
   }
   return body;
@@ -227,7 +251,7 @@ async function playBuffer(button, getBuffer, { start = 0, end = null, onTick = n
   const to = end == null ? buffer.duration : Math.min(buffer.duration, end + 0.15);
   player.src = src;
   player.onTick = onTick;
-  button.innerHTML = `${ICONS.square} Stop`;
+  button.innerHTML = `${ICONS.square} ${t("Stop")}`;
   button.classList.add("playing");
   src.onended = stopPlayback;
   const began = ctx.currentTime;
@@ -257,7 +281,7 @@ function voiceBuffer(params) {
   return async (ctx) => {
     if (!voiceCache.has(url)) {
       const res = await request(url);
-      if (!res.ok) throw new Error("Could not load the pronunciation audio.");
+      if (!res.ok) throw new Error(t("Could not load the pronunciation audio."));
       voiceCache.set(url, await ctx.decodeAudioData(await res.arrayBuffer()));
     }
     return voiceCache.get(url);
@@ -355,7 +379,7 @@ function showDrillWord() {
   const [sec, idx] = findLine(w.line_id);
   goTo(sec, idx, { keepDrill: true });
   state.selected = w.index;
-  setHint(`Listen, then say this phrase. Take care with ${w.text}`);
+  setHint("Listen, then say this phrase. Take care with {word}", { word: w.text });
   renderLine();
   $("line-card").scrollIntoView({ behavior: "smooth", block: "center" });
 }
@@ -379,8 +403,9 @@ function stepDrill(delta) {
     return;
   }
   const right = d.right.size;
-  stopDrill(`Practice finished: ${right} of ${d.words.length} word${d.words.length === 1 ? "" : "s"} now correct.`
-    + (right < d.words.length ? " The others stay in your list for next time." : " Shabaash!"));
+  const total = d.words.length;
+  stopDrill(() => t(`Practice finished: {right} of {total} word${total === 1 ? "" : "s"} now correct.`, { right, total })
+    + t(right < total ? " The others stay in your list for next time." : " Shabaash!"));
 }
 
 function resultWord(i) {
@@ -466,11 +491,12 @@ function drawWave() {
 }
 
 function setRecordUI(mode) {
+  state.recMode = mode;
   const btn = $("record");
   btn.classList.toggle("recording", mode === "recording");
   btn.classList.toggle("busy", mode === "busy");
   $("record-icon").innerHTML = mode === "recording" ? ICONS.stop : ICONS.mic;
-  btn.setAttribute("aria-label", { recording: "Stop and check", busy: "Checking" }[mode] || "Start reciting");
+  btn.setAttribute("aria-label", t({ recording: "Stop and check", busy: "Checking" }[mode] || "Start reciting"));
   const recording = mode === "recording";
   $("cancel-rec").hidden = !recording;
   $("prev").hidden = recording;
@@ -486,19 +512,20 @@ function setVoice(started) {
   const now = Date.now();
   if (now - state.lastVoice < 600) {
     voice.className = "voice hearing";
-    voice.textContent = "Hearing you";
+    voice.textContent = t("Hearing you");
     voice.hidden = false;
   } else if (now - Math.max(started, state.lastVoice) > SILENCE_WARN_MS) {
     voice.className = "voice quiet";
-    voice.textContent = "Can't hear you. Speak a little louder or check your microphone";
+    voice.textContent = t("Can't hear you. Speak a little louder or check your microphone");
     voice.hidden = false;
   } else {
     voice.hidden = true;
   }
 }
 
-function setHint(text) {
-  $("record-hint").textContent = text;
+function setHint(key, vars) {
+  state.hint = typeof key === "function" ? key : () => t(key, vars);
+  $("record-hint").textContent = state.hint();
 }
 
 function showError(message) {
@@ -508,30 +535,32 @@ function showError(message) {
 
 function verdict(result) {
   const what = result.first == null ? "line" : "part";
+  const say = (key, vars) => t(key.replaceAll("{what}", what), vars);
   if (result.off_target && result.too_little) {
-    return ["We only heard a little.", `Recite the whole ${what} clearly, from the first word to the last.`];
+    return [t("We only heard a little."), say("Recite the whole {what} clearly, from the first word to the last.")];
   }
   if (result.off_target) {
-    return [`That didn't sound like this ${what}.`, `Tap Listen to hear it, then recite this ${what} from the start.`];
+    return [say("That didn't sound like this {what}."), say("Tap Listen to hear it, then recite this {what} from the start.")];
   }
   const n = result.words.filter((w) => w.score != null).length;
   const good = result.words.filter((w) => w.status === "correct").length;
-  const cut = result.cut_off ? ". The recording stopped before you finished, so the last word was not checked. Tap a moment after the last word." : "";
+  const cut = result.cut_off ? t(". The recording stopped before you finished, so the last word was not checked. Tap a moment after the last word.") : "";
   const close = result.words.filter((w) => w.status === "correct" && w.score < CLEAR).length;
-  const clearer = close ? ` · ${close} could be clearer` : "";
-  const sub = `${good} of ${n} words correct${clearer}${cut}`;
-  if (result.partial) return [`You recited only part of the ${what}.`, `${sub}. Recite the whole ${what}, up to the end.`];
-  if (result.score >= 85) return ["Shabaash! Very well recited.", sub];
-  if (result.score >= 60) return ["Good. Look at the highlighted words.", sub];
-  return ["Keep practising. Tap a red word to see why.", sub];
+  const clearer = close ? t(" · {count} could be clearer", { count: close }) : "";
+  const sub = t("{good} of {total} words correct", { good, total: n }) + clearer + cut;
+  if (result.partial) return [say("You recited only part of the {what}."), say("{sub}. Recite the whole {what}, up to the end.", { sub })];
+  if (result.score >= 85) return [t("Shabaash! Very well recited."), sub];
+  if (result.score >= 60) return [t("Good. Look at the highlighted words."), sub];
+  return [t("Keep practising. Tap a red word to see why."), sub];
 }
 
 function sectionStats(s) {
   const ids = s.lines.map((l) => l.id).filter((id) => id in state.best);
   const best = ids.length ? Math.round(ids.reduce((a, id) => a + state.best[id], 0) / ids.length) : null;
   const tip = best == null
-    ? "Not practised yet"
-    : `Best score ${best}${ids.length > 1 ? " (average of your best on each line)" : ""} · ${ids.length} of ${s.lines.length} line${s.lines.length === 1 ? "" : "s"} practised`;
+    ? t("Not practised yet")
+    : t("Best score {best}", { best }) + (ids.length > 1 ? t(" (average of your best on each line)") : "")
+      + t(` · {done} of {total} line${s.lines.length === 1 ? "" : "s"} practised`, { done: ids.length, total: s.lines.length });
   return { best, done: ids.length / s.lines.length, tip };
 }
 
@@ -544,7 +573,7 @@ function renderSections() {
     const { best, done, tip } = sectionStats(s);
     list.append(el("li", {},
       el("button", { "aria-current": i === state.sec ? "true" : "false", title: tip, onclick: () => goTo(i, 0) },
-        el("span", { class: "sec-title" }, s.title),
+        el("span", { class: "sec-title" }, secTitle(s)),
         s.heading ? el("span", { class: "sec-heading" }, s.heading) : null,
         el("span", { class: "sec-best", style: best == null ? "" : `color: ${bandColor(best)}` }, best == null ? "" : String(best)),
         done ? el("span", { class: "sec-bar" }, el("span", { style: `width:${Math.round(done * 100)}%` })) : null,
@@ -552,7 +581,7 @@ function renderSections() {
     ));
     const good = s.lines.filter((l) => state.best[l.id] != null && band(state.best[l.id]) === "good").length;
     const progress = !done ? "" : good === s.lines.length ? " ✓" : ` · ${good}/${s.lines.length}`;
-    select.append(el("option", { value: i, selected: i === state.sec }, s.title + progress));
+    select.append(el("option", { value: i, selected: i === state.sec }, secTitle(s) + progress));
   });
 }
 
@@ -560,8 +589,8 @@ function renderDots() {
   const lines = section().lines;
   const best = state.best[line().id];
   const done = lines.filter((l) => state.best[l.id] != null && band(state.best[l.id]) === "good").length;
-  const parts = lines.length > 1 ? [`${done} of ${lines.length} done`] : [];
-  if (best != null) parts.push(`${lines.length > 1 ? "best" : "Best"} ${best}`);
+  const parts = lines.length > 1 ? [t("{done} of {total} done", { done, total: lines.length })] : [];
+  if (best != null) parts.push(t(lines.length > 1 ? "best {best}" : "Best {best}", { best }));
   $("dots-label").textContent = parts.join(" · ");
   $("dots").hidden = lines.length < 2;
   $("dots").replaceChildren(...lines.map((l, i) => {
@@ -569,8 +598,8 @@ function renderDots() {
     return el("button", {
       class: `ldot ${best == null ? "" : band(best)}`,
       "aria-current": i === state.idx ? "true" : "false",
-      "aria-label": `Line ${i + 1}${best == null ? "" : `, best ${best}`}`,
-      title: `Line ${i + 1}${best == null ? "" : ` · best ${best}`}`,
+      "aria-label": t("Line {n}", { n: i + 1 }) + (best == null ? "" : t(", best {best}", { best })),
+      title: t("Line {n}", { n: i + 1 }) + (best == null ? "" : t(" · best {best}", { best })),
       onclick: () => goTo(state.sec, i),
     });
   }));
@@ -578,7 +607,7 @@ function renderDots() {
 
 function renderPauri() {
   const s = section();
-  $("pauri-title").replaceChildren("All lines · ", el("span", {}, s.title));
+  $("pauri-title").replaceChildren(t("All lines · "), el("span", {}, secTitle(s)));
   $("pauri-lines").replaceChildren(...s.lines.map((l, i) => {
     const best = state.best[l.id];
     return el("li", {},
@@ -595,8 +624,8 @@ function renderLine() {
   const l = line();
   const s = section();
   $("crumbs").replaceChildren(
-    `Ang ${l.ang} · `, el("b", {}, s.title), s.heading ? ` · ${s.heading}` : "",
-    ` · line ${state.idx + 1} of ${s.lines.length}`,
+    t("Ang {ang} · ", { ang: l.ang }), el("b", {}, secTitle(s)), s.heading ? ` · ${s.heading}` : "",
+    t(" · line {n} of {total}", { n: state.idx + 1, total: s.lines.length }),
   );
 
   const box = $("line");
@@ -613,9 +642,9 @@ function renderLine() {
     const type = marks[i] || (p && p.type);
     if (!type && !(p && p.type == null)) return null;
     const how = !p ? "" : p.type == null ? "wrong" : p.paused ? "done" : "skipped";
-    const name = type === "y" ? "Short pause (yamki)" : "Long pause (vishraam)";
-    const title = how === "wrong" ? "You stopped here, in the middle of a phrase"
-      : how === "done" ? `${name}: you paused here` : how === "skipped" ? `${name}: try pausing here` : name;
+    const name = t(type === "y" ? "Short pause (yamki)" : "Long pause (vishraam)");
+    const title = how === "wrong" ? t("You stopped here, in the middle of a phrase")
+      : how === "done" ? t("{name}: you paused here", { name }) : how === "skipped" ? t("{name}: try pausing here", { name }) : name;
     return el("span", { class: `pause ${type || "stop"} ${how}`.trim(), title, "aria-label": title });
   };
 
@@ -649,7 +678,7 @@ function renderLine() {
       if (mark) box.append(mark);
     });
   }
-  const chosen = state.prefs.meaningLang === "pa" ? "pa" : "en";
+  const chosen = (state.prefs.meaningLang || uiLang()) === "pa" ? "pa" : "en";
   const lang = chosen === "pa" && l.translation_pa ? "pa" : "en";
   const meaning = lang === "pa" ? l.translation_pa : l.translation;
   $("meaning").hidden = !state.opts.meaning || !meaning;
@@ -657,7 +686,7 @@ function renderLine() {
   $("meaning-text").lang = lang;
   $("meaning-credit").textContent = lang === "pa"
     ? "ਅਰਥ: ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦਰਪਣ"
-    : "Translation: Dr. Sant Singh Khalsa";
+    : t("Translation: Dr. Sant Singh Khalsa");
   document.querySelectorAll(".lang").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === chosen)));
   const [voiceNormal, voiceSlow] = l.voice || [false, false];
   const someWords = (s) => l.words.some((w) => (w.voice || [])[s]);
@@ -665,24 +694,27 @@ function renderLine() {
   const canSlow = voiceSlow || someWords(1);
   $("listen").hidden = !canNormal;
   $("listen-slow").hidden = !canSlow;
-  if (player.button !== $("listen")) $("listen").innerHTML = `${ICONS.speaker} ${voiceNormal ? "Listen" : "Listen word by word"}`;
+  if (player.button !== $("listen")) $("listen").innerHTML = `${ICONS.speaker} ${t(voiceNormal ? "Listen" : "Listen word by word")}`;
+  if (player.button !== $("listen-slow")) $("listen-slow").innerHTML = `${ICONS.slow} ${t("Slowly")}`;
   const silent = voiceNormal ? [] : l.words.filter((w) => !(w.voice || [])[0]).map((w) => w.text);
-  const named = silent.length <= 3 ? silent.join(", ") : `${silent.length} words`;
+  const named = silent.length <= 3 ? silent.join(", ") : t("{count} words", { count: silent.length });
   $("listen-note").replaceChildren(!canNormal && !canSlow
-    ? "The computer voice can't say this line correctly yet. Ask your Giani."
+    ? t("The computer voice can't say this line correctly yet. Ask your Giani.")
     : l.recited_by
-      ? `Recited by ${l.recited_by}`
+      ? t("Recited by {name}", { name: t(l.recited_by) })
       : voiceNormal
-      ? "Computer voice · always confirm with a Giani"
-      : el("span", {}, "Computer voice skips ", el("b", { lang: "pa" }, named),
-          ` (it can't say ${silent.length === 1 ? "it" : "them"} correctly yet). Ask your Giani for ${silent.length === 1 ? "this word" : "these words"}.`));
+      ? t("Computer voice · always confirm with a Giani")
+      : el("span", {}, ...tn(silent.length === 1
+          ? "Computer voice skips {words} (it can't say it correctly yet). Ask your Giani for this word."
+          : "Computer voice skips {words} (it can't say them correctly yet). Ask your Giani for these words.",
+        { words: el("b", { lang: "pa" }, named) })));
 
   const parts = phrasesOf(l);
   const drill = state.drill;
   $("parts-toggle").hidden = Boolean(drill) || parts.length < 2 || !canNormal;
   $("drill-close").hidden = !drill;
   $("parts-toggle").setAttribute("aria-pressed", String(Boolean(part)));
-  $("parts-toggle").textContent = part ? "Whole line" : "Learn in parts";
+  $("parts-toggle").textContent = t(part ? "Whole line" : "Learn in parts");
   $("parts-bar").hidden = !part;
   if (part) {
     const target = drill && drill.words[drill.i];
@@ -690,11 +722,11 @@ function renderLine() {
       && (target ? resultWord(target.index)?.status === "correct" : state.result.score >= 60);
     const [at, count] = drill ? [drill.i, drill.words.length] : [state.part, parts.length];
     $("parts-label").replaceChildren(...(drill
-      ? [el("b", { lang: "pa" }, target.text), ` · ${at + 1} of ${count} to practise`]
-      : [`Part ${at + 1} of ${count}`]));
-    $("parts-prev").textContent = drill ? "← Back" : "← Previous part";
+      ? tn("{word} · {n} of {total} to practise", { word: el("b", { lang: "pa" }, target.text), n: at + 1, total: count })
+      : [t("Part {n} of {total}", { n: at + 1, total: count })]));
+    $("parts-prev").textContent = t(drill ? "← Back" : "← Previous part");
     $("parts-prev").disabled = at === 0;
-    $("parts-next").textContent = at < count - 1 ? (drill ? "Next word →" : "Next part →") : drill ? "Finish ✓" : "Whole line →";
+    $("parts-next").textContent = t(at < count - 1 ? (drill ? "Next word →" : "Next part →") : drill ? "Finish ✓" : "Whole line →");
     $("parts-next").classList.toggle("ready", Boolean(good));
   }
 
@@ -750,9 +782,9 @@ function renderPauseNote(r) {
   const skipped = marked.filter((p) => !p.paused);
   const wrong = ps.filter((p) => p.type == null);
   const parts = [];
-  if (marked.length) parts.push(`Vishraam: paused at ${marked.length - skipped.length} of ${marked.length}`);
-  if (skipped.length) parts.push(el("span", {}, "try a short pause after ", ...named(skipped)));
-  if (wrong.length) parts.push(el("span", { class: "wrong" }, "avoid stopping after ", ...named(wrong), " (it breaks the phrase)"));
+  if (marked.length) parts.push(t("Vishraam: paused at {done} of {total}", { done: marked.length - skipped.length, total: marked.length }));
+  if (skipped.length) parts.push(el("span", {}, ...tn("try a short pause after {words}", { words: named(skipped) })));
+  if (wrong.length) parts.push(el("span", { class: "wrong" }, ...tn("avoid stopping after {words} (it breaks the phrase)", { words: named(wrong) })));
   note.hidden = !parts.length;
   note.replaceChildren(...parts.flatMap((p, k) => [k ? " · " : "", p]));
 }
@@ -770,46 +802,46 @@ function renderDetail() {
     el("div", { class: "detail-head" },
       el("span", { class: "detail-word", lang: "pa" }, w.text),
       w.spoken !== w.text
-        ? el("span", { class: "detail-spoken" }, "Read as ", el("b", { lang: "pa" }, w.spoken), w.roman ? ` (${w.roman})` : "")
+        ? el("span", { class: "detail-spoken" }, ...tn("Read as {word}", { word: el("b", { lang: "pa" }, w.spoken) }), w.roman ? ` (${w.roman})` : "")
         : el("span", { class: "detail-spoken" }, w.roman || ""),
       r && r.score != null
         ? (r.status === "correct" && r.score < CLEAR
-          ? el("span", { class: "badge unclear" }, `almost right · ${r.score}`)
-          : el("span", { class: `badge ${r.status}` }, `${r.status} · ${r.score}`))
+          ? el("span", { class: "badge unclear" }, t("almost right · {score}", { score: r.score }))
+          : el("span", { class: `badge ${r.status}` }, `${t(r.status)} · ${r.score}`))
         : null,
-      r && r.status === "cut" ? el("span", { class: "badge cut" }, "not finished") : null,
+      r && r.status === "cut" ? el("span", { class: "badge cut" }, t("not finished")) : null,
     ),
   ];
-  if (r && r.tip) parts.push(el("p", {}, el("b", {}, "Tip: "), r.tip));
+  if (r && r.tip) parts.push(el("p", {}, el("b", {}, t("Tip: ")), tipText(w, r)));
   const mark = Object.fromEntries(line().visraam || [])[i];
-  if (mark) parts.push(el("p", {}, mark === "y" ? "Pause briefly after this word (yamki)." : "Pause after this word (vishraam)."));
-  if (!(r && r.issue)) for (const rule of w.rules) parts.push(el("p", {}, w.note || state.rules[rule] || ""));
-  if (r && r.heard && r.status !== "correct" && r.status !== "cut") parts.push(el("p", {}, "Heard: ", el("span", { lang: "pa" }, r.heard)));
-  if (parts.length === 1 && !w.rules.length) parts.push(el("p", {}, "Read this word as it is written."));
+  if (mark) parts.push(el("p", {}, t(mark === "y" ? "Pause briefly after this word (yamki)." : "Pause after this word (vishraam).")));
+  if (!(r && r.issue)) for (const rule of w.rules) parts.push(el("p", {}, noteText(w) || ruleText(rule)));
+  if (r && r.heard && r.status !== "correct" && r.status !== "cut") parts.push(el("p", {}, t("Heard: "), el("span", { lang: "pa" }, r.heard)));
+  if (parts.length === 1 && !w.rules.length) parts.push(el("p", {}, t("Read this word as it is written.")));
 
   const [voiceNormal, voiceSlow] = w.voice || [false, false];
   const actions = [];
   if (voiceNormal) {
     actions.push(el("button", {
       class: "play",
-      html: `${ICONS.play} Correct pronunciation`,
+      html: `${ICONS.play} ${t("Correct pronunciation")}`,
       onclick: (e) => playBuffer(e.currentTarget, voiceBuffer({ line: line().id, word: i })),
     }));
   }
   if (voiceSlow) {
     actions.push(el("button", {
       class: "play",
-      html: `${ICONS.play} Slowly`,
+      html: `${ICONS.play} ${t("Slowly")}`,
       onclick: (e) => playBuffer(e.currentTarget, voiceBuffer({ line: line().id, word: i, slow: true })),
     }));
   }
   if (!voiceNormal && !voiceSlow) {
-    parts.push(el("p", { class: "no-voice" }, "The computer voice can't say this word correctly yet. Ask your Giani to say it for you."));
+    parts.push(el("p", { class: "no-voice" }, t("The computer voice can't say this word correctly yet. Ask your Giani to say it for you.")));
   }
   if (r && state.audio && r.end > r.start) {
     actions.push(el("button", {
       class: "play",
-      html: `${ICONS.play} Your recording`,
+      html: `${ICONS.play} ${t("Your recording")}`,
       onclick: (e) => playBuffer(e.currentTarget, recordingBuffer, { start: r.start, end: r.end }),
     }));
   }
@@ -818,23 +850,41 @@ function renderDetail() {
   box.hidden = false;
 }
 
+function tipText(w, r) {
+  if (uiLang() !== "pa") return r.tip;
+  const spoken = w.spoken;
+  if (r.status === "cut") return t("The recording stopped before this word was finished. Tap the button a moment after the last word.");
+  if (r.tip.startsWith("You stopped before")) return t("You stopped before '{spoken}'. Recite the whole line.", { spoken });
+  if (r.status === "correct") {
+    return r.heard && r.heard !== spoken
+      ? t("Almost right. We heard '{heard}' instead of '{spoken}'.", { heard: r.heard, spoken })
+      : t("Almost right. Say '{spoken}' a little more clearly.", { spoken });
+  }
+  if (r.issue === "nasal") return t("Say the nasal sound in '{spoken}'.", { spoken });
+  if (r.issue) return t("Read '{spoken}', not '{text}'. {why}", { spoken, text: w.text, why: noteText(w) || ruleText(r.issue) });
+  if (r.status === "missed") return t("'{spoken}' was skipped.", { spoken });
+  if (r.status === "wrong") return t("Expected '{spoken}', heard '{heard}'.", { spoken, heard: r.heard || "…" });
+  if (r.status === "unclear") return t("Say '{spoken}' more clearly.", { spoken });
+  return r.tip;
+}
+
 function renderStudent() {
   const who = $("who");
   who.innerHTML = `${ICONS.user} `;
-  who.append(state.student ? state.student.name : "Not saving");
+  who.append(state.student ? state.student.name : t("Not saving"));
   who.classList.toggle("guest", !state.student);
   const p = state.progress;
   $("stats").hidden = !p;
   if (!p) return;
-  const days = `${p.streak} day${p.streak === 1 ? "" : "s"}`;
+  const days = t(p.streak === 1 ? "{n} day" : "{n} days", { n: p.streak });
   $("streak").innerHTML = `${ICONS.flame} `;
   $("streak").append(days);
   $("streak").classList.toggle("lit", p.streak > 0);
-  $("streak").title = p.streak ? `You have practised ${days} in a row` : "Practise today to start a streak";
-  $("today-text").textContent = `Today ${Math.min(p.today_lines, DAILY_GOAL)}/${DAILY_GOAL}`;
+  $("streak").title = p.streak ? t("You have practised {days} in a row", { days }) : t("Practise today to start a streak");
+  $("today-text").textContent = t("Today {done}/{goal}", { done: Math.min(p.today_lines, DAILY_GOAL), goal: DAILY_GOAL });
   $("today-fill").style.width = `${Math.min(100, (p.today_lines / DAILY_GOAL) * 100)}%`;
   $("today").classList.toggle("done", p.today_lines >= DAILY_GOAL);
-  $("today").title = `${p.today_lines} line${p.today_lines === 1 ? "" : "s"} practised today · goal ${DAILY_GOAL}`;
+  $("today").title = t(`{n} line${p.today_lines === 1 ? "" : "s"} practised today · goal {goal}`, { n: p.today_lines, goal: DAILY_GOAL });
 }
 
 function findLine(lineId) {
@@ -847,10 +897,11 @@ function findLine(lineId) {
 
 function weakButton(w) {
   const [sec, idx] = findLine(w.line_id);
-  const where = sec === state.sec ? `line ${idx + 1}` : `${sections()[sec].title} · line ${idx + 1}`;
+  const section = secTitle(sections()[sec]);
+  const where = sec === state.sec ? t("line {n}", { n: idx + 1 }) : t("{section} · line {n}", { section, n: idx + 1 });
   return el("button", {
     class: "weak-word",
-    title: `Missed ${w.misses} of ${w.attempts} times · ${sections()[sec].title}, line ${idx + 1}`,
+    title: t("Missed {misses} of {attempts} times · {section}, line {n}", { misses: w.misses, attempts: w.attempts, section, n: idx + 1 }),
     onclick: () => {
       goTo(sec, idx);
       select(w.index);
@@ -858,7 +909,7 @@ function weakButton(w) {
     },
   },
     el("span", { class: "g", lang: "pa" }, w.text),
-    el("span", { class: "weak-where" }, `${where} · missed ${w.misses}×`),
+    el("span", { class: "weak-where" }, t("{where} · missed {misses}×", { where, misses: w.misses })),
   );
 }
 
@@ -867,20 +918,21 @@ function renderWeak() {
   const here = words.filter((w) => findLine(w.line_id)[0] === state.sec);
   const elsewhere = words.filter((w) => findLine(w.line_id)[0] !== state.sec);
   $("weak").hidden = !words.length;
-  $("weak-practice").innerHTML = `${ICONS.play} Today's practice · ${words.length} word${words.length === 1 ? "" : "s"}`;
+  $("weak-practice").innerHTML = `${ICONS.play} `;
+  $("weak-practice").append(t(`Today's practice · {n} word${words.length === 1 ? "" : "s"}`, { n: words.length }));
   $("weak-practice").hidden = Boolean(state.drill);
-  $("weak-title").replaceChildren("Words to practise in ", el("span", {}, section().title));
+  $("weak-title").replaceChildren(...tn("Words to practise in {section}", { section: el("span", {}, secTitle(section())) }));
   const parts = here.map(weakButton);
-  if (!here.length) parts.push(el("p", { class: "weak-none" }, "No words to practise in this section."));
+  if (!here.length) parts.push(el("p", { class: "weak-none" }, t("No words to practise in this section.")));
   if (elsewhere.length) {
     parts.push(state.showAllWeak
       ? el("div", { class: "weak-elsewhere" },
           el("div", { class: "weak-elsewhere-head" },
-            `In other sections (${elsewhere.length})`,
-            el("button", { class: "weak-toggle", onclick: () => { state.showAllWeak = false; renderWeak(); } }, "hide")),
+            t("In other sections ({n})", { n: elsewhere.length }),
+            el("button", { class: "weak-toggle", onclick: () => { state.showAllWeak = false; renderWeak(); } }, t("hide"))),
           el("div", { class: "weak-list" }, elsewhere.map(weakButton)))
       : el("button", { class: "weak-toggle", onclick: () => { state.showAllWeak = true; renderWeak(); } },
-          `${elsewhere.length} more in other section${elsewhere.length === 1 ? "" : "s"} · show`));
+          t(`{n} more in other section${elsewhere.length === 1 ? "" : "s"} · show`, { n: elsewhere.length })));
   }
   $("weak-list").replaceChildren(...parts);
 }
@@ -908,7 +960,7 @@ function renderPickers() {
   $("bani-select").replaceChildren(...state.banis.map((b) =>
     el("option", { value: b.slug, selected: b.slug === state.slug }, b.name.gurmukhi)));
   $("tradition-select").replaceChildren(...Object.entries(state.traditions).map(([key, label]) =>
-    el("option", { value: key, selected: key === state.prefs.tradition }, label)));
+    el("option", { value: key, selected: key === state.prefs.tradition }, t(label))));
   const showBani = state.banis.length > 1;
   const showVersion = Boolean(state.bani?.has_versions);
   for (const [id, show] of [["bani-select", showBani], ["tradition-select", showVersion]]) {
@@ -928,6 +980,7 @@ async function openPicker() {
   try {
     students = await api(studentsUrl());
   } catch {}
+  state.pickerStudents = students;
   $("picker-list").replaceChildren(...students.map(studentRow));
   if (!dialog.open) dialog.showModal();
   if (!students.length) $("picker-name").focus();
@@ -945,12 +998,12 @@ function studentRow(s) {
       class: `picker-person${state.student?.id === s.id ? " current" : ""}`,
       onclick: () => chooseStudent(s),
     }, el("span", { class: "picker-initial" }, s.name.slice(0, 1).toUpperCase()), el("span", { class: "picker-name" }, s.name)),
-    el("button", { class: "picker-icon", html: ICONS.pencil, title: `Rename ${s.name}`, "aria-label": `Rename ${s.name}`, onclick: renaming }),
-    el("button", { class: "picker-icon", html: ICONS.trash, title: `Remove ${s.name}`, "aria-label": `Remove ${s.name}`, onclick: confirming }),
+    el("button", { class: "picker-icon", html: ICONS.pencil, title: t("Rename {name}", { name: s.name }), "aria-label": t("Rename {name}", { name: s.name }), onclick: renaming }),
+    el("button", { class: "picker-icon", html: ICONS.trash, title: t("Remove {name}", { name: s.name }), "aria-label": t("Remove {name}", { name: s.name }), onclick: confirming }),
   );
   function renaming() {
     $("picker-error").hidden = true;
-    const input = el("input", { value: s.name, maxlength: 40, "aria-label": "New name", autocomplete: "off" });
+    const input = el("input", { value: s.name, maxlength: 40, "aria-label": t("New name"), autocomplete: "off" });
     show(el("form", {
       class: "picker-add picker-edit",
       onsubmit: async (e) => {
@@ -972,14 +1025,14 @@ function studentRow(s) {
           fail(err);
         }
       },
-    }, input, el("button", { type: "submit" }, "Save"), el("button", { type: "button", class: "picker-cancel", onclick: normal }, "Cancel")));
+    }, input, el("button", { type: "submit" }, t("Save")), el("button", { type: "button", class: "picker-cancel", onclick: normal }, t("Cancel"))));
     input.focus();
     input.select();
   }
   function confirming() {
     $("picker-error").hidden = true;
     show(el("div", { class: "picker-confirm" },
-      el("span", {}, "Remove ", el("b", {}, s.name), " and all their scores?"),
+      el("span", {}, ...tn("Remove {name} and all their scores?", { name: el("b", {}, s.name) })),
       el("button", {
         class: "picker-remove",
         onclick: async () => {
@@ -1001,8 +1054,8 @@ function studentRow(s) {
           row.remove();
           if (!$("picker-list").children.length) $("picker-name").focus();
         },
-      }, "Remove"),
-      el("button", { class: "picker-cancel", onclick: normal }, "Cancel"),
+      }, t("Remove")),
+      el("button", { class: "picker-cancel", onclick: normal }, t("Cancel")),
     ));
   }
   normal();
@@ -1079,12 +1132,52 @@ function applyPrefs() {
   else delete document.documentElement.dataset.theme;
   const dark = theme ? theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
   $("theme").innerHTML = dark ? ICONS.sun : ICONS.moon;
-  $("theme").setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+  $("theme").setAttribute("aria-label", t(dark ? "Switch to light theme" : "Switch to dark theme"));
   $("font-down").disabled = scale <= SCALES[0];
   $("font-up").disabled = scale >= SCALES[SCALES.length - 1];
   $("welcome").hidden = welcomed;
   store.set(state.prefs);
 }
+
+const STATIC_ATTRS = ["title", "aria-label", "placeholder"];
+
+function captureStatic() {
+  document.querySelectorAll("[data-t]").forEach((n) => (n.dataset.t ||= n.textContent.trim()));
+  document.querySelectorAll("[data-t-html]").forEach((n) => (n.dataset.en = n.innerHTML.trim()));
+  for (const a of STATIC_ATTRS) document.querySelectorAll(`[${a}]`).forEach((n) => n.setAttribute(`data-en-${a}`, n.getAttribute(a)));
+}
+
+function applyLanguage() {
+  const pa = uiLang() === "pa";
+  document.documentElement.lang = uiLang();
+  document.querySelectorAll("[data-t]").forEach((n) => (n.textContent = t(n.dataset.t)));
+  document.querySelectorAll("[data-t-html]").forEach((n) => (n.innerHTML = pa ? PA_HTML[n.dataset.tHtml] : n.dataset.en));
+  for (const a of STATIC_ATTRS) document.querySelectorAll(`[data-en-${a}]`).forEach((n) => n.setAttribute(a, t(n.getAttribute(`data-en-${a}`))));
+  $("ui-lang").textContent = pa ? "EN" : "ਪੰ";
+  $("picker-lang").textContent = pa ? "English" : "ਪੰਜਾਬੀ";
+  for (const id of ["ui-lang", "picker-lang"]) {
+    $(id).title = pa ? "Show in English" : "ਪੰਜਾਬੀ ਵਿੱਚ ਵੇਖੋ";
+    $(id).setAttribute("aria-label", $(id).title);
+    $(id).lang = pa ? "en" : "pa";
+  }
+}
+
+function setLanguage(lang) {
+  state.prefs.uiLang = lang;
+  applyLanguage();
+  applyPrefs();
+  setRecordUI(state.recMode || "idle");
+  if (state.hint) $("record-hint").textContent = state.hint();
+  if ($("picker").open) $("picker-list").replaceChildren(...(state.pickerStudents || []).map(studentRow));
+  if (!state.bani) return;
+  renderPickers();
+  renderStudent();
+  renderSections();
+  renderLine();
+  renderWeak();
+}
+
+const toggleLanguage = () => setLanguage(uiLang() === "pa" ? "en" : "pa");
 
 function stepScale(dir) {
   const i = SCALES.indexOf(state.prefs.scale);
@@ -1173,7 +1266,7 @@ async function stopRecording({ tail = 0, heard = true } = {}) {
   }
   state.busy = false;
   setRecordUI("idle");
-  showError("We didn't hear anything. Check that your microphone is on, then tap the mic and recite the line.");
+  showError(t("We didn't hear anything. Check that your microphone is on, then tap the mic and recite the line."));
   setHint("Tap the mic to try again");
 }
 
@@ -1204,7 +1297,7 @@ async function toggleRecord() {
       drawWave();
     });
   } catch (err) {
-    showError("Microphone not available. Allow microphone access in the browser and try again.");
+    showError(t("Microphone not available. Allow microphone access in the browser and try again."));
     return;
   } finally {
     state.starting = false;
@@ -1221,14 +1314,14 @@ async function toggleRecord() {
   const bar = $("time-bar");
   bar.hidden = false;
   bar.firstElementChild.style.width = "100%";
-  setHint(`Recite the line · up to ${limit}s · stops by itself when you finish`);
+  setHint("Recite the line · up to {limit}s · stops by itself when you finish", { limit });
   state.timer = setInterval(() => {
     if (!state.recorder) return;
     const now = Date.now();
     const elapsed = (now - started) / 1000;
     bar.firstElementChild.style.width = `${Math.max(0, 100 - (elapsed / limit) * 100)}%`;
     bar.classList.toggle("low", limit - elapsed <= 3);
-    setHint(`Recording ${Math.floor(elapsed)}s of ${limit}s · stops by itself when you finish`);
+    setHint("Recording {elapsed}s of {limit}s · stops by itself when you finish", { elapsed: Math.floor(elapsed), limit });
     setVoice(started);
     if (!state.heardAt && elapsed >= NO_VOICE_SECONDS) stopRecording({ heard: false });
     else if (state.heardAt && now - state.lastVoice >= END_SILENCE_MS) stopRecording();
@@ -1269,11 +1362,11 @@ async function submit(audio) {
     if (fixed) state.drill.right.add(state.drill.i);
     if (target) state.selected = target.index;
     setHint(result.off_target ? "Tap the mic and try again"
-      : fixed ? `Correct! ${target.text} leaves your practice list. Go to the next word`
-      : target ? `Not yet. Tap ${target.text} to hear it alone, then say the phrase again`
+      : fixed ? "Correct! {word} leaves your practice list. Go to the next word"
+      : target ? "Not yet. Tap {word} to hear it alone, then say the phrase again"
       : part && good ? "Well done. Go to the next part, or repeat this one"
       : part ? "Listen to this part again, then repeat it"
-      : "Tap a word to compare with the correct pronunciation");
+      : "Tap a word to compare with the correct pronunciation", { word: target?.text });
     renderSections();
   } catch (err) {
     showError(err.message);
@@ -1293,8 +1386,8 @@ function bindControls() {
   $("font-down").addEventListener("click", () => stepScale(-1));
   $("font-up").addEventListener("click", () => stepScale(1));
   $("theme").addEventListener("click", toggleTheme);
-  $("listen").innerHTML = `${ICONS.speaker} Listen`;
-  $("listen-slow").innerHTML = `${ICONS.slow} Slowly`;
+  $("ui-lang").addEventListener("click", toggleLanguage);
+  $("picker-lang").addEventListener("click", toggleLanguage);
   $("listen").addEventListener("click", (e) => listenLine(e.currentTarget, false));
   $("listen-slow").addEventListener("click", (e) => listenLine(e.currentTarget, true));
   $("parts-toggle").addEventListener("click", () => {
@@ -1358,6 +1451,10 @@ function bindControls() {
 
 async function init() {
   state.prefs = { ...state.prefs, ...store.get() };
+  state.prefs.uiLang ??= (navigator.language || "").startsWith("pa") ? "pa" : "en";
+  captureStatic();
+  applyLanguage();
+  setHint("Tap to start, recite the line, tap again to finish");
   applyPrefs();
   setRecordUI("idle");
   bindControls();
@@ -1376,7 +1473,7 @@ async function init() {
     await loadBani(slug, position);
     if (state.prefs.student == null || (state.prefs.student && !state.student)) openPicker();
   } catch (err) {
-    showError(`Could not load Gurbani: ${err.message}`);
+    showError(t("Could not load Gurbani: {error}", { error: err.message }));
   }
 }
 
