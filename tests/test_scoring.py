@@ -187,6 +187,16 @@ def test_bhabha_said_with_its_tone_as_p_or_b_is_correct(model, said):
     assert result.words[1].score == 100
 
 
+def test_bhabha_heard_as_b_counts_even_if_the_other_sound_is_off(model):
+    log_probs = model.emissions("ਸਚ ਬਕ ਨਾਮ")
+    k, kh = model.vocab["ਕ"], model.vocab["ਖ"]
+    said_k = log_probs[:, k] > np.log(0.5)
+    log_probs[said_k, k], log_probs[said_k, kh] = np.log(0.5), np.log(0.4)
+    result = score_log_probs(log_probs, pronounce_line("ਸਚੁ ਭਖ ਨਾਮੁ"), model)
+    assert result.words[1].heard == "ਬਕ"
+    assert result.words[1].status == "correct"
+
+
 def test_p_word_still_needs_p(model):
     result = score_log_probs(model.emissions("ਬੀ"), pronounce_line("ਪੀ"), model)
     assert result.words[0].score < 100

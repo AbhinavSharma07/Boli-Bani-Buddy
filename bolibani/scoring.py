@@ -104,6 +104,10 @@ class SoundMap:
             lp[:, self.silent] = -np.inf
         return lp
 
+    def accepted(self, tokens):
+        tokens = set(tokens)
+        return tokens.union(*(alts for k, alts in self.tonal if k in tokens))
+
     def with_tones(self, log_probs):
         lp = log_probs.copy()
         for k, alts in self.tonal:
@@ -343,7 +347,7 @@ def score_log_probs(raw_log_probs, words, model, cut_off=False):
             status = "unclear"
         else:
             status = "wrong"
-        if status in ("correct", "unclear") and not set(heard_ids) & {targets[k] for k in toks}:
+        if status in ("correct", "unclear") and not sound_map(model).accepted(targets[k] for k in toks).intersection(heard_ids):
             status = "wrong" if heard_ids else "missed"
             score = min(score, UNCLEAR - 1)
         results.append(WordResult(
